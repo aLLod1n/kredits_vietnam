@@ -7,8 +7,8 @@ import Footer from "@/components/Footer";
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'LaslesVPN',
-  description: 'Landing page VPN LaslesVPN Best VPN For Privacy, Country and Cheapest',
+  title: 'Kredits',
+  description: 'Landing page VPN Kredits Best VPN For Privacy, Country and Cheapest',
   // change base url of your web (without '/' at the end)
   robots: 'follow, index',
   icons: [

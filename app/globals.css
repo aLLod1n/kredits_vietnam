@@ -6,7 +6,6 @@
 
 body {
   @apply bg-white font-medium;
-  background-color: rgb(0, 175, 202);
 }
 p {
   @apply text-black-500;

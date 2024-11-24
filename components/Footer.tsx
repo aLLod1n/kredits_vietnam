@@ -37,7 +37,7 @@ const Footer = () => {
             </div>
           </div>
           <p className="text-gray-400">
-            ©{new Date().getFullYear()} - LaslesVPN
+            ©{new Date().getFullYear()} - Kredits
           </p>
         </div>
         <div className=" row-span-2 sm:col-span-2 sm:col-start-7 sm:col-end-9 flex flex-col">
@@ -67,7 +67,7 @@ const Footer = () => {
           <p className="text-black-500-600 mb-4 font-bold text-lg">Engage</p>
           <ul className="text-black-500">
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              LaslesVPN ?{" "}
+              Kredits ?{" "}
             </li>
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
               FAQ{" "}

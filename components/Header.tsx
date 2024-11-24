@@ -4,7 +4,6 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 // Import react scroll
 import { Link as LinkScroll } from "react-scroll";
-import ButtonOutline from "./button/ButtonOutline.";
 
 const Header = () => {
   const [activeLink, setActiveLink] = useState("");
