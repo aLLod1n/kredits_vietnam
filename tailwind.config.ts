@@ -30,7 +30,7 @@ const config: Config = {
         'black-500': "#4F5665",
         'black-600': "#0B132A",
         'orange-100': "#FFECEC",
-        'orange-500': "#F53855",
+        'orange-500': "rgb(254, 197, 12)",
         'green-500': "#2FAB73",
         'white-300': "#F8F8F8",
         'white-500': "#fff",
