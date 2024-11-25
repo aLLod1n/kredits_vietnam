@@ -4,9 +4,14 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const FAQ2 = () => {
-  const [activeIndex, setActiveIndex] = useState(null);
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-  const toggleDropdown = (index) => {
+  interface FAQ {
+    question: string;
+    answer: string;
+  }
+
+  const toggleDropdown = (index: number): void => {
     setActiveIndex(activeIndex === index ? null : index);
   };
 
