@@ -4,6 +4,7 @@ import { FC } from "react";
 import { motion } from "framer-motion";
 import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
 import ButtonSecondary from "../button/ButtonSecondary";
+import Image from "next/image";
 
 interface Bank {
   name: string;
