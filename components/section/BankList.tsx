@@ -1,59 +1,117 @@
 "use client";
 
 import { useMemo } from "react";
-import { motion } from "framer-motion";
 import { getScrollAnimation } from "@/lib/utils";
-import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
-import ButtonPrimary from "../button/ButtonPrimary";
+import BankCard from "../card/Bankcard";
 
 const banks = [
   {
     name: "Bank of America",
-    details: [
-      "Low interest rates",
-      "Multiple loan options",
-      "24/7 customer support",
-    ],
-    buttonText: "Learn More",
+    logoUrl: "/assets/Free.png",
+    details: ["Low interest rates", "Multiple loan options", "Global access"],
+    rating: 4.5,
+    amountRange: "$10,000 - $1,000",
+    terms: "5 - 25 years",
+    rate: "2.3% APR",
   },
   {
     name: "Chase Bank",
-    details: ["High savings APY", "Custom financial plans", "Mobile banking"],
-    buttonText: "View Details",
+    logoUrl: "/assets/Free.png",
+    details: ["High savings rates", "No ATM fees", "Exclusive rewards"],
+    rating: 4.4,
+    amountRange: "$5,000 - $500,000",
+    terms: "1 - 15 years",
+    rate: "3.1% APR",
   },
   {
     name: "Wells Fargo",
-    details: ["Wide branch network", "Low overdraft fees", "Student loans"],
-    buttonText: "Get Started",
+    logoUrl: "/assets/Free.png",
+    details: ["Student loan options", "Low fees", "Wide branch network"],
+    rating: 4.2,
+    amountRange: "$1,000 - $250,000",
+    terms: "6 months - 10 years",
+    rate: "3.8% APR",
   },
   {
     name: "Citibank",
-    details: ["Flexible credit cards", "Global ATM access", "Travel rewards"],
-    buttonText: "Apply Now",
+    logoUrl: "/assets/Free.png",
+    details: ["Credit card benefits", "Travel protection", "Global reach"],
+    rating: 4.1,
+    amountRange: "$2,000 - $300,000",
+    terms: "1 - 20 years",
+    rate: "3.5% APR",
   },
   {
     name: "Capital One",
-    details: ["No annual fees", "Business banking", "Free credit monitoring"],
-    buttonText: "Sign Up",
+    logoUrl: "/assets/Free.png",
+    details: ["Cashback cards", "No annual fees", "Easy approvals"],
+    rating: 4.3,
+    amountRange: "$500 - $200,000",
+    terms: "2 - 10 years",
+    rate: "4.0% APR",
   },
   {
-    name: "HSBC",
-    details: ["International accounts", "Premium rewards", "Low transfer fees"],
-    buttonText: "Explore",
+    name: "US Bank",
+    logoUrl: "/assets/Free.png",
+    details: ["Personalized service", "Flexible options", "Online tools"],
+    rating: 4.6,
+    amountRange: "$1,500 - $400,000",
+    terms: "3 - 20 years",
+    rate: "2.9% APR",
   },
   {
     name: "PNC Bank",
-    details: [
-      "Customizable accounts",
-      "Great mortgage rates",
-      "Personal loans",
-    ],
-    buttonText: "Discover",
+    logoUrl: "/assets/Free.png",
+    details: ["Student-friendly plans", "Mobile app", "Low maintenance fees"],
+    rating: 4.0,
+    amountRange: "$3,000 - $150,000",
+    terms: "1 - 12 years",
+    rate: "4.1% APR",
+  },
+  {
+    name: "Ally Bank",
+    logoUrl: "/assets/Free.png",
+    details: ["Online savings", "High APY", "User-friendly app"],
+    rating: 4.7,
+    amountRange: "$500 - $100,000",
+    terms: "1 - 5 years",
+    rate: "3.0% APR",
   },
   {
     name: "TD Bank",
-    details: ["Convenient hours", "Cashback offers", "Student accounts"],
-    buttonText: "Join Us",
+    logoUrl: "/assets/Free.png",
+    details: ["Convenient hours", "Great customer support", "Flexible loans"],
+    rating: 4.3,
+    amountRange: "$5,000 - $250,000",
+    terms: "2 - 18 years",
+    rate: "3.7% APR",
+  },
+  {
+    name: "BB&T Bank",
+    logoUrl: "/assets/Free.png",
+    details: ["Customizable accounts", "Personalized solutions", "Low fees"],
+    rating: 4.1,
+    amountRange: "$1,000 - $200,000",
+    terms: "6 months - 8 years",
+    rate: "3.9% APR",
+  },
+  {
+    name: "SunTrust Bank",
+    logoUrl: "/assets/Free.png",
+    details: ["Online-only benefits", "Low interest loans", "Free checks"],
+    rating: 4.4,
+    amountRange: "$1,500 - $350,000",
+    terms: "2 - 20 years",
+    rate: "2.8% APR",
+  },
+  {
+    name: "Regions Bank",
+    logoUrl: "/assets/Free.png",
+    details: ["Small business loans", "Home equity", "Low down payments"],
+    rating: 4.5,
+    amountRange: "$2,000 - $600,000",
+    terms: "1 - 25 years",
+    rate: "3.2% APR",
   },
 ];
 
@@ -69,27 +127,8 @@ const BankList = () => {
         Partner Banks
       </h3>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {banks.map((bank, index) => (
-          <ScrollAnimationWrapper key={bank.name}>
-            <motion.div
-            style={{ backgroundColor: "rgb(0, 175, 202)" }}
-              className="p-6 bg-white-300 shadow-md rounded-lg flex flex-col justify-between text-center font-medium text-black-500 hover:shadow-lg transition-all"
-              whileHover={{
-                scale: 1.05,
-                transition: { duration: 0.2 },
-              }}
-            >
-              <h4 className="text-lg font-bold mb-4">{bank.name}</h4>
-              <ul className="text-sm mb-4">
-                {bank.details.map((detail, idx) => (
-                  <li key={idx} className="mb-2">
-                    - {detail}
-                  </li>
-                ))}
-              </ul>
-              <ButtonPrimary>{bank.buttonText}</ButtonPrimary>
-            </motion.div>
-          </ScrollAnimationWrapper>
+        {banks.map((bank) => (
+          <BankCard key={bank.name} bank={bank} />
         ))}
       </div>
     </div>
