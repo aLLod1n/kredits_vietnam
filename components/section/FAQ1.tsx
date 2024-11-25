@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const FAQ1 = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -108,7 +109,7 @@ const toggleDropdown = (index: number): void => {
 
       {/* Right Section */}
       <div className="flex justify-center items-center h-[800px]">
-        <img
+        <Image
           src="/assets/FAQ1.jpg"
           alt="FAQ Illustration"
           className="w-full h-full object-cover"

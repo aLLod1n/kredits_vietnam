@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Link as LinkScroll } from "react-scroll";
+import Image from "next/image";
 
 const Header = () => {
   const [activeLink, setActiveLink] = useState("");
@@ -32,7 +33,7 @@ const Header = () => {
             className="col-start-1 col-end-2 flex items-center cursor-pointer hover:opacity-80 duration-200"
             onClick={() => window.location.reload()}
           >
-            <img alt="logo" src="/assets/Logo.png" className="h-16 w-auto" />
+            <Image alt="logo" src="/assets/Logo.png" className="h-16 w-auto" />
           </div>
           <ul className="hidden lg:flex col-end-8 text-black-500 items-center relative">
             <li

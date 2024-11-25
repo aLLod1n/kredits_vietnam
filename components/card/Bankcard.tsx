@@ -34,7 +34,7 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
             rel="noopener noreferrer"
             className="block"
           >
-            <img
+            <Image
               src={bank.logoUrl}
               alt={`${bank.name} logo`}
               className="w-12 h-12 rounded-full"

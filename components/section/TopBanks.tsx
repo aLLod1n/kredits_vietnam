@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 const microloans = [
   {
@@ -110,7 +111,7 @@ const MicroloansTable = () => {
                 >
                   <td className="px-6 py-4">
                     <div className="flex items-center gap-4">
-                      <img
+                      <Image
                         src={loan.logoUrl}
                         alt={`${loan.name} logo`}
                         className="w-10 h-10 rounded-full object-cover"

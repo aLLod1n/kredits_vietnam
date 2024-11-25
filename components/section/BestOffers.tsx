@@ -4,6 +4,7 @@ import { useState } from "react";
 import Slider from "react-slick";
 import Link from "next/link";
 import BankCard from "../card/Bankcard";
+import Image from "next/image";
 
 const listOffers = [
   {
@@ -100,7 +101,7 @@ const Testimoni = () => {
             className="mx-4 flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
             onClick={sliderRef?.slickPrev}
           >
-            <img
+            <Image
               alt="arrow-back"
               src="/assets/Icon/eva_arrow-back-fill.svg"
               className="h-6 w-6"
@@ -110,7 +111,7 @@ const Testimoni = () => {
             className="flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
             onClick={sliderRef?.slickNext}
           >
-            <img
+            <Image
               alt="arrow-next"
               src="/assets/Icon/eva_arrow-next-fill.svg"
               className="h-6 w-6"

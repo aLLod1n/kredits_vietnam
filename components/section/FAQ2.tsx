@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const FAQ2 = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -65,7 +66,7 @@ const FAQ2 = () => {
     >
       {/* Left Section (Image) */}
       <div className="flex justify-center items-center h-[400px]">
-        <img
+        <Image
           src="/assets/FAQ2.jpg"
           alt="FAQ Illustration"
           className="w-full h-full object-cover"
