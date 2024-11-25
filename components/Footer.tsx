@@ -1,18 +1,19 @@
 const Footer = () => {
   return (
     <div
-      className="bg-white-300 pt-44 pb-24"
+      className="bg-white-300 pt-10 pb-10"
       style={{ backgroundColor: "rgb(0, 175, 202)" }}
     >
-      <div className="max-w-screen-xl w-full mx-auto px-6 sm:px-8 lg:px-16 grid grid-rows-6 sm:grid-rows-1 grid-flow-row sm:grid-flow-col grid-cols-3 sm:grid-cols-12 gap-4">
-        <div className="row-span-2 sm:col-span-4 col-start-1 col-end-4 sm:col-end-5 flex flex-col items-start ">
-          {/* <LogoVPN className="h-8 w-auto mb-6" /> */}
+      <div className="max-w-screen-xl w-full mx-auto px-6 sm:px-8 lg:px-16 grid grid-cols-1 sm:grid-cols-12 gap-4">
+        {/* Logo and Description Section */}
+        <div className="sm:col-span-4 flex flex-col items-start">
           <img alt="logo" src="/assets/Logo.png" className="h-16 w-auto" />
-
-          <p className="mb-4">свяжитесь с нами</p>
+          <p className="mb-4">
+            Мы не являемся отдельной микрокредитной компанией, мы предлагаем
+            сравнение различных микрофинансовых компаний на одной странице.
+          </p>
           <div className="flex w-full mt-2 mb-8 -mx-2">
             <div className="mx-2 bg-white rounded-full items-center justify-center flex p-2 shadow-md">
-              {/* <Facebook className="h-6 w-6" /> */}
               <img
                 alt="logo"
                 src="/assets/Icon/facebook.svg"
@@ -20,7 +21,6 @@ const Footer = () => {
               />
             </div>
             <div className="mx-2 bg-white rounded-full items-center justify-center flex p-2 shadow-md">
-              {/* <Twitter className="h-6 w-6" /> */}
               <img
                 alt="logo"
                 src="/assets/Icon/twitter.svg"
@@ -28,7 +28,6 @@ const Footer = () => {
               />
             </div>
             <div className="mx-2 bg-white rounded-full items-center justify-center flex p-2 shadow-md">
-              {/* <Instagram className="h-6 w-6" /> */}
               <img
                 alt="logo"
                 src="/assets/Icon/instagram.svg"
@@ -36,68 +35,61 @@ const Footer = () => {
               />
             </div>
           </div>
-          <p className="text-gray-400">
-            ©{new Date().getFullYear()} - Kredits
-          </p>
+          <p className="text-gray-400">©{new Date().getFullYear()} - Kredits</p>
         </div>
-        <div className=" row-span-2 sm:col-span-2 sm:col-start-7 sm:col-end-9 flex flex-col">
-          <p className="text-black-500-600 mb-4 font-bold text-lg">Product</p>
-          <ul className="text-black-500 ">
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Download{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Pricing{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Locations{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Server{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Countries{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Blog{" "}
-            </li>
-          </ul>
-        </div>
-        <div className="row-span-2 sm:col-span-2 sm:col-start-9 sm:col-end-11 flex flex-col">
-          <p className="text-black-500-600 mb-4 font-bold text-lg">Engage</p>
+
+        {/* Links Section */}
+        <div className="sm:col-span-2 flex flex-col">
+          <p className="text-black-500-600 mb-4 font-bold text-lg">Страницы</p>
           <ul className="text-black-500">
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Kredits ?{" "}
+              Блог
             </li>
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              FAQ{" "}
+              О нас
             </li>
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Tutorials{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              About Us{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Privacy Policy{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Terms of Service{" "}
+              Контакт
             </li>
           </ul>
         </div>
-        <div className="row-span-2 sm:col-span-2 sm:col-start-11 sm:col-end-13 flex flex-col">
+
+        <div className="sm:col-span-2 flex flex-col">
+          <p className="text-black-500-600 mb-4 font-bold text-lg">страницы</p>
+          <ul className="text-black-500">
+            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
+              Полезные ресурсы
+            </li>
+            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
+              расположение
+            </li>
+          </ul>
+        </div>
+
+        <div className="sm:col-span-2 flex flex-col">
           <p className="text-black-500-600 mb-4 font-bold text-lg">
-            Earn Money
+            Свяжитесь с нами
           </p>
           <ul className="text-black-500">
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Affiliate{" "}
-            </li>
-            <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Become Partner{" "}
+              Add your location 123 Anywhere St., Any City, ST 12345
             </li>
           </ul>
+        </div>
+      </div>
+
+      {/* Bottom Line */}
+      <div className="max-w-screen-xl w-full mx-auto px-6 sm:px-8 lg:px-16 mt-8">
+        <div className="flex justify-between items-center text-black-500 text-sm">
+          <span>Sales@ZAIMYINFO.KZ</span>
+          <div className="flex space-x-4">
+            <a href="#" className="hover:text-orange-500 transition">
+              Условия обслуживания
+            </a>
+            <a href="#" className="hover:text-orange-500 transition">
+              политика конфиденциальности
+            </a>
+          </div>
         </div>
       </div>
     </div>

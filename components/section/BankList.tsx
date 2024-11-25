@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import { getScrollAnimation } from "@/lib/utils";
 import BankCard from "../card/Bankcard";
+import ButtonPrimary from "../button/ButtonPrimary";
 
 const banks = [
   {
@@ -45,86 +46,6 @@ const banks = [
     rate: "3.5% APR",
     link: "https://example.com/bank-of-america",
   },
-  {
-    name: "Capital One",
-    logoUrl: "/assets/Free.png",
-    details: ["Cashback cards", "No annual fees", "Easy approvals"],
-    rating: 4.3,
-    amountRange: "$500 - $200,000",
-    terms: "2 - 10 years",
-    rate: "4.0% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "US Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Personalized service", "Flexible options", "Online tools"],
-    rating: 4.6,
-    amountRange: "$1,500 - $400,000",
-    terms: "3 - 20 years",
-    rate: "2.9% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "PNC Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Student-friendly plans", "Mobile app", "Low maintenance fees"],
-    rating: 4.0,
-    amountRange: "$3,000 - $150,000",
-    terms: "1 - 12 years",
-    rate: "4.1% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "Ally Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Online savings", "High APY", "User-friendly app"],
-    rating: 4.7,
-    amountRange: "$500 - $100,000",
-    terms: "1 - 5 years",
-    rate: "3.0% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "TD Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Convenient hours", "Great customer support", "Flexible loans"],
-    rating: 4.3,
-    amountRange: "$5,000 - $250,000",
-    terms: "2 - 18 years",
-    rate: "3.7% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "BB&T Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Customizable accounts", "Personalized solutions", "Low fees"],
-    rating: 4.1,
-    amountRange: "$1,000 - $200,000",
-    terms: "6 months - 8 years",
-    rate: "3.9% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "SunTrust Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Online-only benefits", "Low interest loans", "Free checks"],
-    rating: 4.4,
-    amountRange: "$1,500 - $350,000",
-    terms: "2 - 20 years",
-    rate: "2.8% APR",
-    link: "https://example.com/bank-of-america",
-  },
-  {
-    name: "Regions Bank",
-    logoUrl: "/assets/Free.png",
-    details: ["Small business loans", "Home equity", "Low down payments"],
-    rating: 4.5,
-    amountRange: "$2,000 - $600,000",
-    terms: "1 - 25 years",
-    rate: "3.2% APR",
-    link: "https://example.com/bank-of-america",
-  },
 ];
 
 const BankList = () => {
@@ -132,16 +53,25 @@ const BankList = () => {
 
   return (
     <div
-      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto"
+      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto flex flex-col items-center"
       id="banks"
     >
-      <h3 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 text-center mb-8">
-        Partner Banks
-      </h3>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">
+        Кредиты онлайн
+      </h2>
+      <p className="text-base text-gray-600 leading-relaxed mb-6 border-b border-gray-300 pb-2">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere vitae
+        laborum voluptates aut ea rerum esse qui, quo alias possimus, quam
+        aliquid nam, earum suscipit non magnam tempora itaque corporis.
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
         {banks.map((bank) => (
           <BankCard key={bank.name} bank={bank} />
         ))}
+      </div>
+      <div className="flex justify-center">
+        <ButtonPrimary>Посмотреть все банки</ButtonPrimary>
       </div>
     </div>
   );

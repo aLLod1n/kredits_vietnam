@@ -41,11 +41,11 @@ const Hero = ({
         >
           <div className=" flex flex-col justify-center items-start row-start-2 sm:row-start-1">
             <h1 className="text-3xl lg:text-4xl xl:text-5xl font-semibold text-black-500-600 leading-normal">
-              займ онлайн
+              Все онлайн кредиты в Казахстане
             </h1>
-            <h2 className="text-black-500 text-2xl mt-4 mb-6">
+            <p className="text-black text-2xl mt-4 mb-6">
               Сравните все онлайн-кредиты в одном месте.
-            </h2>
+            </p>
             <ButtonPrimary>применить фильтр</ButtonPrimary>
           </div>
           <div className="flex w-full">

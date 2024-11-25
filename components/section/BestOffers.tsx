@@ -20,9 +20,18 @@ const listOffers = [
     logoUrl: "/assets/Free.png",
     link: "https://example.com/quickloan",
     rating: 4.8,
-    amountRange: "50 000 – 200 000 ₸",
+    amountRange: "50 000 – 200 00₸",
     terms: "5 – 30 дн.",
     rate: "0,35%",
+  },
+  {
+    name: "FastCash",
+    logoUrl: "/assets/Free.png",
+    link: "https://example.com/fastcash",
+    rating: 4.7,
+    amountRange: "10 000 – 100 000 ₸",
+    terms: "1 – 15 дн.",
+    rate: "0,25%",
   },
   {
     name: "FastCash",
@@ -48,7 +57,7 @@ const Testimoni = () => {
     dotsClass: "slick-dots w-max absolute -bottom-8",
     infinite: true,
     speed: 500,
-    slidesToShow: 2.9,
+    slidesToShow: 3,
     slidesToScroll: 1,
     responsive: [
       {
