@@ -13,6 +13,7 @@ const banks = [
     amountRange: "$10,000 - $1,000",
     terms: "5 - 25 years",
     rate: "2.3% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "Chase Bank",
@@ -22,6 +23,7 @@ const banks = [
     amountRange: "$5,000 - $500,000",
     terms: "1 - 15 years",
     rate: "3.1% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "Wells Fargo",
@@ -31,6 +33,7 @@ const banks = [
     amountRange: "$1,000 - $250,000",
     terms: "6 months - 10 years",
     rate: "3.8% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "Citibank",
@@ -40,6 +43,7 @@ const banks = [
     amountRange: "$2,000 - $300,000",
     terms: "1 - 20 years",
     rate: "3.5% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "Capital One",
@@ -49,6 +53,7 @@ const banks = [
     amountRange: "$500 - $200,000",
     terms: "2 - 10 years",
     rate: "4.0% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "US Bank",
@@ -58,6 +63,7 @@ const banks = [
     amountRange: "$1,500 - $400,000",
     terms: "3 - 20 years",
     rate: "2.9% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "PNC Bank",
@@ -67,6 +73,7 @@ const banks = [
     amountRange: "$3,000 - $150,000",
     terms: "1 - 12 years",
     rate: "4.1% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "Ally Bank",
@@ -76,6 +83,7 @@ const banks = [
     amountRange: "$500 - $100,000",
     terms: "1 - 5 years",
     rate: "3.0% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "TD Bank",
@@ -85,6 +93,7 @@ const banks = [
     amountRange: "$5,000 - $250,000",
     terms: "2 - 18 years",
     rate: "3.7% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "BB&T Bank",
@@ -94,6 +103,7 @@ const banks = [
     amountRange: "$1,000 - $200,000",
     terms: "6 months - 8 years",
     rate: "3.9% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "SunTrust Bank",
@@ -103,6 +113,7 @@ const banks = [
     amountRange: "$1,500 - $350,000",
     terms: "2 - 20 years",
     rate: "2.8% APR",
+    link: "https://example.com/bank-of-america",
   },
   {
     name: "Regions Bank",
@@ -112,6 +123,7 @@ const banks = [
     amountRange: "$2,000 - $600,000",
     terms: "1 - 25 years",
     rate: "3.2% APR",
+    link: "https://example.com/bank-of-america",
   },
 ];
 
