@@ -105,6 +105,8 @@ const Testimoni = () => {
               alt="arrow-back"
               src="/assets/Icon/eva_arrow-back-fill.svg"
               className="h-6 w-6"
+              height={24}
+              width={24}
             />
           </div>
           <div
@@ -115,6 +117,8 @@ const Testimoni = () => {
               alt="arrow-next"
               src="/assets/Icon/eva_arrow-next-fill.svg"
               className="h-6 w-6"
+              height={24}
+              width={24}
             />
           </div>
         </div>

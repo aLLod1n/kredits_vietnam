@@ -7,22 +7,20 @@ import Footer from "@/components/Footer";
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Kredits',
-  description: 'Landing page VPN Kredits Best VPN For Privacy, Country and Cheapest',
-  // change base url of your web (without '/' at the end)
-  robots: 'follow, index',
-  icons: [
-    { rel: "icon", url: '/favicon/android-icon-72x72.png' },
-    { rel: "apple-touch-icon", type: 'image/png', url: '/favicon/apple-icon-180x180.png' }
-  ],
-  // change with url of your image (recommended dimension = 1.91:1)
-  // used in twitter, facebook, etc. card when link copied in tweet/status 
-  authors: [{ name: 'ichsankurnia', url: 'https://ichsankurnia-portfolio.vercel.app' }],
+  title: "Kredits",
+  description:
+    "Landing page VPN Kredits Best VPN For Privacy, Country and Cheapest",
+  robots: "follow, index",
+  icons: {
+    icon: "/favicon//favicon.ico",
+    apple: "/favicon/apple-icon-180x180.png",
+  },
+  authors: [{ name: "bezhan kalichava", url: "/" }],
 };
 
 export const viewport: Viewport = {
-  themeColor: '#F53838',
-}
+  themeColor: "#F53838",
+};
 
 export default function RootLayout({
   children,

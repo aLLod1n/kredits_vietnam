@@ -70,6 +70,8 @@ const FAQ2 = () => {
           src="/assets/FAQ2.jpg"
           alt="FAQ Illustration"
           className="w-full h-full object-cover"
+          width={400}
+          height={400}
         />
       </div>
 

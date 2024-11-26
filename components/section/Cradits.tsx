@@ -48,7 +48,7 @@ const banks = [
   },
 ];
 
-const BankList = () => {
+const Cradits = () => {
   const scrollAnimation = useMemo(() => getScrollAnimation(), []);
 
   return (
@@ -77,4 +77,4 @@ const BankList = () => {
   );
 };
 
-export default BankList;
+export default Cradits;

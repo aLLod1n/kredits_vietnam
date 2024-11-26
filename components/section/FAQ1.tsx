@@ -113,6 +113,8 @@ const toggleDropdown = (index: number): void => {
           src="/assets/FAQ1.jpg"
           alt="FAQ Illustration"
           className="w-full h-full object-cover"
+          width={800}
+          height={800}
         />
       </div>
     </div>

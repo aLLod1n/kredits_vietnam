@@ -33,7 +33,7 @@ const Header = () => {
             className="col-start-1 col-end-2 flex items-center cursor-pointer hover:opacity-80 duration-200"
             onClick={() => window.location.reload()}
           >
-            <Image alt="logo" src="/assets/Logo.png" className="h-16 w-auto" />
+            <Image alt="logo" src="/assets/Logo.png" height={70} width={70} />
           </div>
           <ul className="hidden lg:flex col-end-8 text-black-500 items-center relative">
             <li
@@ -89,7 +89,7 @@ const Header = () => {
                   : " text-black hover:text-orange-500 ")
               }
             >
-              mikrokrediti
+              Микрокредиты
             </LinkScroll>
             <LinkScroll
               activeClass="active"

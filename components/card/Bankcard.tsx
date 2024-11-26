@@ -39,6 +39,8 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
               src={bank.logoUrl}
               alt={`${bank.name} logo`}
               className="w-12 h-12 rounded-full"
+              width={48}
+              height={48}
             />
           </a>
           <div className="flex flex-col flex-1">
