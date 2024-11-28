@@ -23,7 +23,7 @@ interface CraditsProps {
 const Cradits = ({ banks, title, button }: CraditsProps) => {
   return (
     <div
-      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto flex flex-col items-center"
+      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto flex flex-col "
       id="banks"
     >
       <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">
