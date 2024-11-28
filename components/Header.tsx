@@ -55,16 +55,18 @@ const Header = () => {
               {dropdownVisible && (
                 <ul className="absolute top-full left-0 bg-white shadow-lg rounded-lg w-52 border border-gray-300 z-50">
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/na-kartu">На карту</Link>
+                    <Link href="/zaimy-online/na-kartu">На карту</Link>
                   </li>
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/bez-otkaza">Без отказа</Link>
+                    <Link href="/zaimy-online/bez-otkaza">Без отказа</Link>
                   </li>
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/do-zarplaty">До зарплаты</Link>
+                    <Link href="/zaimy-online/do-zarplaty">До зарплаты</Link>
                   </li>
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/bez-procentov">Без процентов</Link>
+                    <Link href="/zaimy-online/bez-procentov">
+                      Без процентов
+                    </Link>
                   </li>
                 </ul>
               )}
