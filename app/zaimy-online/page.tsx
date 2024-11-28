@@ -11,7 +11,7 @@ const page = () => {
       rating: 4.5,
       amountRange: "$10,000 - $1,000",
       terms: "5 - 25 years",
-      rate: 2.3,
+      rate: "2.3",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -21,7 +21,7 @@ const page = () => {
       rating: 4.4,
       amountRange: "$5,000 - $500,000",
       terms: "1 - 15 years",
-      rate: 3.1,
+      rate: "3.1",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -31,7 +31,7 @@ const page = () => {
       rating: 4.2,
       amountRange: "$1,000 - $250,000",
       terms: "6 months - 10 years",
-      rate: 3.8,
+      rate: "3.8",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -41,7 +41,7 @@ const page = () => {
       rating: 4.1,
       amountRange: "$2,000 - $300,000",
       terms: "1 - 20 years",
-      rate: 3.5,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -51,7 +51,7 @@ const page = () => {
       rating: 4.5,
       amountRange: "$10,000 - $1,000",
       terms: "5 - 25 years",
-      rate: 2.3,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -61,7 +61,7 @@ const page = () => {
       rating: 4.4,
       amountRange: "$5,000 - $500,000",
       terms: "1 - 15 years",
-      rate: 3.1,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -71,7 +71,7 @@ const page = () => {
       rating: 4.2,
       amountRange: "$1,000 - $250,000",
       terms: "6 months - 10 years",
-      rate: 3.8,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -81,7 +81,7 @@ const page = () => {
       rating: 4.1,
       amountRange: "$2,000 - $300,000",
       terms: "1 - 20 years",
-      rate: 3.5,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -91,7 +91,7 @@ const page = () => {
       rating: 4.5,
       amountRange: "$10,000 - $1,000",
       terms: "5 - 25 years",
-      rate: 2.3,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -101,7 +101,7 @@ const page = () => {
       rating: 4.4,
       amountRange: "$5,000 - $500,000",
       terms: "1 - 15 years",
-      rate: 3.1,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -111,7 +111,7 @@ const page = () => {
       rating: 4.2,
       amountRange: "$1,000 - $250,000",
       terms: "6 months - 10 years",
-      rate: 3.8,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -121,7 +121,7 @@ const page = () => {
       rating: 4.1,
       amountRange: "$2,000 - $300,000",
       terms: "1 - 20 years",
-      rate: 3.5,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -131,7 +131,7 @@ const page = () => {
       rating: 4.5,
       amountRange: "$10,000 - $1,000",
       terms: "5 - 25 years",
-      rate: 2.3,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -141,7 +141,7 @@ const page = () => {
       rating: 4.4,
       amountRange: "$5,000 - $500,000",
       terms: "1 - 15 years",
-      rate: 3.1,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -151,7 +151,7 @@ const page = () => {
       rating: 4.2,
       amountRange: "$1,000 - $250,000",
       terms: "6 months - 10 years",
-      rate: 3.8,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
     {
@@ -161,14 +161,18 @@ const page = () => {
       rating: 4.1,
       amountRange: "$2,000 - $300,000",
       terms: "1 - 20 years",
-      rate: 3.5,
+      rate: "3.5",
       link: "https://example.com/bank-of-america",
     },
   ];
   return (
     <div>
       <Hero />
-      <Credits banks={banks} title="zaimi microcredits"/>
+      <Credits
+        banks={banks}
+        title="zaimi microcredits"
+        button="Посмотреть все компании"
+      />
     </div>
   );
 };
