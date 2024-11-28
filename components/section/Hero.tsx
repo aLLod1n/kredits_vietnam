@@ -3,9 +3,9 @@
 import { useMemo } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
 import { getScrollAnimation } from "@/lib/utils";
 import ButtonPrimary from "../button/ButtonPrimary";
-import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
 
 const Hero = ({
   listUser = [

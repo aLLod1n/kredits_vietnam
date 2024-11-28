@@ -1,6 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import { useMemo } from "react";
+import { motion } from "framer-motion";
+import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
+import { getScrollAnimation } from "@/lib/utils";
 import Slider from "react-slick";
 import Link from "next/link";
 import BankCard from "../card/Bankcard";
@@ -73,57 +77,62 @@ const Testimoni = () => {
   };
 
   const [sliderRef, setSliderRef] = useState<any>(null);
+  const scrollAnimation = useMemo(() => getScrollAnimation(), []);
 
   return (
-    <>
-      <h2 className="text-3xl font-bold text-center mb-8 text-gray-800">
-        Предложения месяца
-      </h2>
-      <Slider
-        {...settings}
-        arrows={false}
-        ref={setSliderRef}
-        className="flex items-stretch justify-items-stretch"
+    <ScrollAnimationWrapper>
+      <motion.div
+        variants={scrollAnimation}
       >
-        {listOffers.map((offer, index) => (
-          <div
-            className="px-3 flex items-stretch justify-center"
-            key={index}
-            style={{ maxWidth: "320px", margin: "0 auto" }} // Limit card width
-          >
-            <BankCard bank={offer} />
-          </div>
-        ))}
-      </Slider>
-      <div className="flex w-full items-center justify-end mt-10">
-        <div className="flex flex-none justify-between w-auto">
-          <div
-            className="mx-4 flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
-            onClick={sliderRef?.slickPrev}
-          >
-            <Image
-              alt="arrow-back"
-              src="/assets/Icon/eva_arrow-back-fill.svg"
-              className="h-6 w-6"
-              height={24}
-              width={24}
-            />
-          </div>
-          <div
-            className="flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
-            onClick={sliderRef?.slickNext}
-          >
-            <Image
-              alt="arrow-next"
-              src="/assets/Icon/eva_arrow-next-fill.svg"
-              className="h-6 w-6"
-              height={24}
-              width={24}
-            />
+        <h2 className="text-3xl font-bold text-center mb-8 text-gray-800">
+          Предложения месяца
+        </h2>
+        <Slider
+          {...settings}
+          arrows={false}
+          ref={setSliderRef}
+          className="flex items-stretch justify-items-stretch"
+        >
+          {listOffers.map((offer, index) => (
+            <div
+              className="px-3 flex items-stretch justify-center"
+              key={index}
+              style={{ maxWidth: "320px", margin: "0 auto" }} // Limit card width
+            >
+              <BankCard bank={offer} />
+            </div>
+          ))}
+        </Slider>
+        <div className="flex w-full items-center justify-end mt-10">
+          <div className="flex flex-none justify-between w-auto">
+            <div
+              className="mx-4 flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
+              onClick={sliderRef?.slickPrev}
+            >
+              <Image
+                alt="arrow-back"
+                src="/assets/Icon/eva_arrow-back-fill.svg"
+                className="h-6 w-6"
+                height={24}
+                width={24}
+              />
+            </div>
+            <div
+              className="flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
+              onClick={sliderRef?.slickNext}
+            >
+              <Image
+                alt="arrow-next"
+                src="/assets/Icon/eva_arrow-next-fill.svg"
+                className="h-6 w-6"
+                height={24}
+                width={24}
+              />
+            </div>
           </div>
         </div>
-      </div>
-    </>
+      </motion.div>
+    </ScrollAnimationWrapper>
   );
 };
 
