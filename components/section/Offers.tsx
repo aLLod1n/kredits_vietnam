@@ -30,8 +30,8 @@ const Offers = () => {
 
         <ScrollAnimationWrapper>
           <motion.div
-            className="flex flex-col justify-center"
             variants={scrollAnimation}
+            className="flex flex-col justify-center"
           >
             <p className="text-lg text-black-500 mb-6 text-center md:text-left">
               Выберите подходящий микрозайм из 4 удобных вариантов:{" "}
@@ -46,43 +46,52 @@ const Offers = () => {
         </ScrollAnimationWrapper>
       </div>
 
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-8 text-center">
-        {[
-          { label: "На карту", img: "/assets/tcards.webp", link: "/na-kartu" },
-          {
-            label: "Без отказа",
-            img: "/assets/hands.webp",
-            link: "/bez-otkaza",
-          },
-          {
-            label: "До зарплаты",
-            img: "/assets/money.webp",
-            link: "/do-zarplaty",
-          },
-          {
-            label: "Без процентов",
-            img: "/assets/dowtrand.webp",
-            link: "/bez-procentov",
-          },
-        ].map((item, index) => (
-          <div key={index} className="flex flex-col items-center">
-            <div className="w-full h-auto mb-4">
-              <Image
-                src={item.img}
-                alt={item.label}
-                width={150}
-                height={150}
-                className="mx-auto"
-              />
+      <ScrollAnimationWrapper>
+        <motion.div
+          variants={scrollAnimation}
+          className="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-8 text-center"
+        >
+          {[
+            {
+              label: "На карту",
+              img: "/assets/tcards.webp",
+              link: "/na-kartu",
+            },
+            {
+              label: "Без отказа",
+              img: "/assets/hands.webp",
+              link: "/bez-otkaza",
+            },
+            {
+              label: "До зарплаты",
+              img: "/assets/money.webp",
+              link: "/do-zarplaty",
+            },
+            {
+              label: "Без процентов",
+              img: "/assets/dowtrand.webp",
+              link: "/bez-procentov",
+            },
+          ].map((item, index) => (
+            <div key={index} className="flex flex-col items-center">
+              <div className="w-full h-auto mb-4">
+                <Image
+                  src={item.img}
+                  alt={item.label}
+                  width={150}
+                  height={150}
+                  className="mx-auto"
+                />
+              </div>
+              <Link href={item.link} passHref>
+                <ButtonPrimary className="w-full sm:w-auto">
+                  {item.label}
+                </ButtonPrimary>
+              </Link>
             </div>
-            <Link href={item.link} passHref>
-              <ButtonPrimary className="w-full sm:w-auto">
-                {item.label}
-              </ButtonPrimary>
-            </Link>
-          </div>
-        ))}
-      </div>
+          ))}
+        </motion.div>
+      </ScrollAnimationWrapper>
     </div>
   );
 };

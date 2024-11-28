@@ -70,7 +70,6 @@ const FAQ1 = () => {
         className="max-w-screen-xl mt-12 mb-6 sm:mt-16 sm:mb-16 px-6 sm:px-8 lg:px-16 mx-auto grid grid-cols-1 md:grid-cols-2 gap-12"
         id="faq"
       >
-        {/* Left Section */}
         <div>
           <h3 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-6">
             Зачем сравнивать кредитные компании онлайн перед подачей заявки?
@@ -113,8 +112,6 @@ const FAQ1 = () => {
             ))}
           </div>
         </div>
-
-        {/* Right Section */}
         <div className="flex justify-center items-center h-[800px]">
           <Image
             src="/assets/FAQ1.jpg"

@@ -1,8 +1,10 @@
 "use client";
 
 import { FC } from "react";
+import { useMemo } from "react";
 import { motion } from "framer-motion";
 import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
+import { getScrollAnimation } from "@/lib/utils";
 import ButtonSecondary from "../button/ButtonSecondary";
 import Image from "next/image";
 
@@ -21,9 +23,11 @@ interface BankCardProps {
 }
 
 const BankCard: FC<BankCardProps> = ({ bank }) => {
+  const scrollAnimation = useMemo(() => getScrollAnimation(), []);
   return (
     <ScrollAnimationWrapper>
       <motion.div
+        variants={scrollAnimation}
         style={{ backgroundColor: "rgb(0, 175, 202)" }}
         className="p-6 shadow-md rounded-lg flex flex-col justify-between text-left text-white hover:shadow-lg transition-all"
       >
