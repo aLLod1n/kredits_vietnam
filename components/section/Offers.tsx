@@ -4,10 +4,11 @@ import { useMemo } from "react";
 import { motion } from "framer-motion";
 import { getScrollAnimation } from "@/lib/utils";
 import ScrollAnimationWrapper from "../ScrollAnimationWrapper";
-import BattonPrimary from "../button/ButtonPrimary";
+import ButtonPrimary from "../button/ButtonPrimary";
 import Image from "next/image";
+import Link from "next/link";
 
-const Feature = () => {
+const Offers = () => {
   const scrollAnimation = useMemo(() => getScrollAnimation(), []);
 
   return (
@@ -15,9 +16,7 @@ const Feature = () => {
       className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto"
       id="feature"
     >
-      {/* Header and Description Section */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-8 my-12">
-        {/* Header Section */}
         <ScrollAnimationWrapper>
           <motion.div
             className="flex flex-col items-start justify-center"
@@ -29,7 +28,6 @@ const Feature = () => {
           </motion.div>
         </ScrollAnimationWrapper>
 
-        {/* Description Section */}
         <ScrollAnimationWrapper>
           <motion.div
             className="flex flex-col justify-center"
@@ -48,13 +46,24 @@ const Feature = () => {
         </ScrollAnimationWrapper>
       </div>
 
-      {/* Images Above Buttons Section */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-8 text-center">
         {[
-          { label: "На карту", img: "/assets/tcards.webp" },
-          { label: "Без отказа", img: "/assets/hands.webp" },
-          { label: "До зарплаты", img: "/assets/money.webp" },
-          { label: "Без процентов", img: "/assets/dowtrand.webp" },
+          { label: "На карту", img: "/assets/tcards.webp", link: "/na-kartu" },
+          {
+            label: "Без отказа",
+            img: "/assets/hands.webp",
+            link: "/bez-otkaza",
+          },
+          {
+            label: "До зарплаты",
+            img: "/assets/money.webp",
+            link: "/do-zarplaty",
+          },
+          {
+            label: "Без процентов",
+            img: "/assets/dowtrand.webp",
+            link: "/bez-procentov",
+          },
         ].map((item, index) => (
           <div key={index} className="flex flex-col items-center">
             <div className="w-full h-auto mb-4">
@@ -66,9 +75,11 @@ const Feature = () => {
                 className="mx-auto"
               />
             </div>
-            <BattonPrimary className="bg-orange-500 text-white px-6 py-3 rounded-lg font-medium shadow transition w-full sm:w-auto">
-              {item.label}
-            </BattonPrimary>
+            <Link href={item.link} passHref>
+              <ButtonPrimary className="w-full sm:w-auto">
+                {item.label}
+              </ButtonPrimary>
+            </Link>
           </div>
         ))}
       </div>
@@ -76,4 +87,4 @@ const Feature = () => {
   );
 };
 
-export default Feature;
+export default Offers;

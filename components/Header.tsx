@@ -29,27 +29,20 @@ const Header = () => {
         }
       >
         <nav className="max-w-screen-xl px-6 sm:px-8 lg:px-16 mx-auto grid grid-flow-col py-3 sm:py-4">
-          <div
+          <Link
+            href="/"
             className="col-start-1 col-end-2 flex items-center cursor-pointer hover:opacity-80 duration-200"
-            onClick={() => window.location.reload()}
           >
             <Image alt="logo" src="/assets/Logo.png" height={70} width={70} />
-          </div>
+          </Link>
           <ul className="hidden lg:flex col-end-8 text-black-500 items-center relative">
             <li
               className="relative group"
               onMouseEnter={() => setDropdownVisible(true)}
               onMouseLeave={() => setDropdownVisible(false)}
             >
-              <LinkScroll
-                activeClass="active"
-                to="testimoni"
-                spy={true}
-                smooth={true}
-                duration={1000}
-                onSetActive={() => {
-                  setActiveLink("testimoni");
-                }}
+              <Link
+                href="/zaimy-online"
                 className={
                   "px-4 py-2 mx-2 cursor-pointer animation-hover inline-block relative" +
                   (activeLink === "testimoni"
@@ -58,39 +51,24 @@ const Header = () => {
                 }
               >
                 Займы онлайн
-              </LinkScroll>
+              </Link>
               {dropdownVisible && (
                 <ul className="absolute top-full left-0 bg-white shadow-lg rounded-lg w-52 border border-gray-300 z-50">
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/option1">Option 1</Link>
+                    <Link href="/na-kartu">На карту</Link>
                   </li>
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/option2">Option 2</Link>
+                    <Link href="/bez-otkaza">Без отказа</Link>
                   </li>
                   <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
-                    <Link href="/option3">Option 3</Link>
+                    <Link href="/do-zarplaty">До зарплаты</Link>
+                  </li>
+                  <li className="px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-100 hover:text-blue-600 transition duration-200 ease-in-out cursor-pointer">
+                    <Link href="/bez-procentov">Без процентов</Link>
                   </li>
                 </ul>
               )}
             </li>
-            <LinkScroll
-              activeClass="active"
-              to="testimoni"
-              spy={true}
-              smooth={true}
-              duration={1000}
-              onSetActive={() => {
-                setActiveLink("testimoni");
-              }}
-              className={
-                "px-4 py-2 mx-2 cursor-pointer animation-hover inline-block relative" +
-                (activeLink === "testimoni"
-                  ? " text-orange-500 animation-active "
-                  : " text-black hover:text-orange-500 ")
-              }
-            >
-              Микрокредиты
-            </LinkScroll>
             <LinkScroll
               activeClass="active"
               to="about"
