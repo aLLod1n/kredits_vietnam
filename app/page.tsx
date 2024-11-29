@@ -7,6 +7,7 @@ import FAQ1 from "@/components/section/FAQ1";
 import Faq2 from "@/components/section/FAQ2";
 import ExchangeRate from "@/components/section/ExchangeRate";
 import Parser from "rss-parser";
+import Calculator from "@/components/calculator/Calculator";
 
 type Rates = { [key: string]: number };
 
@@ -78,7 +79,10 @@ export default async function HomePage() {
   ];
 
   return (
-    <>
+    <div className="relative">
+      <aside className="sticky top-1/4">
+        <Calculator />
+      </aside>
       <Hero />
       <ExchangeRate rates={rates} currencies={currencies} error={error} />
       <Cradits
@@ -97,6 +101,6 @@ export default async function HomePage() {
       <ApprovalSection />
       <FAQ1 />
       <Faq2 />
-    </>
+    </div>
   );
 }
