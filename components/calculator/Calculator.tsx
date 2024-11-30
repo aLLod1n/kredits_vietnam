@@ -63,7 +63,7 @@ const Calculator: FC<CalculatorProps> = () => {
           onClick={() => setIsVisible(!isVisible)}
           className="bg-orange-500 text-white px-4 py-2 rounded-lg shadow-md transition-transform duration-300  absolute right-[-90px] top-1/2 transform -translate-y-1/2 rotate-90"
         >
-          {isVisible ? "Hide" : "Show"} Calculator
+          Калькулятор
         </button>
         <div className="flex border-b border-gray-300 mb-4 gap-5">
           <button

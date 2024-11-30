@@ -4,12 +4,17 @@
 
 @import "slick-carousel/slick/slick.css";
 
+/* Apply global font styles */
 body {
-  @apply bg-white font-medium;
+  @apply bg-white font-sans font-medium;
+  font-family: "Roboto", sans-serif; /* Fallback to ensure Roboto is used */
 }
+
 p {
   @apply text-black-500;
 }
+
+/* Hover and active animations */
 .animation-hover:after {
   background: none repeat scroll 0 0 transparent;
   content: "";
@@ -24,14 +29,13 @@ p {
   @apply left-0 w-full;
 }
 
+/* Custom list styles */
 li.custom-list:before {
   content: "\2022"; /* bullet point, for screen readers */
   text-indent: -9999999px; /* move the bullet point out of sight */
-
   width: 0.4em;
   height: 1em;
   background-repeat: no-repeat;
-
   background-size: 0.4em 0.7em;
   background-position: 0 0.3em;
   font-size: 300%;
@@ -49,6 +53,7 @@ li.check:before {
   top: -0.5em;
   font-size: 400%;
 }
+
 /* Slideshow */
 .slick-dots li {
   @apply inline-block;
