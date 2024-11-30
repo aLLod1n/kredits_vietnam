@@ -62,33 +62,40 @@ const Hero = ({
           </div>
         </motion.div>
       </ScrollAnimationWrapper>
-      <div className="relative w-full flex">
-        <ScrollAnimationWrapper className="rounded-lg w-full grid grid-flow-row sm:grid-flow-row grid-cols-1 sm:grid-cols-3 py-9 divide-y-2 sm:divide-y-0 sm:divide-x-2 divide-gray-100 bg-white z-10 shadow">
-          {listUser.map((listUsers, index) => (
-            <motion.div
-              className="flex items-center justify-start sm:justify-center py-4 sm:py-6 w-8/12 px-4 sm:w-auto mx-auto sm:mx-0"
+
+      <div className="relative w-full flex overflow mt-12">
+        <div className="flex animate-loop gap-8">
+          {Array.from({ length: 10 }).map((_, index) => (
+            <div
               key={index}
-              custom={{ duration: 2 + index }}
-              variants={scrollAnimation}
+              className="w-24 h-24 flex-shrink-0 bg-gray-100 rounded-lg shadow-lg flex items-center justify-center"
             >
-              <div className="flex mx-auto w-40 sm:w-auto">
-                {/* <div className="flex items-center justify-center bg-orange-100 w-12 h-12 mr-6 rounded-full">
-                  <Image src={listUsers.icon} className="h-6 w-6" />
-                </div> */}
-                <div className="flex flex-col">
-                  <p className="text-xl text-black-500-600 font-bold">
-                    {listUsers.number}+
-                  </p>
-                  <p className="text-lg text-black-500">{listUsers.name}</p>
-                </div>
-              </div>
-            </motion.div>
+              <Image
+                src={`https://s3.eu-north-1.amazonaws.com/str.production/Zaimer_180x72_9124f7f898.svg`} // Replace with actual logo paths
+                alt={`Partner Logo ${index + 1}`}
+                width={96}
+                height={96}
+                objectFit="contain"
+                className="rounded-md"
+              />
+            </div>
           ))}
-        </ScrollAnimationWrapper>
-        <div
-          className="absolute bg-black-600 opacity-5 w-11/12 roudned-lg h-64 sm:h-48 top-0 mt-8 mx-auto left-0 right-0"
-          style={{ filter: "blur(114px)" }}
-        ></div>
+        </div>
+
+        <style jsx>{`
+          @keyframes loop {
+            0% {
+              transform: translateX(100%);
+            }
+            100% {
+              transform: translateX(-100%);
+            }
+          }
+
+          .animate-loop {
+            animation: loop 30s linear infinite;
+          }
+        `}</style>
       </div>
     </div>
   );

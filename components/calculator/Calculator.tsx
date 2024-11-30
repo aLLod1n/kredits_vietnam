@@ -21,6 +21,8 @@ const Calculator: FC<CalculatorProps> = () => {
   const [creditPayment, setCreditPayment] = useState<number>(0);
   const [creditOverpayment, setCreditOverpayment] = useState<number>(0);
 
+  const [isVisible, setIsVisible] = useState(false);
+
   const toNumber = (value: string) => (value === "" ? 0 : parseFloat(value));
 
   useEffect(() => {
@@ -51,13 +53,19 @@ const Calculator: FC<CalculatorProps> = () => {
   }, [creditAmount, creditDuration, creditYearlyRate]);
 
   return (
-    <div className="flex">
+    <div className="flex fixed top-1/4">
       <div
-        className="max-w-xs w-full shadow-lg rounded-lg p-6"
-        style={{ backgroundColor: "rgb(0, 175, 202)" }}
+        className={`transition-transform duration-300 ${
+          isVisible ? "translate-x-0" : "-translate-x-full"
+        } max-w-xs w-full shadow-lg rounded-lg p-6 bg-blue-500`}
       >
-        {/* Tabs */}
-        <div className="flex border-b border-gray-300 mb-4">
+        <button
+          onClick={() => setIsVisible(!isVisible)}
+          className="bg-orange-500 text-white px-4 py-2 rounded-lg shadow-md transition-transform duration-300  absolute right-[-90px] top-1/2 transform -translate-y-1/2 rotate-90"
+        >
+          {isVisible ? "Hide" : "Show"} Calculator
+        </button>
+        <div className="flex border-b border-gray-300 mb-4 gap-5">
           <button
             onClick={() => setActiveTab("microcredits")}
             className={`text-sm font-semibold px-2 py-1 transition ${
