@@ -53,7 +53,7 @@ const Calculator: FC<CalculatorProps> = () => {
   }, [creditAmount, creditDuration, creditYearlyRate]);
 
   return (
-    <div className="flex fixed top-1/4">
+    <div className="flex fixed top-1/4 z-10">
       <div
         className={`transition-transform duration-300 ${
           isVisible ? "translate-x-0" : "-translate-x-full"

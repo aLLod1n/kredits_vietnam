@@ -9,6 +9,7 @@ import ExchangeRate from "@/components/section/ExchangeRate";
 import Parser from "rss-parser";
 import Calculator from "@/components/calculator/Calculator";
 import { banks } from "../data/banks";
+import Partners from "@/components/partners/Partners";
 
 type Rates = { [key: string]: number };
 
@@ -40,6 +41,7 @@ export default async function HomePage() {
     <div className="relative">
       <Calculator />
       <Hero />
+      <Partners />
       <Cradits
         banks={banks}
         title="Кредиты онлайн"

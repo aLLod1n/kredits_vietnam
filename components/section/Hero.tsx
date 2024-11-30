@@ -31,12 +31,12 @@ const Hero = ({
   return (
     <div
       className="max-w-screen-xl mt-24 px-8 xl:px-16 mx-auto"
-      // style={{ backgroundColor: "rgb(0, 175, 202)" }}
+      // style={{ border: "1px solid red" }}
       id="about"
     >
       <ScrollAnimationWrapper>
         <motion.div
-          className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-8 py-6 sm:py-16"
+          className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-8"
           variants={scrollAnimation}
         >
           <div className=" flex flex-col justify-center items-start row-start-2 sm:row-start-1">
@@ -62,41 +62,6 @@ const Hero = ({
           </div>
         </motion.div>
       </ScrollAnimationWrapper>
-
-      <div className="relative w-full flex overflow mt-12">
-        <div className="flex animate-loop gap-8">
-          {Array.from({ length: 10 }).map((_, index) => (
-            <div
-              key={index}
-              className="w-24 h-24 flex-shrink-0 bg-gray-100 rounded-lg shadow-lg flex items-center justify-center"
-            >
-              <Image
-                src={`https://s3.eu-north-1.amazonaws.com/str.production/Zaimer_180x72_9124f7f898.svg`} // Replace with actual logo paths
-                alt={`Partner Logo ${index + 1}`}
-                width={96}
-                height={96}
-                objectFit="contain"
-                className="rounded-md"
-              />
-            </div>
-          ))}
-        </div>
-
-        <style jsx>{`
-          @keyframes loop {
-            0% {
-              transform: translateX(100%);
-            }
-            100% {
-              transform: translateX(-100%);
-            }
-          }
-
-          .animate-loop {
-            animation: loop 30s linear infinite;
-          }
-        `}</style>
-      </div>
     </div>
   );
 };
