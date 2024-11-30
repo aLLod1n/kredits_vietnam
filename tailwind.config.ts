@@ -37,7 +37,7 @@ const config: Config = {
         "gray-100": "#EEEFF2",
         "gray-400": "#AFB5C0",
         "gray-500": "#DDDDDD",
-        "blue-500": "rgb(0, 175, 202)",
+        "blue-500": "#00afca",
       },
     },
   },
