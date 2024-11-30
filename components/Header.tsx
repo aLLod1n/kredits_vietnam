@@ -43,9 +43,12 @@ const Header = () => {
             >
               <Link
                 href="/zaimy-online"
+                onClick={() => {
+                  setActiveLink("zaimy-online");
+                }}
                 className={
                   "px-4 py-2 mx-2 cursor-pointer animation-hover inline-block relative" +
-                  (activeLink === "testimoni"
+                  (activeLink === "zaimy-online"
                     ? " text-orange-500 animation-active "
                     : " text-black hover:text-orange-500 ")
                 }
@@ -71,13 +74,9 @@ const Header = () => {
                 </ul>
               )}
             </li>
-            <LinkScroll
-              activeClass="active"
-              to="about"
-              spy={true}
-              smooth={true}
-              duration={1000}
-              onSetActive={() => {
+            <Link
+              href="/about"
+              onClick={() => {
                 setActiveLink("about");
               }}
               className={
@@ -88,25 +87,21 @@ const Header = () => {
               }
             >
               о нас
-            </LinkScroll>
-            <LinkScroll
-              activeClass="active"
-              to="testimoni"
-              spy={true}
-              smooth={true}
-              duration={1000}
-              onSetActive={() => {
-                setActiveLink("testimoni");
+            </Link>
+            <Link
+              href="/contact"
+              onClick={() => {
+                setActiveLink("contact");
               }}
               className={
                 "px-4 py-2 mx-2 cursor-pointer animation-hover inline-block relative" +
-                (activeLink === "testimoni"
+                (activeLink === "contact"
                   ? " text-orange-500 animation-active "
                   : " text-black hover:text-orange-500 ")
               }
             >
               контакт
-            </LinkScroll>
+            </Link>
           </ul>
         </nav>
       </header>

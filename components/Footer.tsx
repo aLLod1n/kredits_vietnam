@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+
 const Footer = () => {
   return (
     <div
@@ -47,13 +49,13 @@ const Footer = () => {
           <p className="text-black-500-600 mb-4 font-bold text-lg">Страницы</p>
           <ul className="text-black-500">
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Блог
+              <Link href="/blog">Блог</Link>
             </li>
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              О нас
+              <Link href="/about">О нас</Link>
             </li>
             <li className="my-2 hover:text-orange-500 cursor-pointer transition-all">
-              Контакт
+              <Link href="/contact">Контакт</Link>
             </li>
           </ul>
         </div>
