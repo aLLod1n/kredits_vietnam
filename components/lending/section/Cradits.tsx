@@ -1,7 +1,7 @@
 "use client";
 
-import BankCard from "../card/Bankcard";
-import ButtonPrimary from "../button/ButtonPrimary";
+import BankCard from "../../card/Bankcard";
+import ButtonPrimary from "../../button/ButtonPrimary";
 import Link from "next/link";
 
 interface Bank {
@@ -23,7 +23,7 @@ interface CraditsProps {
 const Cradits = ({ banks, title, button }: CraditsProps) => {
   return (
     <div
-      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto flex flex-col "
+      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto flex flex-col fade-up"
       id="banks"
     >
       <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">

@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const Contact = () => {
   return (
-    <div className="flex flex-col justify-center min-h-screen gap-20">
+    <div className="flex flex-col justify-center min-h-screen gap-20 fade-up">
       <div className="pt-10">
         <div className="max-w-screen-lg mx-auto px-4 sm:px-8 xl:px-16 mt-16">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">

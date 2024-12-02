@@ -64,3 +64,41 @@ li.check:before {
 .slick-dots .slick-active span {
   @apply bg-orange-500 rounded-l-full rounded-r-full w-12;
 }
+
+.fade-up {
+  opacity: 0;
+  transform: translate3d(0, 100px, 0);
+  transition-property: opacity, transform;
+  transition-duration: 0.4s;
+  transition-timing-function: ease;
+}
+
+.fade-right {
+  opacity: 0;
+  transform: translate3d(-99%, 0, 0);
+  transition-property: opacity, transform;
+  transition-duration: 0.4s;
+  transition-timing-function: ease;
+}
+
+.fade-left {
+  opacity: 0;
+  transform: translate3d(99%, 0, 0);
+  transition-property: opacity, transform;
+  transition-duration: 0.4s;
+  transition-timing-function: ease;
+}
+.fade-right.is-visible {
+  opacity: 1;
+  transform: translateZ(0);
+}
+
+.fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-left.is-visible {
+  opacity: 1;
+  transform: translateZ(0);
+}

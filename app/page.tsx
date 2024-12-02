@@ -1,15 +1,5 @@
-import Hero from "@/components/section/Hero";
-import Offers from "@/components/section/Offers";
-import Cradits from "@/components/section/Cradits";
-import BestOffers from "@/components/section/BestOffers";
-import ApprovalSection from "@/components/section/ApprovalSection";
-import FAQ1 from "@/components/section/FAQ1";
-import Faq2 from "@/components/section/FAQ2";
-import ExchangeRate from "@/components/section/ExchangeRate";
 import Parser from "rss-parser";
-import Calculator from "@/components/calculator/Calculator";
-import { banks } from "../data/banks";
-import Partners from "@/components/partners/Partners";
+import Lending from "@/components/lending/Lending";
 
 type Rates = { [key: string]: number };
 
@@ -37,28 +27,5 @@ export default async function HomePage() {
 
   const currencies = ["EUR", "USD", "GBP", "CNY", "JPY", "CHF", "RUB"];
 
-  return (
-    <div className="relative">
-      <Calculator />
-      <Hero />
-      <Partners />
-      <Cradits
-        banks={banks}
-        title="Кредиты онлайн"
-        button="Посмотреть все компании"
-      />
-      <Cradits
-        banks={banks}
-        title="Микрокредиты онлайн"
-        button="Посмотреть все компании"
-      />
-      <Cradits banks={banks} title="Долгосрочные кредиты" button="" />
-      <ExchangeRate rates={rates} currencies={currencies} error={error} />
-      <BestOffers />
-      <Offers />
-      <ApprovalSection />
-      <FAQ1 />
-      <Faq2 />
-    </div>
-  );
+  return <Lending rates={rates} currencies={currencies} error={error} />;
 }

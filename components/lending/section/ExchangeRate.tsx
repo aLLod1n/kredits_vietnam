@@ -45,7 +45,7 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
 
   return (
     <div
-      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto"
+      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto fade-up"
       id="exchange-rates"
     >
       <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">

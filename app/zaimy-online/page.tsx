@@ -1,6 +1,6 @@
 import React from "react";
-import Credits from "@/components/section/Cradits";
-import Hero from "@/components/section/Hero";
+import Credits from "@/components/lending/section/Cradits";
+import Hero from "@/components/lending/section/Hero";
 
 const page = () => {
   const banks = [

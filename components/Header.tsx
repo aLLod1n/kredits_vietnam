@@ -28,17 +28,13 @@ const Header = () => {
         }
       >
         <nav className="max-w-screen-xl px-6 sm:px-8 lg:px-16 mx-auto grid grid-flow-col py-3 sm:py-4">
-          {/* Logo */}
           <Link
             href="/"
             className="col-start-1 col-end-2 flex items-center cursor-pointer hover:opacity-80 duration-200"
           >
             <Image alt="logo" src="/assets/Logo.png" height={70} width={70} />
           </Link>
-
-          {/* Navigation Links */}
           <ul className="hidden lg:flex col-end-8 text-black-500 items-center relative">
-            {/* Dropdown Menu */}
             <li
               className="relative group"
               onMouseEnter={() => setDropdownVisible(true)}
@@ -79,8 +75,6 @@ const Header = () => {
                 </ul>
               )}
             </li>
-
-            {/* About Link */}
             <Link
               href="/about"
               onClick={() => setActiveLink("about")}
@@ -93,8 +87,6 @@ const Header = () => {
             >
               о нас
             </Link>
-
-            {/* Contact Link */}
             <Link
               href="/contact"
               onClick={() => setActiveLink("contact")}

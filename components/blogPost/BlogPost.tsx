@@ -19,7 +19,7 @@ const BlogPost = () => {
   }
 
   return (
-    <div className="max-w-screen-lg mt-32 px-8 xl:px-16 mx-auto">
+    <div className="max-w-screen-lg mt-32 px-8 xl:px-16 mx-auto fade-up">
       <header className="mb-12">
         <h1 className="text-5xl font-extrabold text-gray-800 mb-4 leading-tight">
           {blog.title}
