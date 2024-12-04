@@ -21,9 +21,8 @@ const Header = () => {
   return (
     <>
       <header
-        style={{ backgroundColor: "rgb(0, 175, 202)" }}
         className={
-          "fixed top-0 w-full z-30 bg-white/90 backdrop-blur-sm transition-all " +
+          "fixed top-0 w-full z-30  backdrop-blur-sm transition-all bg-blue-500" +
           (scrollActive ? " shadow-md pt-0" : " pt-4")
         }
       >

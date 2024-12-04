@@ -78,12 +78,12 @@ const Footer = () => {
         <div className="flex flex-col sm:flex-row justify-between items-center text-gray-200 text-sm">
           <span>Sales@ZAIMYINFO.KZ</span>
           <div className="flex space-x-4 mt-4 sm:mt-0">
-            <a href="#" className="hover:text-orange-300 transition">
+            <Link href="/terms-of-use" className="hover:text-orange-300 transition">
               Условия обслуживания
-            </a>
-            <a href="#" className="hover:text-orange-300 transition">
+            </Link>
+            <Link href="/privacy-policy" className="hover:text-orange-300 transition">
               Политика конфиденциальности
-            </a>
+            </Link>
           </div>
         </div>
       </div>
