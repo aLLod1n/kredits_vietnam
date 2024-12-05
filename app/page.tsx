@@ -25,7 +25,7 @@ export default async function HomePage() {
     error = "Failed to fetch rates.";
   }
 
-  const currencies = ["EUR", "USD", "GBP", "CNY", "JPY", "CHF", "RUB"];
+  const currencies = ["EUR", "USD", "GBP", "CNY", "JPY", "CHF", "RUB", "GEL"];
 
   return <Lending rates={rates} currencies={currencies} error={error} />;
 }

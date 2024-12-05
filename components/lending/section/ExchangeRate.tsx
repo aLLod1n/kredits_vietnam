@@ -18,6 +18,7 @@ const flagMap: { [key: string]: string } = {
   JPY: "https://flagcdn.com/jp.svg",
   CHF: "https://flagcdn.com/ch.svg",
   RUB: "https://flagcdn.com/ru.svg",
+  GEL: "https://flagcdn.com/ge.svg",
 };
 
 const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
