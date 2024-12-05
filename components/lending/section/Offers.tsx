@@ -35,25 +35,25 @@ const Offers = () => {
           {
             label: "На карту",
             img: "/assets/tcards.webp",
-            link: "/na-kartu",
+            link: "/zaimy-online/na-kartu",
           },
           {
             label: "Без отказа",
             img: "/assets/hands.webp",
-            link: "/bez-otkaza",
+            link: "/zaimy-online/bez-otkaza",
           },
           {
             label: "До зарплаты",
             img: "/assets/money.webp",
-            link: "/do-zarplaty",
+            link: "/zaimy-online/do-zarplaty",
           },
           {
             label: "Без процентов",
             img: "/assets/dowtrand.webp",
-            link: "/bez-procentov",
+            link: "/zaimy-online/bez-procentov",
           },
         ].map((item, index) => (
-          <div key={index} className="flex flex-col items-center">
+          <div key={index} className="flex flex-col items-center justify-between">
             <div className="w-full h-auto mb-4">
               <Image
                 src={item.img}
@@ -63,8 +63,8 @@ const Offers = () => {
                 className="mx-auto"
               />
             </div>
-            <Link href={item.link} passHref>
-              <ButtonPrimary className="w-full sm:w-auto">
+            <Link href={item.link} passHref className="w-full sm:mw-auto ">
+              <ButtonPrimary className="w-full sm:mw-auto ">
                 {item.label}
               </ButtonPrimary>
             </Link>

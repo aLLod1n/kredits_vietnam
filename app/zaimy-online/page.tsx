@@ -177,8 +177,9 @@ const page = () => {
   ];
   return (
     <div>
-      <Hero />
+      <Hero img="/assets/zaimonline.jpg" />
       <Credits
+        filter={true}
         banks={banks}
         title="zaimi microcredits"
         button="Посмотреть все компании"

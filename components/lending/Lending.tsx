@@ -26,19 +26,26 @@ const Lending = ({
   return (
     <div className="relative">
       <Calculator />
-      <Hero />
+      <Hero img="/assets/hero.jpg" />
       <Partners />
       <Cradits
+        filter={false}
         banks={banks}
         title="Кредиты онлайн"
         button="Посмотреть все компании"
       />
       <Cradits
+        filter={false}
         banks={banks}
         title="Микрокредиты онлайн"
         button="Посмотреть все компании"
       />
-      <Cradits banks={banks} title="Долгосрочные кредиты" button="" />
+      <Cradits
+        banks={banks}
+        title="Долгосрочные кредиты"
+        button=""
+        filter={false}
+      />
       <ExchangeRate rates={rates} currencies={currencies} error={error} />
       <BestOffers />
       <Offers />

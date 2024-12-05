@@ -20,13 +20,12 @@ const Blog = () => {
         <div className="flex w-full">
           <div className="h-full w-full">
             <Image
-              src="/assets/hero.jpg"
+              src="/assets/blog.png"
               alt="Blog Illustration"
               quality={100}
               width={600}
               height={400}
               layout="responsive"
-              className="rounded-lg shadow-md"
             />
           </div>
         </div>
