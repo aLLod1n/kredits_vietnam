@@ -5,6 +5,26 @@ import ButtonPrimary from "../../button/ButtonPrimary";
 import Link from "next/link";
 import Filter from "@/components/filter/Filter";
 
+interface OrganizationInfo {
+  phone: string;
+  address: string;
+  website: string;
+  license: string;
+  BIN: string;
+}
+
+interface BankDetails {
+  product: string;
+  amount: string;
+  term: string;
+  rate: string;
+  repayment: string;
+  GESV: string;
+  advantages: string[];
+  organization_info: OrganizationInfo;
+  updated_at: string;
+}
+
 interface Bank {
   name: string;
   logoUrl: string;
@@ -13,6 +33,9 @@ interface Bank {
   amountRange: string;
   terms: string;
   rate: string;
+  organization: string;
+  icon: string;
+  details: BankDetails;
 }
 
 interface CraditsProps {
@@ -43,7 +66,11 @@ const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
         ))}
       </div>
       <Link href="/zaimy-online" className="flex justify-center">
-        {button && <ButtonPrimary className="w-full bg-white text-black border border-blue-500">{button}</ButtonPrimary>}
+        {button && (
+          <ButtonPrimary className="w-full bg-white text-black border border-blue-500">
+            {button}
+          </ButtonPrimary>
+        )}
       </Link>
     </div>
   );

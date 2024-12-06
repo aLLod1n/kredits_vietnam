@@ -4,14 +4,32 @@ import { FC } from "react";
 import ButtonSecondary from "../button/ButtonSecondary";
 import Image from "next/image";
 
-interface Bank {
-  name: string;
-  logoUrl: string;
-  link: string;
-  rating: number;
-  amountRange: string;
-  terms: string;
+interface OrganizationInfo {
+  phone: string;
+  address: string;
+  website: string;
+  license: string;
+  BIN: string;
+}
+
+interface BankDetails {
+  product: string;
+  amount: string;
+  term: string;
   rate: string;
+  repayment: string;
+  GESV: string;
+  advantages: string[];
+  organization_info: OrganizationInfo;
+  updated_at: string;
+}
+
+interface Bank {
+  organization: string;
+  name: string;
+  icon: string;
+  rating: number;
+  details: BankDetails;
 }
 
 interface BankCardProps {
@@ -23,13 +41,13 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
     <div className="p-6 bg-blue-500 shadow-md rounded-lg flex flex-col justify-between text-left text-white hover:shadow-lg transition-all">
       <div className="flex items-center justify-between gap-4 mb-4 border-b pb-4">
         <a
-          href={bank.link}
+          href={bank?.details?.organization_info?.website}
           target="_blank"
           rel="noopener noreferrer"
           className="block"
         >
           <Image
-            src={bank.logoUrl}
+            src={bank.icon}
             alt={`${bank.name} logo`}
             className="w-12 h-12 rounded-full"
             width={48}
@@ -38,7 +56,7 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
         </a>
         <div className="flex flex-col flex-1">
           <a
-            href={bank.link}
+            href={bank?.details?.organization_info?.website}
             target="_blank"
             rel="noopener noreferrer"
             className="text-lg font-bold text-white hover:underline mb-1"
@@ -46,7 +64,7 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
             {bank.name}
           </a>
           <div className="flex items-center text-sm">
-            <span className="flex items-center">{bank.rating} ⭐</span>
+            <span className="flex items-center">{bank?.rating} ⭐</span>
           </div>
         </div>
       </div>
@@ -55,19 +73,19 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
         <div className="Base-styled__ParameterBody mb-2">
           <span className="font-bold">Сумма</span>
           <span data-test="product-item-base-amount" className="ml-2">
-            {bank.amountRange}
+            {bank?.details?.amount || "N/A"}
           </span>
         </div>
         <div className="Base-styled__ParameterBody mb-2">
           <span className="font-bold">Срок</span>
           <span data-test="product-item-base-period" className="ml-2">
-            {bank.terms}
+            {bank?.details?.term || "N/A"}
           </span>
         </div>
-        <div className="Base-styled__ParameterBody">
+        <div className="Base-styled__ParameterBody mb-2">
           <span className="font-bold">Ставка</span>
           <span data-test="product-item-base-rate" className="ml-2">
-            {bank.rate}
+            {bank?.details?.rate || "N/A"}
           </span>
         </div>
       </div>
