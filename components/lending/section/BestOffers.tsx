@@ -7,45 +7,7 @@ import Slider from "react-slick";
 import Link from "next/link";
 import BankCard from "../../card/Bankcard";
 import Image from "next/image";
-
-const listOffers = [
-  {
-    name: "TurboMoney",
-    logoUrl: "/assets/Free.png",
-    link: "https://example.com/turbomoney",
-    rating: 5.0,
-    amountRange: "20 000 – 127 500 ₸",
-    terms: "1 – 20 дн.",
-    rate: "0,28%",
-  },
-  {
-    name: "QuickLoan",
-    logoUrl: "/assets/Free.png",
-    link: "https://example.com/quickloan",
-    rating: 4.8,
-    amountRange: "50 000 – 200 00₸",
-    terms: "5 – 30 дн.",
-    rate: "0,35%",
-  },
-  {
-    name: "FastCash",
-    logoUrl: "/assets/Free.png",
-    link: "https://example.com/fastcash",
-    rating: 4.7,
-    amountRange: "10 000 – 100 000 ₸",
-    terms: "1 – 15 дн.",
-    rate: "0,25%",
-  },
-  {
-    name: "FastCash",
-    logoUrl: "/assets/Free.png",
-    link: "https://example.com/fastcash",
-    rating: 4.7,
-    amountRange: "10 000 – 100 000 ₸",
-    terms: "1 – 15 дн.",
-    rate: "0,25%",
-  },
-];
+import { micro } from "../../../data/micro";
 
 const Testimoni = () => {
   const settings = {
@@ -88,7 +50,7 @@ const Testimoni = () => {
         ref={setSliderRef}
         className="flex items-stretch justify-items-stretch"
       >
-        {listOffers.map((offer, index) => (
+        {micro.map((offer, index) => (
           <div
             className="px-3 flex items-stretch justify-center"
             key={index}
