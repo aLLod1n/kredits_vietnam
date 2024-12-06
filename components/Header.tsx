@@ -30,6 +30,7 @@ const Header = () => {
           <Link
             href="/"
             className="col-start-1 col-end-2 flex items-center cursor-pointer hover:opacity-80 duration-200"
+            onClick={() => setActiveLink("")}
           >
             <Image alt="logo" src="/assets/Logo.png" height={70} width={70} />
           </Link>
