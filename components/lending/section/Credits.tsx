@@ -5,37 +5,27 @@ import ButtonPrimary from "../../button/ButtonPrimary";
 import Link from "next/link";
 import Filter from "@/components/filter/Filter";
 
-interface OrganizationInfo {
-  phone: string;
-  address: string;
-  website: string;
-  license: string;
-  BIN: string;
-}
-
-interface BankDetails {
-  product: string;
-  amount: string;
-  term: string;
-  rate: string;
-  repayment: string;
-  GESV: string;
-  advantages: string[];
-  organization_info: OrganizationInfo;
-  updated_at: string;
-}
-
 interface Bank {
-  name: string;
-  logoUrl: string;
-  link: string;
-  rating: number;
-  amountRange: string;
-  terms: string;
-  rate: string;
-  organization: string;
-  icon: string;
-  details: BankDetails;
+  organization?: string;
+  name?: string;
+  icon?: string;
+  rating?: string;
+  details?: {
+    product?: string;
+    description?: string;
+    amount?: string;
+    term?: string;
+    rate?: string;
+    GESV?: string;
+    repayment?: string;
+    advantages?: string[];
+    organization_info?: {
+      address?: string;
+      phone?: string;
+      website?: string;
+    };
+    updated_at?: string;
+  };
 }
 
 interface CraditsProps {

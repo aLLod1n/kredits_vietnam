@@ -4,32 +4,27 @@ import { FC } from "react";
 import ButtonSecondary from "../button/ButtonSecondary";
 import Image from "next/image";
 
-interface OrganizationInfo {
-  phone: string;
-  address: string;
-  website: string;
-  license: string;
-  BIN: string;
-}
-
-interface BankDetails {
-  product: string;
-  amount: string;
-  term: string;
-  rate: string;
-  repayment: string;
-  GESV: string;
-  advantages: string[];
-  organization_info: OrganizationInfo;
-  updated_at: string;
-}
-
 interface Bank {
-  organization: string;
-  name: string;
-  icon: string;
-  rating: number;
-  details: BankDetails;
+  organization?: string;
+  name?: string;
+  icon?: string;
+  rating?: string;
+  details?: {
+    product?: string;
+    description?: string;
+    amount?: string;
+    term?: string;
+    rate?: string;
+    GESV?: string;
+    repayment?: string;
+    advantages?: string[];
+    organization_info?: {
+      address?: string;
+      phone?: string;
+      website?: string;
+    };
+    updated_at?: string;
+  };
 }
 
 interface BankCardProps {
@@ -47,7 +42,7 @@ const BankCard: FC<BankCardProps> = ({ bank }) => {
           className="block"
         >
           <Image
-            src={bank.icon}
+            src={bank.icon || "/default-icon.png"}
             alt={`${bank.name} logo`}
             className="w-12 h-12 rounded-full"
             width={48}

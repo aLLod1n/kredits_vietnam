@@ -43,7 +43,7 @@ const Lending = ({
         button="Посмотреть все компании"
       />
       <Cradits
-        banks={banks}
+        banks={firstFourMicro}
         title="Долгосрочные кредиты"
         button=""
         filter={false}
