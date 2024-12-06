@@ -1,20 +1,18 @@
 "use client";
 
 import { useState } from "react";
-import { useMemo } from "react";
-import { getScrollAnimation } from "@/lib/utils";
 import Slider from "react-slick";
 import Link from "next/link";
 import BankCard from "../../card/Bankcard";
 import Image from "next/image";
 import { micro } from "../../../data/micro";
 
-const Testimoni = () => {
+const BestOffers = () => {
   const settings = {
     dots: true,
     customPaging: function (i: any) {
       return (
-        <Link href="" className="">
+        <Link href="">
           <span className="mx-2 rounded-full h-4 w-4 block cursor-pointer transition-all"></span>
         </Link>
       );
@@ -37,10 +35,14 @@ const Testimoni = () => {
   };
 
   const [sliderRef, setSliderRef] = useState<any>(null);
-  const scrollAnimation = useMemo(() => getScrollAnimation(), []);
+
+  // Filter micro data for high ratings (e.g., 4.5 or higher)
+  const highRatingOffers = micro.filter(
+    (offer) => parseFloat(offer.rating) >= 4.5
+  );
 
   return (
-    <div className="fade-up">
+    <div className="fade-up overflow-hidden">
       <h2 className="text-3xl font-bold text-center mb-8 text-gray-800">
         Предложения месяца
       </h2>
@@ -50,11 +52,11 @@ const Testimoni = () => {
         ref={setSliderRef}
         className="flex items-stretch justify-items-stretch"
       >
-        {micro.map((offer, index) => (
+        {highRatingOffers.map((offer, index) => (
           <div
             className="px-3 flex items-stretch justify-center"
             key={index}
-            style={{ maxWidth: "320px", margin: "0 auto" }} // Limit card width
+            style={{ maxWidth: "320px", margin: "0 auto" }}
           >
             <BankCard bank={offer} />
           </div>
@@ -92,4 +94,4 @@ const Testimoni = () => {
   );
 };
 
-export default Testimoni;
+export default BestOffers;
