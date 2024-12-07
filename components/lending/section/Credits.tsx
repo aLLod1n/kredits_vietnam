@@ -36,8 +36,6 @@ interface CraditsProps {
   title: string;
   button: string;
   filter: boolean;
-  setBank: (bank: Bank) => void;
-  togglePopup: () => void;
 }
 
 const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
