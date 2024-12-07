@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import Calculator from "@/components/calculator/Calculator";
 import Hero from "@/components/lending/section/Hero";
 import Partners from "@/components/partners/Partners";
@@ -10,9 +10,9 @@ import Offers from "@/components/lending/section/Offers";
 import ApprovalSection from "@/components/lending/section/ApprovalSection";
 import FAQ1 from "@/components/lending/section/FAQ1";
 import Faq2 from "@/components/lending/section/FAQ2";
-import { banks } from "@/data/banks";
-import { micro } from "@/data/micro";
 import { useFade } from "@/hooks/useFade";
+import { micro } from "@/data/micro";
+import { banks } from "@/data/banks";
 
 const Lending = ({
   rates,
@@ -25,6 +25,13 @@ const Lending = ({
 }) => {
   useFade({ direction: "up", options: [".fade-up"] });
   const firstFourMicro = micro.slice(0, 4);
+  const fourUniqueBanks = banks
+    .filter(
+      (bank, index, self) =>
+        self.findIndex((b) => b.bank === bank.bank) === index
+    )
+    .slice(0, 4);
+
   return (
     <div className="relative">
       <Calculator />
@@ -36,6 +43,7 @@ const Lending = ({
         title="Кредиты онлайн"
         button="Посмотреть все компании"
       />
+
       <Cradits
         filter={false}
         banks={firstFourMicro}
@@ -43,7 +51,7 @@ const Lending = ({
         button="Посмотреть все компании"
       />
       <Cradits
-        banks={firstFourMicro}
+        banks={fourUniqueBanks}
         title="Долгосрочные кредиты"
         button=""
         filter={false}

@@ -68,7 +68,7 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                     Currency
                   </th>
                   <th className="py-4 px-6 font-semibold text-sm tracking-wide border-b border-gray-200">
-                    Rate (per 1 KZT)
+                    Rate (KZT)
                   </th>
                 </tr>
               </thead>
@@ -91,7 +91,7 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                       {currency}
                     </td>
                     <td className="py-4 px-6 text-gray-800 font-medium border-b border-gray-200">
-                      {rates[currency] ? rates[currency].toFixed(2) : "N/A"}
+                      {rates[currency] ? `${rates[currency].toFixed(2)} T` : "N/A"}
                     </td>
                   </tr>
                 ))}

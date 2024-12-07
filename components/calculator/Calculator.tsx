@@ -53,159 +53,157 @@ const Calculator: FC<CalculatorProps> = () => {
   }, [creditAmount, creditDuration, creditYearlyRate]);
 
   return (
-    <div className="flex fixed top-1/4 z-10">
-      <div
-        className={`transition-transform duration-300 ${
-          isVisible ? "translate-x-0" : "-translate-x-full"
-        } max-w-xs w-full shadow-lg rounded-lg p-6 bg-blue-500`}
+    <div
+      className={`lex fixed top-1/4 z-10 transition-transform duration-300 ${
+        isVisible ? "translate-x-0" : "-translate-x-full"
+      } max-w-xs w-full shadow-lg rounded-lg p-6 bg-blue-500`}
+    >
+      <button
+        onClick={() => setIsVisible(!isVisible)}
+        className="bg-orange-500 text-white px-4 py-2 rounded-lg shadow-md transition-transform duration-300  absolute right-[-90px] top-1/2 transform -translate-y-1/2 rotate-90"
       >
+        Калькулятор
+      </button>
+      <div className="flex border-b border-gray-300 mb-4 gap-5">
         <button
-          onClick={() => setIsVisible(!isVisible)}
-          className="bg-orange-500 text-white px-4 py-2 rounded-lg shadow-md transition-transform duration-300  absolute right-[-90px] top-1/2 transform -translate-y-1/2 rotate-90"
+          onClick={() => setActiveTab("microcredits")}
+          className={`text-sm font-semibold px-2 py-1 transition ${
+            activeTab === "microcredits"
+              ? "border-b-2 border-orange-500 text-orange-500"
+              : "text-gray-500 hover:text-orange-500"
+          }`}
         >
-          Калькулятор
+          Микрокредиты
         </button>
-        <div className="flex border-b border-gray-300 mb-4 gap-5">
-          <button
-            onClick={() => setActiveTab("microcredits")}
-            className={`text-sm font-semibold px-2 py-1 transition ${
-              activeTab === "microcredits"
-                ? "border-b-2 border-orange-500 text-orange-500"
-                : "text-gray-500 hover:text-orange-500"
-            }`}
-          >
-            Микрокредиты
-          </button>
-          <button
-            onClick={() => setActiveTab("credits")}
-            className={`text-sm font-semibold px-2 py-1 transition ${
-              activeTab === "credits"
-                ? "border-b-2 border-orange-500 text-orange-500"
-                : "text-gray-500 hover:text-orange-500"
-            }`}
-          >
-            Кредиты
-          </button>
-        </div>
-
-        {/* Microcredits Tab */}
-        {activeTab === "microcredits" && (
-          <div className="space-y-4">
-            <div>
-              <label className="block text-sm font-medium text-white mb-1">
-                Сумма займа (KZT)
-              </label>
-              <input
-                type="text"
-                value={microAmount}
-                onChange={(e) =>
-                  setMicroAmount(e.target.value.replace(/^0+(?!$)/, ""))
-                }
-                className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-medium text-white mb-1">
-                Срок в днях (дн.)
-              </label>
-              <input
-                type="text"
-                value={microDuration}
-                onChange={(e) =>
-                  setMicroDuration(e.target.value.replace(/^0+(?!$)/, ""))
-                }
-                className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-medium text-white mb-1">
-                Ставка в день, %
-              </label>
-              <input
-                type="text"
-                value={microDailyRate}
-                onChange={(e) =>
-                  setMicroDailyRate(e.target.value.replace(/^0+(?!$)/, ""))
-                }
-                className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
-              />
-            </div>
-            <div className="bg-green-100 p-4 rounded-lg shadow-inner">
-              <p className="text-sm font-medium text-green-800">
-                Платёж:{" "}
-                <span className="text-lg font-semibold">
-                  {microPayment.toLocaleString()} ₸
-                </span>
-              </p>
-              <p className="text-sm font-medium text-green-800">
-                Переплата:{" "}
-                <span className="text-lg font-semibold">
-                  {microOverpayment.toLocaleString()} ₸
-                </span>
-              </p>
-            </div>
-          </div>
-        )}
-
-        {/* Credits Tab */}
-        {activeTab === "credits" && (
-          <div className="space-y-4">
-            <div>
-              <label className="block text-sm font-medium text-white mb-1">
-                Сумма кредита (KZT)
-              </label>
-              <input
-                type="text"
-                value={creditAmount}
-                onChange={(e) =>
-                  setCreditAmount(e.target.value.replace(/^0+(?!$)/, ""))
-                }
-                className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-medium text-white mb-1">
-                Срок в месяцах (мес.)
-              </label>
-              <input
-                type="text"
-                value={creditDuration}
-                onChange={(e) =>
-                  setCreditDuration(e.target.value.replace(/^0+(?!$)/, ""))
-                }
-                className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-medium text-white mb-1">
-                Ставка в год, %
-              </label>
-              <input
-                type="text"
-                value={creditYearlyRate}
-                onChange={(e) =>
-                  setCreditYearlyRate(e.target.value.replace(/^0+(?!$)/, ""))
-                }
-                className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
-              />
-            </div>
-            <div className="bg-green-100 p-4 rounded-lg shadow-inner">
-              <p className="text-sm font-medium text-green-800">
-                Платёж:{" "}
-                <span className="text-lg font-semibold">
-                  {creditPayment.toLocaleString()} ₸
-                </span>
-              </p>
-              <p className="text-sm font-medium text-green-800">
-                Переплата:{" "}
-                <span className="text-lg font-semibold">
-                  {creditOverpayment.toLocaleString()} ₸
-                </span>
-              </p>
-            </div>
-          </div>
-        )}
+        <button
+          onClick={() => setActiveTab("credits")}
+          className={`text-sm font-semibold px-2 py-1 transition ${
+            activeTab === "credits"
+              ? "border-b-2 border-orange-500 text-orange-500"
+              : "text-gray-500 hover:text-orange-500"
+          }`}
+        >
+          Кредиты
+        </button>
       </div>
+
+      {/* Microcredits Tab */}
+      {activeTab === "microcredits" && (
+        <div className="space-y-4">
+          <div>
+            <label className="block text-sm font-medium text-white mb-1">
+              Сумма займа (KZT)
+            </label>
+            <input
+              type="text"
+              value={microAmount}
+              onChange={(e) =>
+                setMicroAmount(e.target.value.replace(/^0+(?!$)/, ""))
+              }
+              className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium text-white mb-1">
+              Срок в днях (дн.)
+            </label>
+            <input
+              type="text"
+              value={microDuration}
+              onChange={(e) =>
+                setMicroDuration(e.target.value.replace(/^0+(?!$)/, ""))
+              }
+              className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium text-white mb-1">
+              Ставка в день, %
+            </label>
+            <input
+              type="text"
+              value={microDailyRate}
+              onChange={(e) =>
+                setMicroDailyRate(e.target.value.replace(/^0+(?!$)/, ""))
+              }
+              className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
+            />
+          </div>
+          <div className="bg-green-100 p-4 rounded-lg shadow-inner">
+            <p className="text-sm font-medium text-green-800">
+              Платёж:{" "}
+              <span className="text-lg font-semibold">
+                {microPayment.toLocaleString()} ₸
+              </span>
+            </p>
+            <p className="text-sm font-medium text-green-800">
+              Переплата:{" "}
+              <span className="text-lg font-semibold">
+                {microOverpayment.toLocaleString()} ₸
+              </span>
+            </p>
+          </div>
+        </div>
+      )}
+
+      {/* Credits Tab */}
+      {activeTab === "credits" && (
+        <div className="space-y-4">
+          <div>
+            <label className="block text-sm font-medium text-white mb-1">
+              Сумма кредита (KZT)
+            </label>
+            <input
+              type="text"
+              value={creditAmount}
+              onChange={(e) =>
+                setCreditAmount(e.target.value.replace(/^0+(?!$)/, ""))
+              }
+              className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium text-white mb-1">
+              Срок в месяцах (мес.)
+            </label>
+            <input
+              type="text"
+              value={creditDuration}
+              onChange={(e) =>
+                setCreditDuration(e.target.value.replace(/^0+(?!$)/, ""))
+              }
+              className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium text-white mb-1">
+              Ставка в год, %
+            </label>
+            <input
+              type="text"
+              value={creditYearlyRate}
+              onChange={(e) =>
+                setCreditYearlyRate(e.target.value.replace(/^0+(?!$)/, ""))
+              }
+              className="w-full p-3 border rounded-lg text-gray-800 focus:ring-2 focus:ring-orange-500"
+            />
+          </div>
+          <div className="bg-green-100 p-4 rounded-lg shadow-inner">
+            <p className="text-sm font-medium text-green-800">
+              Платёж:{" "}
+              <span className="text-lg font-semibold">
+                {creditPayment.toLocaleString()} ₸
+              </span>
+            </p>
+            <p className="text-sm font-medium text-green-800">
+              Переплата:{" "}
+              <span className="text-lg font-semibold">
+                {creditOverpayment.toLocaleString()} ₸
+              </span>
+            </p>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

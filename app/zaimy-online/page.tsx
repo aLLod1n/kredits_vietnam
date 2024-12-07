@@ -5,7 +5,7 @@ import { micro } from "../../data/micro";
 
 const Page: FC = () => {
   return (
-    <div>
+    <>
       <Hero img="/assets/zaimonline.jpg" />
       <Credits
         filter={true}
@@ -13,7 +13,7 @@ const Page: FC = () => {
         title="Zaimi Microcredits"
         button="Посмотреть все компании"
       />
-    </div>
+    </>
   );
 };
 
