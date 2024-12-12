@@ -81,31 +81,24 @@ const FAQ1 = () => {
                 className="flex justify-between items-center w-full text-left text-lg font-medium text-black-500"
               >
                 {faq.question}
-                <span
-                  className="text-gray-500"
-                >
-                  ▼
-                </span>
+                <span className="text-gray-500">▼</span>
               </button>
               {activeIndex === index && (
-                <div
-                  className="mt-4 text-gray-600 text-sm"
-                >
-                  {faq.answer}
-                </div>
+                <div className="mt-4 text-gray-600 text-sm">{faq.answer}</div>
               )}
             </div>
           ))}
         </div>
       </div>
       <div className="flex justify-center items-center h-[800px]">
-        <Image
-          src="/assets/FAQ1.jpg"
-          alt="FAQ Illustration"
-          className="w-full h-full object-cover"
-          width={800}
-          height={800}
-        />
+        <div className="relative w-full h-full">
+          <Image
+            src="/assets/FAQ1.jpg"
+            alt="FAQ Illustration"
+            fill
+            style={{ objectFit: "cover" }}
+          />
+        </div>
       </div>
     </div>
   );

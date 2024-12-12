@@ -29,7 +29,7 @@ const Hero = ({ img }: HeroProps) => {
               quality={100}
               width={612}
               height={383}
-              layout="responsive"
+
             />
           </div>
         </div>

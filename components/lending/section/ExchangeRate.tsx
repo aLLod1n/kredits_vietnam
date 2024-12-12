@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 
 type Rates = { [key: string]: number };
 
@@ -82,16 +83,19 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                   >
                     <td className="py-4 px-6 text-gray-800 font-medium border-b border-gray-200 flex items-center gap-2">
                       {flagMap[currency] && (
-                        <img
+                        <Image
                           src={flagMap[currency]}
                           alt={`${currency} flag`}
-                          className="w-6 h-4 rounded"
+                          width={24}
+                          height={24}
                         />
                       )}
                       {currency}
                     </td>
                     <td className="py-4 px-6 text-gray-800 font-medium border-b border-gray-200">
-                      {rates[currency] ? `${rates[currency].toFixed(2)} T` : "N/A"}
+                      {rates[currency]
+                        ? `${rates[currency].toFixed(2)} T`
+                        : "N/A"}
                     </td>
                   </tr>
                 ))}

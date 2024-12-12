@@ -12,7 +12,6 @@ const Partners = () => {
     ).values()
   );
 
-  // Duplicate logos for seamless looping
   const logosToDisplay = uniqueLogos.concat(uniqueLogos);
 
   return (
@@ -25,14 +24,13 @@ const Partners = () => {
           {logosToDisplay.map((logo, index) => (
             <div
               key={`${logo.id}-${index}`}
-              className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 bg-white rounded-lg shadow-md flex items-center justify-center mx-4"
+              className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 bg-white rounded-lg shadow-md flex items-center justify-center mx-4 cursor-pointer"
             >
               <Image
                 src={logo.src}
                 alt={`${logo.id} Logo`}
                 width={128}
                 height={128}
-                objectFit="contain"
                 className="rounded"
               />
             </div>

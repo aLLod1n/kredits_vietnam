@@ -48,7 +48,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             <Image
               src={bank.icon || "/default-icon.png"}
               alt={`${bank.name} logo`}
-              className="w-12 h-12 rounded-full"
+              className="rounded-full"
               width={48}
               height={48}
             />

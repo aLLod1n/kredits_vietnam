@@ -63,18 +63,17 @@ const FAQ2 = () => {
       className="max-w-screen-xl mt-12 mb-6 sm:mt-16 sm:mb-16 px-6 sm:px-8 lg:px-16 mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 fade-up"
       id="faq2"
     >
-      {/* Left Section (Image) */}
       <div className="flex justify-center items-center h-[400px]">
-        <Image
-          src="/assets/FAQ2.jpg"
-          alt="FAQ Illustration"
-          className="w-full h-full object-cover"
-          width={400}
-          height={400}
-        />
+        <div className="relative w-full h-full">
+          <Image
+            src="/assets/FAQ2.jpg"
+            alt="FAQ Illustration"
+            fill
+            style={{ objectFit: "cover" }}
+          />
+        </div>
       </div>
 
-      {/* Right Section */}
       <div>
         <h3 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-6">
           Как выбрать оптимальную компанию по выдаче онлайн-кредита?

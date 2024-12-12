@@ -1,7 +1,20 @@
-import React from "react";
+import { FC } from "react";
+import Credits from "@/components/lending/section/Credits";
+import Hero from "@/components/lending/section/Hero";
+import { micro } from "../../../data/micro";
 
-const page = () => {
-  return <div>page</div>;
+const Page: FC = () => {
+  return (
+    <>
+      <Hero img="/assets/hands.webp" />
+      <Credits
+        filter={true}
+        banks={micro}
+        title="Zaimi Microcredits"
+        button="Посмотреть все компании"
+      />
+    </>
+  );
 };
 
-export default page;
+export default Page;
