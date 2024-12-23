@@ -65,11 +65,17 @@ const Header = () => {
                   ].map((item, index, array) => (
                     <li
                       key={item.href}
-                      className={`px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-500 hover:text-white transition duration-200 ease-in-out cursor-pointer ${
-                        index === 0 ? "rounded-t-lg" : ""
-                      } ${index === array.length - 1 ? "rounded-b-lg" : ""}`}
+                      className={`${index === 0 ? "rounded-t-lg" : ""} ${
+                        index === array.length - 1 ? "rounded-b-lg" : ""
+                      }`}
                     >
-                      <Link href={item.href}>{item.label}</Link>
+                      <Link
+                        href={item.href}
+                        aria-label={`Navigate to ${item.label}`}
+                        className={`block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-blue-500 hover:text-white transition duration-200 ease-in-out cursor-pointer`}
+                      >
+                        {item.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>

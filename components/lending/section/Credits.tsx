@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import BankCard from "../../card/Bankcard";
 import ButtonPrimary from "../../button/ButtonPrimary";
 import Link from "next/link";
@@ -16,16 +16,18 @@ interface Bank {
   details?: {
     product?: string;
     description?: string;
-    amount?: string;
-    term?: string;
+    amount?: string; // e.g., "20 000 – 300 000 ₸"
+    term?: string; // e.g., "5 – 30 дн.", "до 30 дн."
     rate?: string;
     GESV?: string;
     repayment?: string;
     advantages?: string[];
     organization_info?: {
-      address?: string;
       phone?: string;
+      address?: string;
       website?: string;
+      license?: string;
+      BIN?: string;
     };
     updated_at?: string;
   };
@@ -36,27 +38,129 @@ interface CraditsProps {
   title: string;
   button: string;
   filter: boolean;
+  moreButton: boolean;
 }
 
-const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
+// Helper functions to parse amount and term
+const parseAmount = (
+  amountStr: string
+): { min: number; max: number } | null => {
+  const cleanStr = amountStr.replace(/[^\d–\-]/g, "");
+
+  if (cleanStr.includes("–")) {
+    const parts = cleanStr.split("–");
+    const min = parseInt(parts[0].replace(/\s/g, ""), 10);
+    const max = parseInt(parts[1].replace(/\s/g, ""), 10);
+    return { min, max };
+  } else if (cleanStr.startsWith("от")) {
+    // "от 20000"
+    const min = parseInt(cleanStr.replace("от", "").replace(/\s/g, ""), 10);
+    return { min, max: Infinity };
+  } else if (cleanStr.startsWith("до")) {
+    // "до 30000"
+    const max = parseInt(cleanStr.replace("до", "").replace(/\s/g, ""), 10);
+    return { min: 0, max };
+  } else {
+    return null;
+  }
+};
+
+const parseTerm = (termStr: string): { min: number; max: number } | null => {
+  // Handle 'до' (up to)
+  const matchUpTo = termStr.match(/до\s*(\d+)\s*дн\./);
+  if (matchUpTo) {
+    const max = parseInt(matchUpTo[1], 10);
+    return { min: 0, max };
+  }
+
+  // Handle 'от' (from)
+  const matchFrom = termStr.match(/от\s*(\d+)\s*дн\./);
+  if (matchFrom) {
+    const min = parseInt(matchFrom[1], 10);
+    return { min, max: Infinity };
+  }
+
+  // Handle range
+  const matchRange = termStr.match(/(\d+)\s*–\s*(\d+)\s*дн\./);
+  if (matchRange) {
+    const min = parseInt(matchRange[1], 10);
+    const max = parseInt(matchRange[2], 10);
+    return { min, max };
+  }
+
+  return null;
+};
+
+const Cradits = ({
+  banks,
+  title,
+  button,
+  filter,
+  moreButton,
+}: CraditsProps) => {
   const [showPopup, setShowPopup] = useState(false);
-  const [bank, setBank] = useState<{
-    icon?: string;
-    name?: string;
-    details?: {
-      product?: string;
-      amount?: string;
-      term?: string;
-      rate?: string;
-      GESV?: string;
-      organization_info?: {
-        address?: string;
-        phone?: string;
-        website?: string;
-      };
-      advantages?: string[];
-    };
-  } | null>(null);
+  const [selectedBank, setSelectedBank] = useState<Bank | null>(null);
+
+  // Filter state
+  const [loanAmount, setLoanAmount] = useState<number | "">("");
+  const [duration, setDuration] = useState<number | "">("");
+  const [timeUnit, setTimeUnit] = useState<string>("day");
+
+  // Filtered banks
+  const [filteredBanks, setFilteredBanks] = useState<Bank[]>(banks);
+
+  // Effect to filter banks based on loanAmount and duration
+  useEffect(() => {
+    let filtered = banks;
+
+    // Calculate user duration in days
+    let userDurationInDays = 0;
+    if (duration !== "") {
+      userDurationInDays = duration;
+      if (timeUnit === "month") userDurationInDays *= 30;
+      if (timeUnit === "year") userDurationInDays *= 365;
+    }
+
+    // Filter by loan amount
+    if (loanAmount !== "") {
+      filtered = filtered.filter((bank) => {
+        if (!bank.details?.amount) return false;
+        const parsedAmount = parseAmount(bank.details.amount);
+        if (!parsedAmount) return false;
+        return parsedAmount.max >= loanAmount;
+      });
+    }
+
+    // Filter by duration
+    if (duration !== "") {
+      filtered = filtered.filter((bank) => {
+        if (!bank.details?.term) return false;
+        const parsedTerm = parseTerm(bank.details.term);
+        if (!parsedTerm) return false;
+        return (
+          parsedTerm.min <= userDurationInDays &&
+          parsedTerm.max >= userDurationInDays
+        );
+      });
+    }
+
+    setFilteredBanks(filtered);
+  }, [loanAmount, duration, timeUnit, banks]);
+
+  // Handler to update filter criteria from Filter component
+  const handleFilter = ({
+    loanAmount,
+    duration,
+    timeUnit,
+  }: {
+    loanAmount: number | "";
+    duration: number | "";
+    timeUnit: string;
+  }) => {
+    setLoanAmount(loanAmount);
+    setDuration(duration);
+    setTimeUnit(timeUnit);
+  };
 
   const togglePopup = () => {
     setShowPopup(!showPopup);
@@ -71,115 +175,142 @@ const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
         <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">
           {title}
         </h2>
-        <p className="text-base text-gray-600 leading-relaxed mb-6  pb-2">
+        <p className="text-base text-gray-600 leading-relaxed mb-6 pb-2">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere vitae
           laborum voluptates aut ea rerum esse qui, quo alias possimus, quam
           aliquid nam, earum suscipit non magnam tempora itaque corporis.
         </p>
-        {filter && <Filter />}
+        {filter && (
+          <Filter
+            loanAmount={loanAmount}
+            duration={duration}
+            timeUnit={timeUnit}
+            onFilter={handleFilter}
+          />
+        )}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-          {banks?.map((bank, index) => (
-            <BankCard
-              key={`${bank.name} + ${index}`}
-              bank={bank}
-              setBank={setBank}
-              togglePopup={togglePopup}
-            />
-          ))}
-        </div>
-        <Link href="/zaimy-online" className="flex justify-center">
-          {button && (
-            <ButtonPrimary className="w-full bg-white text-black border border-blue-500">
-              {button}
-            </ButtonPrimary>
+          {filteredBanks.length > 0 ? (
+            filteredBanks.map((bank, index) => (
+              <BankCard
+                key={`${bank.name}-${index}`}
+                bank={bank}
+                setBank={setSelectedBank}
+                togglePopup={togglePopup}
+              />
+            ))
+          ) : (
+            <p className="col-span-full text-center text-gray-500">
+              Нет банков, соответствующих вашим критериям.
+            </p>
           )}
-        </Link>
+        </div>
+        {moreButton && (
+          <Link href="/zaimy-online" className="flex justify-center">
+            {button && (
+              <ButtonPrimary className="w-full bg-white text-black border border-blue-500">
+                {button}
+              </ButtonPrimary>
+            )}
+          </Link>
+        )}
       </div>
-      <Popup isVisible={showPopup} onClose={togglePopup}>
-        <header className="border-b pb-4 flex items-center gap-4">
-          <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
-            <img
-              src={bank?.icon || "/default-icon.png"}
-              alt={bank?.name}
-              className="w-12 h-12 object-contain"
-            />
-          </div>
-          <div>
-            <h2 className="text-2xl font-bold text-gray-900">{bank?.name}</h2>
-            <p className="text-sm text-gray-500">{bank?.details?.product}</p>
-          </div>
-        </header>
-
-        <div className="mt-6">
-          <details className="border rounded-lg mb-4" open>
-            <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-              Условия
-            </summary>
-            <div className="p-4 space-y-2">
-              <p>
-                <strong>Сумма:</strong> {bank?.details?.amount || "N/A"}
-              </p>
-              <p>
-                <strong>Срок:</strong> {bank?.details?.term || "N/A"}
-              </p>
-              <p>
-                <strong>Ставка:</strong> {bank?.details?.rate || "N/A"}
-              </p>
-              <p>
-                <strong>ГЭСВ:</strong> {bank?.details?.GESV || "N/A"}
+      {selectedBank && (
+        <Popup isVisible={showPopup} onClose={togglePopup}>
+          <header className="border-b pb-4 flex items-center gap-4">
+            <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
+              <img
+                src={selectedBank.icon || "/default-icon.png"}
+                alt={selectedBank.name}
+                className="w-12 h-12 object-contain"
+              />
+            </div>
+            <div>
+              <h2 className="text-2xl font-bold text-gray-900">
+                {selectedBank.name}
+              </h2>
+              <p className="text-sm text-gray-500">
+                {selectedBank.details?.product}
               </p>
             </div>
-          </details>
+          </header>
 
-          <details className="border rounded-lg mb-4" open>
-            <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-              Об организации
-            </summary>
-            <div className="p-4 space-y-2">
-              <p>
-                <strong>Адрес:</strong>{" "}
-                {bank?.details?.organization_info?.address || "N/A"}
-              </p>
-              <p>
-                <strong>Телефон:</strong>{" "}
-                {bank?.details?.organization_info?.phone || "N/A"}
-              </p>
-              <p>
-                <strong>Веб-сайт:</strong>{" "}
-                <a
-                  href={bank?.details?.organization_info?.website || "#"}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-blue-600 underline hover:text-blue-800"
-                >
-                  {bank?.details?.organization_info?.website || "N/A"}
-                </a>
-              </p>
-            </div>
-          </details>
-
-          {bank?.details?.advantages && bank.details.advantages.length > 0 && (
+          <div className="mt-6">
             <details className="border rounded-lg mb-4" open>
               <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-                Преимущества
+                Условия
               </summary>
               <div className="p-4 space-y-2">
-                <ul className="list-disc pl-6 text-gray-700">
-                  {bank?.details.advantages.map((adv: string, idx: number) => (
-                    <li key={idx}>{adv}</li>
-                  ))}
-                </ul>
+                <p>
+                  <strong>Сумма:</strong>{" "}
+                  {selectedBank.details?.amount || "N/A"}
+                </p>
+                <p>
+                  <strong>Срок:</strong> {selectedBank.details?.term || "N/A"}
+                </p>
+                <p>
+                  <strong>Ставка:</strong> {selectedBank.details?.rate || "N/A"}
+                </p>
+                <p>
+                  <strong>ГЭСВ:</strong> {selectedBank.details?.GESV || "N/A"}
+                </p>
               </div>
             </details>
-          )}
-        </div>
 
-        <footer className="border-t pt-4 flex justify-end">
-          <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
-            Подать заявку
-          </ButtonSecondary>
-        </footer>
-      </Popup>
+            <details className="border rounded-lg mb-4" open>
+              <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                Об организации
+              </summary>
+              <div className="p-4 space-y-2">
+                <p>
+                  <strong>Адрес:</strong>{" "}
+                  {selectedBank.details?.organization_info?.address || "N/A"}
+                </p>
+                <p>
+                  <strong>Телефон:</strong>{" "}
+                  {selectedBank.details?.organization_info?.phone || "N/A"}
+                </p>
+                <p>
+                  <strong>Веб-сайт:</strong>{" "}
+                  <a
+                    href={
+                      selectedBank.details?.organization_info?.website || "#"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 underline hover:text-blue-800"
+                  >
+                    {selectedBank.details?.organization_info?.website || "N/A"}
+                  </a>
+                </p>
+              </div>
+            </details>
+
+            {selectedBank.details?.advantages &&
+              selectedBank.details.advantages.length > 0 && (
+                <details className="border rounded-lg mb-4" open>
+                  <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                    Преимущества
+                  </summary>
+                  <div className="p-4 space-y-2">
+                    <ul className="list-disc pl-6 text-gray-700">
+                      {selectedBank.details.advantages.map(
+                        (adv: string, idx: number) => (
+                          <li key={idx}>{adv}</li>
+                        )
+                      )}
+                    </ul>
+                  </div>
+                </details>
+              )}
+          </div>
+
+          <footer className="border-t pt-4 flex justify-end">
+            <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
+              Подать заявку
+            </ButtonSecondary>
+          </footer>
+        </Popup>
+      )}
     </>
   );
 };

@@ -39,6 +39,7 @@ const Lending = ({
       <Hero img="/assets/hero.jpg" />
       <Partners />
       <Cradits
+        moreButton={true}
         filter={false}
         banks={firstFourMicro}
         title="Кредиты онлайн"
@@ -46,12 +47,14 @@ const Lending = ({
       />
 
       <Cradits
+        moreButton={true}
         filter={false}
         banks={firstFourMicro}
         title="Микрокредиты онлайн"
         button="Посмотреть все компании"
       />
       <Cradits
+        moreButton={true}
         banks={fourUniqueBanks}
         title="Долгосрочные кредиты"
         button=""
