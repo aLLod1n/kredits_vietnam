@@ -91,13 +91,7 @@ const parseTerm = (termStr: string): { min: number; max: number } | null => {
   return null;
 };
 
-const Cradits = ({
-  banks,
-  title,
-  button,
-  filter,
-  moreButton,
-}: CraditsProps) => {
+const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => {
   const [showPopup, setShowPopup] = useState(false);
   const [selectedBank, setSelectedBank] = useState<Bank | null>(null);
 

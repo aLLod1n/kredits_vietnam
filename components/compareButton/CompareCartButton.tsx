@@ -30,31 +30,40 @@ export default function CompareCartButton() {
     <>
       <div
         className="
-          fixed bottom-8 right-8
-          flex items-center gap-2
-          bg-blue-600 text-white 
-          rounded-full
-          px-4 py-2
-          shadow-md
-        "
+    fixed bottom-8 right-8
+    flex
+    bg-blue-600 text-white 
+    rounded-lg
+    shadow-lg
+    z-50
+    overflow-hidden
+    w-48 md:w-64
+  "
       >
         <button
           onClick={handleOpenModal}
           className="
-            flex items-center gap-2
-            hover:bg-blue-700 transition-colors
-            px-3 py-1 rounded-md
-            focus:outline-none
-          "
+      flex-1
+      bg-teal-500 hover:bg-teal-600
+      text-white font-semibold
+      py-3
+      transition-colors duration-200
+      focus:outline-none focus:ring-2 focus:ring-green-400
+      flex items-center justify-center
+      gap-2
+    "
           title="Сравнить"
+          aria-label="Сравнить выбранные банки"
         >
           <span>Сравнить</span>
           <span
             className="
-              bg-red-500 text-white
-              rounded-full w-5 h-5
-              text-xs flex items-center justify-center
-            "
+        bg-red-500 text-white
+        rounded-full w-5 h-5
+        text-xs flex items-center justify-center
+        font-bold
+      "
+            aria-label={`${count} выбранных банков`}
           >
             {count}
           </span>
@@ -63,12 +72,17 @@ export default function CompareCartButton() {
         <button
           onClick={handleClear}
           className="
-            flex items-center gap-2
-            hover:bg-blue-700 transition-colors
-            px-3 py-1 rounded-md
-            focus:outline-none
-          "
+      flex-1
+      bg-gray-600 hover:bg-gray-700
+      text-white font-semibold
+      py-3
+      transition-colors duration-200
+      focus:outline-none focus:ring-2 focus:ring-gray-400
+      flex items-center justify-center
+      gap-2
+    "
           title="Очистить"
+          aria-label="Очистить выбранные банки"
         >
           <span>Очистить</span>
         </button>

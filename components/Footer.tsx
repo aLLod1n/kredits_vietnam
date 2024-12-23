@@ -32,7 +32,9 @@ const Footer = () => {
               </div>
             ))}
           </div>
-          <p className="mt-4 text-gray-300">&copy; {new Date().getFullYear()} - Kredits</p>
+          <p className="mt-4 text-gray-300">
+            &copy; {new Date().getFullYear()} - Kredits
+          </p>
         </div>
 
         {/* Links Section */}
@@ -57,9 +59,7 @@ const Footer = () => {
             <li className="hover:text-orange-300 transition">
               Полезные ресурсы
             </li>
-            <li className="hover:text-orange-300 transition">
-              расположение
-            </li>
+            <li className="hover:text-orange-300 transition">расположение</li>
           </ul>
         </div>
 
@@ -78,10 +78,16 @@ const Footer = () => {
         <div className="flex flex-col sm:flex-row justify-between items-center text-gray-200 text-sm">
           <span>Sales@ZAIMYINFO.KZ</span>
           <div className="flex space-x-4 mt-4 sm:mt-0">
-            <Link href="/terms-of-use" className="hover:text-orange-300 transition">
+            <Link
+              href="/terms-of-use"
+              className="hover:text-orange-300 transition"
+            >
               Условия обслуживания
             </Link>
-            <Link href="/privacy-policy" className="hover:text-orange-300 transition">
+            <Link
+              href="/privacy-policy"
+              className="hover:text-orange-300 transition"
+            >
               Политика конфиденциальности
             </Link>
           </div>
