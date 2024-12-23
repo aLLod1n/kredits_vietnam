@@ -30,6 +30,7 @@ const Lending = ({
       (bank, index, self) =>
         self.findIndex((b) => b.bank === bank.bank) === index
     )
+    .map((bank) => ({ ...bank, name: bank.bank }))
     .slice(0, 4);
 
   return (
