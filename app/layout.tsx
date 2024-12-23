@@ -3,6 +3,8 @@ import { Roboto } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { ReduxProvider } from "@/store/ReduxProvider";
+import CompareCartButton from "@/components/compareButton/CompareCartButton";
 
 const roboto = Roboto({
   subsets: ["latin"],
@@ -34,9 +36,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={roboto.className}>
-        <Header />
-        {children}
-        <Footer />
+        <ReduxProvider>
+          <Header />
+          {children}
+          <Footer />
+          <CompareCartButton />
+        </ReduxProvider>
       </body>
     </html>
   );

@@ -10,7 +10,7 @@ import Popup from "@/components/popup/Popup";
 
 interface Bank {
   organization?: string;
-  name?: string;
+  name: string;
   icon?: string;
   rating?: string;
   details?: {
@@ -109,8 +109,9 @@ const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
             <p className="text-sm text-gray-500">{bank?.details?.product}</p>
           </div>
         </header>
+
         <div className="mt-6">
-          <details className="border rounded-lg mb-4">
+          <details className="border rounded-lg mb-4" open>
             <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
               Условия
             </summary>
@@ -130,7 +131,7 @@ const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
             </div>
           </details>
 
-          <details className="border rounded-lg mb-4">
+          <details className="border rounded-lg mb-4" open>
             <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
               Об организации
             </summary>
@@ -158,7 +159,7 @@ const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
           </details>
 
           {bank?.details?.advantages && bank.details.advantages.length > 0 && (
-            <details className="border rounded-lg mb-4">
+            <details className="border rounded-lg mb-4" open>
               <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
                 Преимущества
               </summary>
@@ -172,6 +173,7 @@ const Cradits = ({ banks, title, button, filter }: CraditsProps) => {
             </details>
           )}
         </div>
+
         <footer className="border-t pt-4 flex justify-end">
           <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
             Подать заявку

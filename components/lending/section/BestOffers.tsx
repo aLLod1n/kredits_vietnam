@@ -22,7 +22,7 @@ const BestOffers = () => {
     dotsClass: "slick-dots w-max absolute -bottom-8",
     infinite: true,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 5,
     slidesToScroll: 1,
     responsive: [
       {
