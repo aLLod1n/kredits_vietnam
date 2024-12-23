@@ -8,6 +8,7 @@ const Page: FC = () => {
     <>
       <Hero img="/assets/hands.webp" />
       <Credits
+        moreButton={false}
         filter={true}
         banks={micro}
         title="Zaimi Microcredits"
