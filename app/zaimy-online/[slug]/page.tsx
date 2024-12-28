@@ -20,7 +20,15 @@ const CompanyPage = async ({ params }: Params) => {
   const companies = JSON.parse(jsonData);
 
   // Find the company by slug
-  const company = companies.find((c) => c.slug === slug);
+  interface Company {
+    slug: string;
+    name: string;
+    // Add other properties of the company as needed
+  }
+
+  const company: Company | undefined = companies.find(
+    (c: Company) => c.slug === slug
+  );
 
   if (!company) {
     notFound(); // Triggers a 404 page
