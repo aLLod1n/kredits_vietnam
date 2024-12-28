@@ -1,8 +1,29 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 
 interface Bank {
+  organization?: string;
   name: string;
-  // ...any other fields you need
+  icon?: string;
+  rating?: string;
+  slug: string;
+  details?: {
+    product?: string;
+    description?: string;
+    amount?: string; // e.g., "20 000 – 300 000 ₸"
+    term?: string; // e.g., "5 – 30 дн.", "до 30 дн."
+    rate?: string;
+    GESV?: string;
+    repayment?: string;
+    advantages?: string[];
+    organization_info?: {
+      phone?: string;
+      address?: string;
+      website?: string;
+      license?: string;
+      BIN?: string;
+    };
+    updated_at?: string;
+  };
 }
 
 interface ComparisonState {
