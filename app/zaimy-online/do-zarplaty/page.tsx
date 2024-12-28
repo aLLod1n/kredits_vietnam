@@ -10,7 +10,7 @@ const Page: FC = () => {
       <Credits
         moreButton={false}
         filter={true}
-        banks={micro}
+        banks={micro.filter(bank => bank.slug !== undefined)}
         title="Zaimi Microcredits"
         button="Посмотреть все компании"
       />
