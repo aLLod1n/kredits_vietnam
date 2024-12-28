@@ -24,13 +24,20 @@ const Lending = ({
   error: string | null;
 }) => {
   useFade({ direction: "up", options: [".fade-up"] });
-  const firstFourMicro = micro.slice(0, 4);
+  const firstFourMicro = micro.slice(0, 4).map((item) => ({
+    ...item,
+    slug: item.slug || "",
+  }));
   const fourUniqueBanks = banks
     .filter(
       (bank, index, self) =>
         self.findIndex((b) => b.bank === bank.bank) === index
     )
-    .map((bank) => ({ ...bank, name: bank.bank }))
+    .map((bank) => ({ 
+      ...bank, 
+      name: bank.bank, 
+      slug: 'slug' in bank && typeof bank.slug === 'string' ? bank.slug : "" 
+    }))
     .slice(0, 4);
 
   return (

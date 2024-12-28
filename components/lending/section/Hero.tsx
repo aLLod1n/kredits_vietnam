@@ -8,33 +8,35 @@ interface HeroProps {
 
 const Hero = ({ img }: HeroProps) => {
   return (
-    <div
-      className="max-w-screen-xl mt-24 px-8 xl:px-16 mx-auto fade-up"
+    <section
+      className="max-w-screen-xl mt-12 px-4 sm:px-6 lg:px-8 mx-auto fade-up"
       id="about"
     >
-      <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-8">
-        <div className=" flex flex-col justify-center items-start row-start-2 sm:row-start-1">
-          <h1 className="text-3xl lg:text-4xl xl:text-5xl font-semibold text-black-500-600 leading-normal">
+      <div className="flex flex-col-reverse sm:flex-row items-center gap-8">
+        {/* Text Content */}
+        <div className="w-full sm:w-1/2 flex flex-col justify-center">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-gray-800 leading-tight">
             Все онлайн кредиты в Казахстане
           </h1>
-          <p className="text-black text-2xl mt-4 mb-6">
+          <p className="text-gray-600 text-lg sm:text-xl mt-4 mb-6">
             Сравните все онлайн-кредиты в одном месте.
           </p>
         </div>
-        <div className="flex w-full">
-          <div className="h-full w-full">
+
+        <div className="w-full sm:w-1/2">
+          <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[450px]">
             <Image
               src={img}
-              alt="VPN Illustrasi"
+              alt="VPN Illustration"
+              layout="fill"
+              objectFit="contain"
               quality={100}
-              width={612}
-              height={383}
-
+              priority
             />
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

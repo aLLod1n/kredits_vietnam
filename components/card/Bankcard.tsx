@@ -6,8 +6,10 @@ import Image from "next/image";
 import { useDispatch, useSelector } from "react-redux";
 import { addBank, removeBank } from "../../store/slices/comparisonSlice";
 import { RootState } from "../../store/store";
+import Link from "next/link";
 
 interface Bank {
+  slug: string;
   organization?: string;
   name: string;
   icon?: string;
@@ -61,9 +63,9 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
   return (
     <div className="p-6 bg-blue-500 shadow-md rounded-lg flex flex-col justify-between text-left text-white hover:shadow-lg transition-all">
       <div className="flex items-center justify-between gap-4 mb-4 border-b pb-4">
-        <a
-          href={bank?.details?.organization_info?.website}
-          target="_blank"
+        <Link
+          href={`/zaimy-online/${bank?.slug}`}
+          passHref
           rel="noopener noreferrer"
           className="block"
         >
@@ -74,16 +76,16 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             width={48}
             height={48}
           />
-        </a>
+        </Link>
         <div className="flex flex-col flex-1">
-          <a
-            href={bank?.details?.organization_info?.website}
-            target="_blank"
+          <Link
+            href={`/zaimy-online/${bank?.slug}`}
+            passHref
             rel="noopener noreferrer"
             className="text-lg font-bold text-white hover:underline mb-1"
           >
             {bank.name}
-          </a>
+          </Link>
           <div className="flex items-center text-sm">
             <span className="flex items-center">{bank?.rating} ⭐</span>
           </div>

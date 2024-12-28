@@ -12,6 +12,7 @@ const Partners = () => {
     ).values()
   );
 
+  // Duplicate logos to create a seamless marquee effect
   const logosToDisplay = uniqueLogos.concat(uniqueLogos);
 
   return (
@@ -31,7 +32,7 @@ const Partners = () => {
                 alt={`${logo.id} Logo`}
                 width={128}
                 height={128}
-                className="rounded"
+                className="rounded object-contain"
               />
             </div>
           ))}
@@ -51,6 +52,41 @@ const Partners = () => {
           animation: marquee 60s linear infinite;
           display: flex;
           will-change: transform;
+          /* Ensure the marquee pauses when hovered */
+          transition: animation-play-state 0.3s ease;
+        }
+
+        /* Pause the animation when hovered */
+        .animate-marquee:hover {
+          animation-play-state: paused;
+        }
+
+        /* Adjust animation duration for smaller screens */
+        @media (max-width: 640px) {
+          .animate-marquee {
+            animation: marquee 60s linear infinite;
+          }
+        }
+
+        /* Optional: Pause animation on hover only for devices that support hover */
+        @media (hover: hover) and (pointer: fine) {
+          .animate-marquee:hover {
+            animation-play-state: paused;
+          }
+        }
+
+        /* Ensure the marquee loops seamlessly by duplicating logos */
+        .animate-marquee::after {
+          content: "";
+          display: block;
+          width: 100%;
+        }
+
+        /* Reduce motion for users who prefer it */
+        @media (prefers-reduced-motion: reduce) {
+          .animate-marquee {
+            animation: none;
+          }
         }
       `}</style>
     </div>

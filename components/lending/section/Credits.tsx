@@ -13,6 +13,7 @@ interface Bank {
   name: string;
   icon?: string;
   rating?: string;
+  slug: string;
   details?: {
     product?: string;
     description?: string;
@@ -91,7 +92,13 @@ const parseTerm = (termStr: string): { min: number; max: number } | null => {
   return null;
 };
 
-const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => {
+const Cradits = ({
+  banks,
+  title,
+  button,
+  filter,
+  moreButton,
+}: CraditsProps) => {
   const [showPopup, setShowPopup] = useState(false);
   const [selectedBank, setSelectedBank] = useState<Bank | null>(null);
 
@@ -163,13 +170,13 @@ const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => 
   return (
     <>
       <div
-        className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto flex flex-col fade-up"
+        className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col fade-up"
         id="banks"
       >
-        <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed text-gray-800 mb-6 sm:mb-8">
           {title}
         </h2>
-        <p className="text-base text-gray-600 leading-relaxed mb-6 pb-2">
+        <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4 sm:mb-6 pb-2">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere vitae
           laborum voluptates aut ea rerum esse qui, quo alias possimus, quam
           aliquid nam, earum suscipit non magnam tempora itaque corporis.
@@ -210,7 +217,7 @@ const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => 
       </div>
       {selectedBank && (
         <Popup isVisible={showPopup} onClose={togglePopup}>
-          <header className="border-b pb-4 flex items-center gap-4">
+          <header className="border-b pb-4 flex items-center gap-2">
             <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
               <img
                 src={selectedBank.icon || "/default-icon.png"}
@@ -228,12 +235,12 @@ const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => 
             </div>
           </header>
 
-          <div className="mt-6">
-            <details className="border rounded-lg mb-4" open>
-              <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+          <div className="mt-2">
+            <details className="border rounded-lg mb-2" open>
+              <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
                 Условия
               </summary>
-              <div className="p-4 space-y-2">
+              <div className="p-2 space-y-2">
                 <p>
                   <strong>Сумма:</strong>{" "}
                   {selectedBank.details?.amount || "N/A"}
@@ -250,11 +257,11 @@ const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => 
               </div>
             </details>
 
-            <details className="border rounded-lg mb-4" open>
-              <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+            <details className="border rounded-lg mb-2" open>
+              <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
                 Об организации
               </summary>
-              <div className="p-4 space-y-2">
+              <div className="p-2 space-y-2">
                 <p>
                   <strong>Адрес:</strong>{" "}
                   {selectedBank.details?.organization_info?.address || "N/A"}
@@ -281,11 +288,11 @@ const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => 
 
             {selectedBank.details?.advantages &&
               selectedBank.details.advantages.length > 0 && (
-                <details className="border rounded-lg mb-4" open>
-                  <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                <details className="border rounded-lg mb-2" open>
+                  <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
                     Преимущества
                   </summary>
-                  <div className="p-4 space-y-2">
+                  <div className="p-2 space-y-2">
                     <ul className="list-disc pl-6 text-gray-700">
                       {selectedBank.details.advantages.map(
                         (adv: string, idx: number) => (
@@ -297,9 +304,8 @@ const Cradits = ({ banks, title, button, filter, moreButton }: CraditsProps) => 
                 </details>
               )}
           </div>
-
-          <footer className="border-t pt-4 flex justify-end">
-            <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
+          <footer className="border-t pt-2 flex justify-end">
+            <ButtonSecondary className="px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
               Подать заявку
             </ButtonSecondary>
           </footer>

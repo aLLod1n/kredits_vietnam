@@ -6,38 +6,38 @@ import { blogs } from "../../data/blogs"; // Import your blogs array
 
 const Blog = () => {
   return (
-    <div className="max-w-screen-xl mt-24 px-8 xl:px-16 mx-auto fade-up">
-      <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-8 py-12 sm:py-16">
-        <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1">
-          <h1 className="text-4xl lg:text-5xl font-semibold text-gray-900 leading-normal mb-6">
+    <div className="max-w-screen-xl mt-24 px-4 sm:px-6 lg:px-8 mx-auto fade-up">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+        <div className="flex flex-col justify-center items-start">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-gray-900 leading-tight mb-4">
             Welcome to Our Blog
           </h1>
-          <p className="text-lg text-gray-700 leading-relaxed mb-8">
+          <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
             Discover insights, tips, and updates from our team. Explore articles
             tailored to your interests.
           </p>
         </div>
-        <div className="flex w-full">
-          <div className="h-full w-full">
+        <div className="flex justify-center items-center">
+          <div className="w-full h-64 sm:h-80 lg:h-96 relative">
             <Image
               src="/assets/blog.png"
               alt="Blog Illustration"
-              quality={100}
-              width={600}
-              height={400}
-              layout="responsive"
+              layout="fill"
+              objectFit="cover"
+              className="rounded-lg"
+              priority
             />
           </div>
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {blogs.map((blog) => (
           <div
-            className="flex flex-col bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+            className="flex flex-col bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
             key={blog.link}
           >
-            <Link href={`/blog/${blog.link}`}>
+            <Link href={`/blog/${blog.link}`} className="flex-1">
               <div className="relative h-48">
                 <Image
                   src={blog.image}
@@ -47,11 +47,11 @@ const Blog = () => {
                   className="rounded-t-lg"
                 />
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">
+              <div className="p-4">
+                <h3 className="text-xl font-semibold text-gray-800 mb-2">
                   {blog.title}
                 </h3>
-                <p className="text-gray-600 text-sm mb-4 line-clamp-3">
+                <p className="text-gray-600 text-sm sm:text-base line-clamp-3">
                   {blog.description}
                 </p>
               </div>

@@ -1,5 +1,6 @@
 export const micro = [
   {
+    slug: "credit-365",
     organization: "ТОО «МФО «Credit365 Kazakhstan»",
     name: "Credit 365",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Credit_365_c8b832449a.svg",
@@ -29,6 +30,7 @@ export const micro = [
     },
   },
   {
+    slug: "acredit",
     organization: "ТОО «Микрофинансовая организация «AUTO SIYLIQ FINANCE»",
     name: "ACredit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Acredit_60fee11985.svg",

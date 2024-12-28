@@ -46,11 +46,11 @@ const Filter = ({ loanAmount, duration, timeUnit, onFilter }: FilterProps) => {
   };
 
   return (
-    <div className="p-6 border border-gray-200 rounded-lg bg-white shadow-lg mb-8">
-      <h3 className="text-lg font-semibold text-gray-800 mb-4">
+    <div className="p-4 sm:p-6 border border-gray-200 rounded-lg bg-white shadow-lg mb-8">
+      <h3 className="text-lg sm:text-xl font-semibold text-gray-800 mb-4">
         Фильтр Поиска
       </h3>
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         <div className="flex flex-col">
           <label
             htmlFor="loanAmount"
@@ -69,7 +69,7 @@ const Filter = ({ loanAmount, duration, timeUnit, onFilter }: FilterProps) => {
               )
             }
             placeholder="Введите сумму"
-            className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-200"
+            className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-200"
           />
         </div>
 
@@ -91,7 +91,7 @@ const Filter = ({ loanAmount, duration, timeUnit, onFilter }: FilterProps) => {
               )
             }
             placeholder="Введите срок"
-            className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-200"
+            className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-200"
           />
         </div>
 
@@ -106,28 +106,28 @@ const Filter = ({ loanAmount, duration, timeUnit, onFilter }: FilterProps) => {
             id="timeUnit"
             value={localTimeUnit}
             onChange={(e) => setLocalTimeUnit(e.target.value)}
-            className="w-full border border-gray-300 rounded-md px-4 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-200"
+            className="w-full border border-gray-300 rounded-md px-3 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-200"
           >
             <option value="day">День</option>
             <option value="month">Месяц</option>
             <option value="year">Год</option>
           </select>
         </div>
+      </div>
 
-        <div className="flex flex-col justify-end gap-4">
-          <button
-            onClick={handleApplyFilter}
-            className="bg-teal-500 hover:bg-teal-600 text-white font-semibold px-6 py-3 rounded-md shadow-md focus:outline-none focus:ring-2 focus:ring-teal-400 transition-transform duration-200 transform hover:scale-105"
-          >
-            Применить
-          </button>
-          <button
-            onClick={handleResetFilter}
-            className="bg-amber-500 hover:bg-amber-600 text-white font-semibold px-6 py-3 rounded-md shadow-md focus:outline-none focus:ring-2 focus:ring-amber-400 transition-transform duration-200 transform hover:scale-105"
-          >
-            Сбросить
-          </button>
-        </div>
+      <div className="mt-4 flex flex-col sm:flex-row gap-4">
+        <button
+          onClick={handleApplyFilter}
+          className="flex-1 bg-teal-500 hover:bg-teal-600 text-white font-semibold px-4 py-2 rounded-md shadow-md focus:outline-none focus:ring-2 focus:ring-teal-400"
+        >
+          Применить
+        </button>
+        <button
+          onClick={handleResetFilter}
+          className="flex-1 bg-amber-500 hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-md shadow-md focus:outline-none focus:ring-2 focus:ring-amber-400"
+        >
+          Сбросить
+        </button>
       </div>
     </div>
   );

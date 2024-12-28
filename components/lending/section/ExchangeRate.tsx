@@ -47,29 +47,29 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
 
   return (
     <div
-      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto fade-up"
+      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto fade-up"
       id="exchange-rates"
     >
-      <h2 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 mb-8">
+      <h2 className="text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed text-gray-800 mb-6 sm:mb-8">
         Курсы валют
       </h2>
 
       {error ? (
-        <div className="text-red-600 text-center text-lg font-semibold">
+        <div className="text-red-600 text-center text-lg sm:text-xl font-semibold">
           {error}
         </div>
       ) : (
-        <div className="flex flex-col md:flex-row gap-10">
+        <div className="flex flex-col md:flex-row gap-8 sm:gap-10">
           {/* Left Side: Rates Table */}
           <div className="flex-1 overflow-x-auto">
             <table className="w-full bg-white rounded-lg shadow-md border-collapse border border-gray-300">
               <thead>
                 <tr className="bg-blue-600 text-white text-left">
-                  <th className="py-4 px-6 font-semibold text-sm tracking-wide border-b border-gray-200">
-                    Currency
+                  <th className="py-3 px-4 sm:px-6 font-semibold text-sm sm:text-base tracking-wide border-b border-gray-200">
+                    Валюта
                   </th>
-                  <th className="py-4 px-6 font-semibold text-sm tracking-wide border-b border-gray-200">
-                    Rate (KZT)
+                  <th className="py-3 px-4 sm:px-6 font-semibold text-sm sm:text-base tracking-wide border-b border-gray-200">
+                    Курс (KZT)
                   </th>
                 </tr>
               </thead>
@@ -81,20 +81,21 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                       index % 2 === 0 ? "bg-gray-50" : "bg-white"
                     } hover:bg-blue-50 transition-all duration-300`}
                   >
-                    <td className="py-4 px-6 text-gray-800 font-medium border-b border-gray-200 flex items-center gap-2">
+                    <td className="py-3 px-4 sm:px-6 text-gray-800 font-medium border-b border-gray-200 flex items-center gap-2">
                       {flagMap[currency] && (
                         <Image
                           src={flagMap[currency]}
-                          alt={`${currency} flag`}
+                          alt={`${currency} флаг`}
                           width={24}
                           height={24}
+                          className="rounded-full"
                         />
                       )}
                       {currency}
                     </td>
-                    <td className="py-4 px-6 text-gray-800 font-medium border-b border-gray-200">
+                    <td className="py-3 px-4 sm:px-6 text-gray-800 font-medium border-b border-gray-200">
                       {rates[currency]
-                        ? `${rates[currency].toFixed(2)} T`
+                        ? `${rates[currency].toFixed(2)} ₸`
                         : "N/A"}
                     </td>
                   </tr>
@@ -104,13 +105,13 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
           </div>
 
           {/* Right Side: Comparison Block */}
-          <div className="flex-1 bg-white p-8 rounded-lg shadow-md">
-            <h3 className="text-3xl font-bold text-gray-800 mb-6">
+          <div className="flex-1 bg-white p-6 sm:p-8 rounded-lg shadow-md">
+            <h3 className="text-2xl sm:text-3xl font-bold text-gray-800 mb-6">
               Конвертер валют
             </h3>
-            <div className="mb-6">
+            <div className="mb-4 sm:mb-6">
               <label className="block text-gray-700 font-semibold mb-2">
-                Amount (in KZT):
+                Сумма (в KZT):
               </label>
               <input
                 type="number"
@@ -118,12 +119,12 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                 value={amount}
                 onChange={handleAmountChange}
                 min="0"
-                placeholder="Enter amount in KZT"
+                placeholder="Введите сумму в KZT"
               />
             </div>
-            <div className="mb-6">
+            <div className="mb-4 sm:mb-6">
               <label className="block text-gray-700 font-semibold mb-2">
-                Select Currency:
+                Выберите валюту:
               </label>
               <select
                 className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
@@ -137,10 +138,10 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                 ))}
               </select>
             </div>
-            <div className="text-xl font-semibold text-gray-800">
+            <div className="text-lg sm:text-xl font-semibold text-gray-800">
               <p>
                 <span className="font-bold text-blue-600">{amount} KZT</span>{" "}
-                equals{" "}
+                равны{" "}
                 <span className="font-bold text-green-600">
                   {convertedAmount} {selectedCurrency}
                 </span>

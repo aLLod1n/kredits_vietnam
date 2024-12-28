@@ -7,18 +7,18 @@ import Link from "next/link";
 const Offers = () => {
   return (
     <div
-      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-6 sm:px-8 lg:px-16 mx-auto fade-up"
+      className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto fade-up"
       id="feature"
     >
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-8 my-12">
-        <div className="flex flex-col items-start justify-center">
-          <h3 className="text-3xl lg:text-4xl font-medium leading-relaxed text-black-500-600 text-center md:text-left">
+        <div className="flex flex-col items-center md:items-start justify-center">
+          <h3 className="text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed text-gray-800 text-center md:text-left">
             Выберите онлайн кредит, который вам нужен
           </h3>
         </div>
 
         <div className="flex flex-col justify-center">
-          <p className="text-lg text-black-500 mb-6 text-center md:text-left">
+          <p className="text-base sm:text-lg text-gray-600 mb-4 sm:mb-6 text-center md:text-left">
             Выберите подходящий микрозайм из 4 удобных вариантов:{" "}
             <b>На карту</b>, чтобы быстро получить деньги на вашу карту,{" "}
             <b>Без отказа</b>, если вам нужно гарантированное одобрение,{" "}
@@ -30,7 +30,7 @@ const Offers = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-8 text-center">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mt-8 text-center">
         {[
           {
             label: "На карту",
@@ -53,8 +53,11 @@ const Offers = () => {
             link: "/zaimy-online/bez-procentov",
           },
         ].map((item, index) => (
-          <div key={index} className="flex flex-col items-center justify-between">
-            <div className="w-full h-auto mb-4">
+          <div
+            key={index}
+            className="flex flex-col items-center justify-between"
+          >
+            <div className="w-20 h-20 sm:w-24 sm:h-24 mb-4">
               <Image
                 src={item.img}
                 alt={item.label}

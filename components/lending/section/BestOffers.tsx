@@ -36,25 +36,35 @@ const BestOffers = () => {
     ],
   };
 
-  const [sliderRef, setSliderRef] = useState<any>(null);
-  const [showPopup, setShowPopup] = useState(false);
-  const [bank, setBank] = useState<{
+  interface Bank {
+    organization?: string;
+    name: string;
     icon?: string;
-    name?: string;
+    rating?: string;
+    slug?: string;
     details?: {
       product?: string;
-      amount?: string;
-      term?: string;
+      description?: string;
+      amount?: string; // e.g., "20 000 – 300 000 ₸"
+      term?: string; // e.g., "5 – 30 дн.", "до 30 дн."
       rate?: string;
       GESV?: string;
-      organization_info?: {
-        address?: string;
-        phone?: string;
-        website?: string;
-      };
+      repayment?: string;
       advantages?: string[];
+      organization_info?: {
+        phone?: string;
+        address?: string;
+        website?: string;
+        license?: string;
+        BIN?: string;
+      };
+      updated_at?: string;
     };
-  } | null>(null);
+  }
+
+  const [sliderRef, setSliderRef] = useState<any>(null);
+  const [showPopup, setShowPopup] = useState(false);
+  const [bank, setBank] = useState<Bank | null>(null);
 
   const togglePopup = () => {
     setShowPopup(!showPopup);
