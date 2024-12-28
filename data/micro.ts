@@ -59,6 +59,7 @@ export const micro = [
     },
   },
   {
+    slug: "kengo",
     organization: "ТОО «МФО «Бизнес займ»",
     name: "KenGo.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48x48_1_821936cae7.svg",
@@ -88,6 +89,7 @@ export const micro = [
     },
   },
   {
+    slug: "moneyman",
     organization: "ТОО «Микрофинансовая организация «ФинтехФинанс»",
     name: "Moneyman",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Moneyman_6716339072.svg",
@@ -116,6 +118,7 @@ export const micro = [
     },
   },
   {
+    slug: "creditplus",
     organization: "ТОО «МФО Kredit Seven Kazakhstan»",
     name: "Creditplus",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Plus_726fb1d6b2.svg",
@@ -144,6 +147,7 @@ export const micro = [
     },
   },
   {
+    slug: "moneyplus",
     organization: "ТОО «Микрофинансовая организация «Moneyplus»",
     name: "Moneyplus",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48x48_2_42d5478062.svg",
@@ -172,6 +176,7 @@ export const micro = [
     },
   },
   {
+    slug: "onecredit",
     organization: "ТОО «Микрофинансовая организация «ONE CREDIT»",
     name: "OneCredit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48h48_e8d5a74153.png",
@@ -200,6 +205,7 @@ export const micro = [
     },
   },
   {
+    slug: "zaimer",
     organization: "ТОО «Микрофинансовая организация «Вивус»",
     name: "Vivus.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Vivus_cc231bd335.svg",
@@ -229,6 +235,7 @@ export const micro = [
     },
   },
   {
+    slug: "creditnova",
     organization: "ТОО «МФО «CreditNova»",
     name: "selfiecredit.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48x48_b15082bbb9.svg",
@@ -258,6 +265,7 @@ export const micro = [
     },
   },
   {
+    slug: "turbomoney",
     organization: "ТОО «Микрофинансовая организация аФинанс»",
     name: "TurboMoney",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48x48_1_f389a9deb6.svg",
@@ -285,6 +293,7 @@ export const micro = [
     },
   },
   {
+    slug: "solva",
     organization: "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
     name: "Solva",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
@@ -312,6 +321,7 @@ export const micro = [
     },
   },
   {
+    slug: "gmoney",
     organization: "ТОО «Микрофинансовая организация «ЮНИКРЕДО»",
     name: "GMoney",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Gmoney_3d9ab362f8.svg",
@@ -340,6 +350,7 @@ export const micro = [
     },
   },
   {
+    slug: "ecommoney",
     organization: "ТОО «Микрофинансовая организация «Keremet aqsha»",
     name: "Ecommoney",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48x48_2_8e4505845a.svg",
@@ -370,6 +381,7 @@ export const micro = [
     },
   },
   {
+    slug: "tengebai",
     organization: "ТОО Микрофинансовая организация TodayFinance Kazakhstan",
     name: "Tengebai.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/tengebai_48h48_32d2df6e9d.svg",
@@ -398,6 +410,7 @@ export const micro = [
     },
   },
   {
+    slug: "qanat",
     organization: "ТОО «Микрофинансовая организация «Qanat finance»",
     name: "Qanat.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Qanat_7d908ab37a.svg",
@@ -426,6 +439,7 @@ export const micro = [
     },
   },
   {
+    slug: "ccloan",
     organization: "ТОО «МФО «СиСиЛоун.кз»",
     name: "Ccloan.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/CC_Loan_ea4273f6a5.svg",
@@ -454,6 +468,7 @@ export const micro = [
     },
   },
   {
+    slug: "dengiclick",
     organization:
       "ТОО «Микрофинансовая организация Lending and Financy technologies»",
     name: "DM микрокредит",
@@ -484,6 +499,7 @@ export const micro = [
     },
   },
   {
+    slug: "tengeda",
     organization: "ТОО МФО «Деньги говорят»",
     name: "TengeDa",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Tengeda_082de5420d.svg",
@@ -514,6 +530,7 @@ export const micro = [
     },
   },
   {
+    slug: "quickmoney",
     organization: "ТОО «Микрофинансовая организация «Quick Money»",
     name: "QuickMoney",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Quickmoney_d4432c2b45_1_1f2dae4c40.svg",
@@ -542,6 +559,7 @@ export const micro = [
     },
   },
   {
+    slug: "kredit24",
     organization: "ТОО «Микрофинансовая организация «KMF (КМФ)»",
     name: "KMF",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/KMF_408fba5150.svg",
@@ -570,6 +588,7 @@ export const micro = [
     },
   },
   {
+    slug: "chestnoe-slovo",
     organization: "ТОО «МФО «Akshabar»",
     name: "Честное слово",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/chestnoe_slovo_96_455a24eb5f_1_3406d01c91.svg",
@@ -598,6 +617,7 @@ export const micro = [
     },
   },
   {
+    slug: "freedom-credit",
     organization: "ТОО «Микрофинансовая организация ФРИДОМ ФИНАНС Кредит»",
     name: "Freedom Credit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/48x48_4486891759.svg",
@@ -627,6 +647,7 @@ export const micro = [
     },
   },
   {
+    slug: "zaimer",
     organization: "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
     name: "Solva",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
@@ -655,6 +676,7 @@ export const micro = [
     },
   },
   {
+    slug: "zaimer",
     organization: "ТОО «Микрофинансовая организация «Робокэш.кз»",
     name: "Займер",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Zaimer_4a2e27d7dc.svg",
@@ -682,6 +704,7 @@ export const micro = [
     },
   },
   {
+    slug: "zaimer",
     organization: "ТОО «Микрофинансовая организация «Робокэш.кз»",
     name: "Займер",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Zaimer_4a2e27d7dc.svg",
@@ -709,6 +732,7 @@ export const micro = [
     },
   },
   {
+    slug: "koke",
     organization: "ТОО «Микрофинансовая организация «SF Offline»",
     name: "Koke.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Koke_7b4acf97ce.svg",
@@ -733,6 +757,7 @@ export const micro = [
     },
   },
   {
+    slug: "salem-kredit",
     organization: "ТОО «Микрофинансовая организация «Салем Кредит»",
     name: "Salem.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Salem_7a080a5e7d.svg",
@@ -761,6 +786,7 @@ export const micro = [
     },
   },
   {
+    slug: "timezaim",
     organization: "ТОО «Микрофинансовая организация «Express Аванс»",
     name: "TimeZaim.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Time_Zaim_bf89093eca.svg",
@@ -789,6 +815,7 @@ export const micro = [
     },
   },
   {
+    slug: "credit-time",
     organization: "ТОО «Микрофинансовая организация «Кредит Time»",
     name: "Credit Time",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Time_4eb10c7344.svg",
@@ -816,6 +843,7 @@ export const micro = [
     },
   },
   {
+    slug: "credit-time",
     organization: "ТОО «Микрофинансовая организация «Кредит Time»",
     name: "Credit Time",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Time_4eb10c7344.svg",
@@ -845,6 +873,7 @@ export const micro = [
     },
   },
   {
+    slug: "tascredit",
     organization: "ТОО «Микрофинансовая организация «TAS FINANCE GROUP»",
     name: "Tascredit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Tas_Credit_8040b29e4b.svg",
@@ -872,6 +901,7 @@ export const micro = [
     },
   },
   {
+    slug: "tascredit",
     organization: "ТОО «Микрофинансовая организация «TAS FINANCE GROUP»",
     name: "Tascredit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Tas_Credit_8040b29e4b.svg",
@@ -899,6 +929,7 @@ export const micro = [
     },
   },
   {
+    slug: "sator",
     organization: "ТОО «МФО «Sator»",
     name: "SATOR",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Sator_51e60672ad.svg",
@@ -922,6 +953,7 @@ export const micro = [
     },
   },
   {
+    slug: "sator",
     organization: "ТОО «МФО «Sator»",
     name: "SATOR",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Sator_51e60672ad.svg",
@@ -945,6 +977,7 @@ export const micro = [
     },
   },
   {
+    slug: "swiss-capital",
     organization:
       "ТОО «Микрофинансовая организация «Swiss Сapital (Свисс Капитал)»",
     name: "Swiss Сapital",
@@ -973,6 +1006,7 @@ export const micro = [
     },
   },
   {
+    slug: "inko-credit",
     organization: "ТОО «Микрофинансовая организация «Express Finance Group»",
     name: "INKO Credit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/INKO_Credit_0797780e8b.svg",
@@ -1001,6 +1035,7 @@ export const micro = [
     },
   },
   {
+    slug: "inko-credit",
     organization: "ТОО «Микрофинансовая организация «Express Finance Group»",
     name: "INKO Credit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/INKO_Credit_0797780e8b.svg",
@@ -1029,6 +1064,7 @@ export const micro = [
     },
   },
   {
+    slug: "kazahstanskaya-mfo",
     organization:
       "ТОО «Микрофинансовая организация «Казахстанская Микрофинансовая Компания»",
     name: "Казахстанская МФО",
@@ -1058,6 +1094,7 @@ export const micro = [
     },
   },
   {
+    slug: "kazahstanskaya-mfo",
     organization:
       "ТОО «Микрофинансовая организация «Казахстанская Микрофинансовая Компания»",
     name: "Казахстанская МФО",
@@ -1088,6 +1125,7 @@ export const micro = [
     },
   },
   {
+    slug: "absolut-finance",
     organization: "ТОО «Микрофинансовая организация «Absolut Finance»",
     name: "Absolut Finance",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Absolut_Finance_fd781058ba.svg",
@@ -1117,6 +1155,7 @@ export const micro = [
     },
   },
   {
+    slug: "dom-kreditov",
     organization: "ТОО «Микрофинансовая организация «Дом кредитов»",
     name: "Дом кредитов",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Dom_Kreditov_d21566fed6.svg",
@@ -1144,6 +1183,7 @@ export const micro = [
     },
   },
   {
+    slug: "capital-invest",
     organization: "ТОО «Микрофинансовая организация «Капиталинвест»",
     name: "Capital Invest",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Capital_Invest_334980ed23.svg",
@@ -1172,6 +1212,7 @@ export const micro = [
     },
   },
   {
+    slug: "kausar-nesie",
     organization: "ТОО «Микрофинансовая организация «Каусар Несие»",
     name: "Каусар Несие",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Kausar_Nesie_f0ec8f13d4.svg",
@@ -1200,6 +1241,7 @@ export const micro = [
     },
   },
   {
+    slug: "kausar-nesie",
     organization: "ТОО «Микрофинансовая организация «Каусар Несие»",
     name: "Каусар Несие",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Kausar_Nesie_f0ec8f13d4.svg",
@@ -1228,6 +1270,7 @@ export const micro = [
     },
   },
   {
+    slug: "mikrokreditny-dom",
     organization: "ТОО «Микрофинансовая организация «МикроКредитный Дом»",
     name: "МикроКредитный Дом",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Mikro_Kreditnyj_Dom_fc56f4fe61.svg",
@@ -1257,6 +1300,7 @@ export const micro = [
     },
   },
   {
+    slug: "centr-aziat",
     organization: "ТОО «Центрально-Азиатская микрофинансовая организация»",
     name: "Центрально-Азиатская МФО",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Cz_AMO_dce6fbc0aa.svg",
@@ -1286,6 +1330,7 @@ export const micro = [
     },
   },
   {
+    slug: "centr-aziat",
     organization: "ТОО «Центрально-Азиатская микрофинансовая организация»",
     name: "Центрально-Азиатская МФО",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Cz_AMO_dce6fbc0aa.svg",
@@ -1316,6 +1361,7 @@ export const micro = [
     },
   },
   {
+    slug: "money-online",
     organization: "ТОО «Микрофинансовая организация «Money-online»",
     name: "Money Online",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Money_Online_561fd3adc4.svg",
@@ -1343,6 +1389,7 @@ export const micro = [
     },
   },
   {
+    slug: "astana-invest",
     organization: "ТОО «Микрофинансовая организация «Астана Инвест»",
     name: "Астана Инвест",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Astana_Invest_37539ada7f_1_adfafd5b39.svg",
@@ -1372,6 +1419,7 @@ export const micro = [
     },
   },
   {
+    slug: "astana-invest",
     organization: "ТОО «Микрофинансовая организация «Астана Инвест»",
     name: "Астана Инвест",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Astana_Invest_37539ada7f_1_adfafd5b39.svg",
@@ -1401,6 +1449,7 @@ export const micro = [
     },
   },
   {
+    slug: "tesqua-finance",
     organization: "ТОО «Микрофинансовая организация «TESQUA FINANCE»",
     name: "Tesqua Finance",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Tesqua_a9f15a7323.svg",
@@ -1430,6 +1479,7 @@ export const micro = [
     },
   },
   {
+    slug: "qaryzzaim",
     organization: "ТОО «Микрофинансовая организация «Мега Кредит»",
     name: "Qaryzzaim",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Qaryzzaim_95215c9b42.svg",
@@ -1458,6 +1508,7 @@ export const micro = [
     },
   },
   {
+    slug: "credia",
     organization: "ТОО «Микрофинансовая организация «Credia»",
     name: "Credia",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Credia_2443e55634.svg",
@@ -1486,6 +1537,7 @@ export const micro = [
     },
   },
   {
+    slug: "1kredit",
     organization: "ТОО «Микрофинансовая организация «1КРЕДИТ»",
     name: "1КРЕДИТ",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/1_KREDIT_fd54aedfa9_3660530c5b.svg",
@@ -1514,6 +1566,7 @@ export const micro = [
     },
   },
   {
+    slug: "investkreditmarket",
     organization: "ТОО «Микрофинансовая организация «ИнвестКредитМаркет»",
     name: "ИнвестКредитМаркет",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Invest_Kredit_Market_dcb9e4c5bd.svg",
@@ -1541,6 +1594,7 @@ export const micro = [
     },
   },
   {
+    slug: "investkreditmarket",
     organization: "ТОО «Микрофинансовая организация «ИнвестКредитМаркет»",
     name: "ИнвестКредитМаркет",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Invest_Kredit_Market_dcb9e4c5bd.svg",
@@ -1569,6 +1623,7 @@ export const micro = [
     },
   },
   {
+    slug: "zhenil-aksha",
     organization: "ТОО «Микрофинансовая организация «Жеңіл Ақша»",
     name: "Жеңіл Ақша",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Zhe_il_A_sha_2bc4bbcb7b.svg",
@@ -1597,6 +1652,7 @@ export const micro = [
     },
   },
   {
+    slug: "centrofinans",
     organization: "ТОО «Микрофинансовая организация «Центрофинанс Казахстан»",
     name: "Центрофинанс",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Czentrofinans_4ead66fc69.svg",
@@ -1624,6 +1680,7 @@ export const micro = [
     },
   },
   {
+    slug: "tez-bol",
     organization: "ТОО «Микрофинансовая организация «Cash-U»",
     name: "Tez Bol",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Tez_Bol_b1a646d056.svg",
@@ -1652,6 +1709,7 @@ export const micro = [
     },
   },
   {
+    slug: "jet-car",
     organization:
       "ТОО «Микрофинансовая организация «Mogo Kazakhstan (Мого Казахстан)»",
     name: "Jet Car",
@@ -1682,6 +1740,7 @@ export const micro = [
     },
   },
   {
+    slug: "kronos-credit",
     organization: "ТОО «МФО Kronos Credit»",
     name: "Kronos Credit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Kronos_Credit_286cb207ac.svg",
@@ -1710,6 +1769,7 @@ export const micro = [
     },
   },
   {
+    slug: "altyn-kredit",
     organization: "ТОО «Микрофинансовая организация «Алтын Кредит»",
     name: "Алтын Кредит",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Kredit_767d616c7b.svg",
@@ -1737,6 +1797,7 @@ export const micro = [
     },
   },
   {
+    slug: "r-finance",
     organization: "ТОО МФО «R-Finance»",
     name: "R-Finance",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/R_Finance_69ba38680e.svg",
@@ -1766,6 +1827,7 @@ export const micro = [
     },
   },
   {
+    slug: "orbis-finance",
     organization: "ТОО «Микрофинансовая организация «Orbis Finance»",
     name: "Orbis Finance",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Orbis_Finance_99adac2855.svg",
@@ -1795,6 +1857,7 @@ export const micro = [
     },
   },
   {
+    slug: "toyota-finance",
     organization:
       "ТОО «Микрофинансовая организация «Тойота Файнаншл Сервисез Казахстан»",
     name: "Toyota Финанс",
@@ -1823,6 +1886,7 @@ export const micro = [
     },
   },
   {
+    slug: "mycar-finance",
     organization: "ТОО «МФО «MyCar Finance»",
     name: "MyCar Finance",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Mycar_Finance_c18e5a1c49.svg",
@@ -1851,6 +1915,7 @@ export const micro = [
     },
   },
   {
+    slug: "shinhan-finance",
     organization: "ТОО «Микрофинансовая организация «Шинхан Финанс»",
     name: "Shinhan Finance",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/SHINHANFINANCE_2038eb7994.svg",
@@ -1878,6 +1943,7 @@ export const micro = [
     },
   },
   {
+    slug: "chestnoe-slovo",
     organization: "ТОО «МФО «Akshabar»",
     name: "Честное слово",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/chestnoe_slovo_96_455a24eb5f_1_3406d01c91.svg",
@@ -1905,6 +1971,7 @@ export const micro = [
     },
   },
   {
+    slug: "akshamat",
     organization: "ТОО «Микрофинансовая организация «FB Кредит»",
     name: "Ақшамат",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Akshamat_36f0481b16.svg",
@@ -1933,6 +2000,7 @@ export const micro = [
     },
   },
   {
+    slug: "tomi-kz",
     organization: 'ТОО "Микрофинансовая организация «POS Credit»',
     name: "Tomi.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/tomikz_48_b2abb9494d.svg",
@@ -1961,6 +2029,7 @@ export const micro = [
     },
   },
   {
+    slug: "smartolet",
     organization: 'ТОО «Микрофинансовая организация "Смартолёт Финанс"»',
     name: "Смартолет",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Smartolet_0b65640551.svg",
@@ -1990,6 +2059,7 @@ export const micro = [
     },
   },
   {
+    slug: "bastai",
     organization: "ТОО «Микрофинансовая организация ATH Finance»",
     name: "Bastai",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Bastai_a9fc599d06.svg",
@@ -2020,6 +2090,7 @@ export const micro = [
     },
   },
   {
+    slug: "neocredit",
     organization: "ТОО МФО «LEGAL MONEY»",
     name: "Neo Credit",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Neo_Credit_1_4053033ec2.svg",
@@ -2050,6 +2121,7 @@ export const micro = [
     },
   },
   {
+    slug: "altyn-coin",
     organization: "ТОО «Микрофинансовая организация «ProCredit»",
     name: "AltynCoin",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Coin_aa81347e82.svg",
@@ -2079,6 +2151,7 @@ export const micro = [
     },
   },
   {
+    slug: "kviku",
     organization: "ТОО «Микрофинансовая организация «MFO№1»",
     name: "Kviku",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Kviku_bc40752ff4.svg",

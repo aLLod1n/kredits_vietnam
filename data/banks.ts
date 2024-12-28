@@ -1,6 +1,7 @@
 export const banks = [
   {
     Id: 1,
+    slug: "bereke-bank",
     bank: "Bereke Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Bereke_e7c4017fc2.svg",
     product: "Без залога онлайн (рефинансирование)",
@@ -30,6 +31,7 @@ export const banks = [
   },
   {
     Id: 2,
+    slug: "bereke-bank",
     bank: "Bereke Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Bereke_e7c4017fc2.svg",
     product: "Без залога онлайн",
@@ -54,6 +56,7 @@ export const banks = [
   },
   {
     Id: 3,
+    slug: "fortebank",
     bank: "ForteBank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Forte_Bank_306227da56.svg",
     product: "Кредит наличными / Рефинансирование",
@@ -87,6 +90,7 @@ export const banks = [
   },
   {
     Id: 4,
+    slug: "fortebank",
     bank: "ForteBank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Forte_Bank_306227da56.svg",
     product: "Кредит под залог недвижимости",
@@ -126,6 +130,7 @@ export const banks = [
   },
   {
     Id: 5,
+    slug: "home-credit-bank",
     bank: "Home Credit Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Houm_Kredit_d46b7fb887.svg",
     product: "Кредит онлайн",
@@ -155,6 +160,7 @@ export const banks = [
   },
   {
     Id: 6,
+    slug: "home-credit-bank",
     bank: "Home Credit Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Houm_Kredit_d46b7fb887.svg",
     product: "Рефинансирование",
@@ -183,6 +189,7 @@ export const banks = [
   },
   {
     Id: 7,
+    slug: "solva",
     bank: "Solva",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
     product: "Микрокредит карта Лайт",
@@ -204,6 +211,7 @@ export const banks = [
   },
   {
     Id: 8,
+    slug: "kmf",
     bank: "KMF",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/KMF_408fba5150.svg",
     product: "Микрокредит онлайн",
@@ -225,6 +233,7 @@ export const banks = [
   },
   {
     Id: 9,
+    slug: "altyn-bank",
     bank: "Altyn Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
     product: "Рефинансирование",
@@ -249,6 +258,7 @@ export const banks = [
   },
   {
     Id: 10,
+    slug: "altyn-bank",
     bank: "Altyn Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
     product: "Под залог недвижимого имущества (с подтверждением дохода)",
@@ -281,6 +291,7 @@ export const banks = [
   },
   {
     Id: 11,
+    slug: "altyn-bank",
     bank: "Altyn Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
     product: "Под залог недвижимого имущества (без подтверждения дохода)",
@@ -308,6 +319,7 @@ export const banks = [
   },
   {
     Id: 12,
+    slug: "altyn-bank",
     bank: "Altyn Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
     product: "На любые цели",
@@ -332,6 +344,7 @@ export const banks = [
   },
   {
     Id: 13,
+    slug: "vtb",
     bank: "VTB",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/VTB_Kz_ba6df64167.svg",
     product: "Кредит наличными",
@@ -355,6 +368,7 @@ export const banks = [
   },
   {
     Id: 14,
+    slug: "bank-rbk",
     bank: "Bank RBK",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Bank_RBK_9f27c32e37.svg",
     product: "Нужный кредит — под залог",
@@ -388,6 +402,7 @@ export const banks = [
   },
   {
     Id: 15,
+    slug: "bank-rbk",
     bank: "Bank RBK",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Bank_RBK_9f27c32e37.svg",
     product: "Нужный кредит — наличными",
@@ -412,6 +427,7 @@ export const banks = [
   },
   {
     Id: 16,
+    slug: "eurasian-bank",
     bank: "Eurasian Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Eurasian_Bank_b97c31cf9e.svg",
     product: "Кредит наличными",
@@ -444,6 +460,7 @@ export const banks = [
   },
   {
     Id: 17,
+    slug: "nurbank",
     bank: "Nurbank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
     product: "Рефинансирование",
@@ -468,6 +485,7 @@ export const banks = [
   },
   {
     Id: 18,
+    slug: "nurbank",
     bank: "Nurbank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
     product: "Кредит на любые цели",
@@ -492,6 +510,7 @@ export const banks = [
   },
   {
     Id: 19,
+    slug: "nurbank",
     bank: "Nurbank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
     product: "Залоговый кредит",
@@ -516,6 +535,7 @@ export const banks = [
   },
   {
     Id: 20,
+    slug: "jusan-bank",
     bank: "Jusan Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
     rating: "5.0",
@@ -551,6 +571,7 @@ export const banks = [
   },
   {
     Id: 21,
+    slug: "jusan-bank",
     bank: "Jusan Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
     rating: "5.0",
@@ -587,6 +608,7 @@ export const banks = [
   },
   {
     Id: 22,
+    slug: "jusan-bank",
     bank: "Jusan Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
     rating: "5.0",
@@ -622,6 +644,7 @@ export const banks = [
   },
   {
     Id: 23,
+    slug: "shinhan-bank",
     bank: "Shinhan Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/shinhanbank_e9bb359f4b.svg",
     rating: "5.0",
@@ -652,6 +675,7 @@ export const banks = [
   },
   {
     Id: 24,
+    slug: "halyk-bank",
     bank: "Halyk Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Halyk_0fe03d25a7.svg",
     rating: "5.0",
@@ -677,6 +701,7 @@ export const banks = [
   },
   {
     Id: 25,
+    slug: "halyk-bank",
     bank: "Halyk Bank",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Halyk_0fe03d25a7.svg",
     rating: "5.0",
@@ -702,6 +727,7 @@ export const banks = [
   },
   {
     Id: 26,
+    slug: "salem",
     bank: "Salem.kz",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Salem_7a080a5e7d.svg",
     rating: "4.5",
@@ -723,6 +749,7 @@ export const banks = [
   },
   {
     Id: 27,
+    slug: "smartolet",
     bank: "Смартолет Финанс",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Smartolet_0b65640551.svg",
     product: "Смартолет деньги",
@@ -759,6 +786,7 @@ export const banks = [
   },
   {
     Id: 28,
+    slug: "bastai",
     bank: "Bastai",
     icon: "https://s3.eu-north-1.amazonaws.com/str.production/Bastai_a9fc599d06.svg",
     rating: "5.0",
