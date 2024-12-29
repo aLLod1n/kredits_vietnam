@@ -9,7 +9,7 @@ interface HeroProps {
 const Hero = ({ img }: HeroProps) => {
   return (
     <section
-      className="max-w-screen-xl mt-20 px-4 sm:px-6 lg:px-8 mx-auto fade-up"
+      className="max-w-screen-xl mt-16 lg:mt-20 px-4 sm:px-6 lg:px-8 mx-auto fade-up"
       id="about"
     >
       <div className="flex flex-col-reverse sm:flex-row items-center gap-8">
