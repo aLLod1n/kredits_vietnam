@@ -54,16 +54,22 @@ const Calculator: FC<CalculatorProps> = () => {
 
   return (
     <div
-      className={`lex fixed top-1/4 z-10 transition-transform duration-300 ${
-        isVisible ? "translate-x-0" : "-translate-x-full"
-      } max-w-xs w-full shadow-lg rounded-lg p-6 bg-blue-500`}
+      className={`
+      fixed 
+      top-1/4 
+      right-0
+      z-10 
+      transition-transform 
+      duration-300 
+      ${isVisible ? "translate-x-0" : "translate-x-full"} 
+      max-w-xs 
+      w-full 
+      shadow-lg 
+      rounded-lg 
+      p-6 
+      bg-blue-500
+    `}
     >
-      <button
-        onClick={() => setIsVisible(!isVisible)}
-        className="bg-orange-500 text-white px-4 py-2 rounded-lg shadow-md transition-transform duration-300  absolute right-[-90px] top-1/2 transform -translate-y-1/2 rotate-90"
-      >
-        Калькулятор
-      </button>
       <div className="flex border-b border-gray-300 mb-4 gap-5">
         <button
           onClick={() => setActiveTab("microcredits")}
@@ -204,6 +210,12 @@ const Calculator: FC<CalculatorProps> = () => {
           </div>
         </div>
       )}
+      <button
+        onClick={() => setIsVisible(!isVisible)}
+        className="bg-orange-500 text-white px-4 py-2 rounded-lg shadow-md transition-transform duration-300  absolute left-[-90px] top-1/2 transform -translate-y-1/2 rotate-90"
+      >
+        Калькулятор
+      </button>
     </div>
   );
 };

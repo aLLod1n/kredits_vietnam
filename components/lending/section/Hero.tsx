@@ -9,7 +9,7 @@ interface HeroProps {
 const Hero = ({ img }: HeroProps) => {
   return (
     <section
-      className="max-w-screen-xl mt-12 px-4 sm:px-6 lg:px-8 mx-auto fade-up"
+      className="max-w-screen-xl mt-20 px-4 sm:px-6 lg:px-8 mx-auto fade-up"
       id="about"
     >
       <div className="flex flex-col-reverse sm:flex-row items-center gap-8">
@@ -27,11 +27,10 @@ const Hero = ({ img }: HeroProps) => {
           <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[450px]">
             <Image
               src={img}
-              alt="VPN Illustration"
-              layout="fill"
-              objectFit="contain"
+              alt="Hero"
               quality={100}
-              priority
+              fill
+              style={{ objectFit: "cover" }}
             />
           </div>
         </div>

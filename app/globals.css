@@ -77,3 +77,29 @@ p {
   opacity: 1;
   transform: translateZ(0);
 }
+
+/* 1. WebKit (Chrome, Safari, Edge) scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;           /* width of the entire scrollbar */
+  height: 8px;          /* height of the scrollbar (horizontal) */
+}
+
+::-webkit-scrollbar-track {
+  background: #f2f2f2;   /* Track color */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cccccc; /* Thumb color */
+  border-radius: 4px;        /* Roundness */
+  border: 1px solid #aaaaaa; /* Optional border around thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #999999; /* Hover color for the thumb */
+}
+
+/* 2. Firefox scrollbar styles */
+* {
+  scrollbar-width: thin;           /* "auto" or "thin" */
+  scrollbar-color: #00afca #f2f2f2; /* thumb color, track color */
+}

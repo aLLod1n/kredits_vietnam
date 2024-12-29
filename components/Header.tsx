@@ -92,7 +92,20 @@ const Header = () => {
     setMobileMenuOpen(false);
     setDropdownVisibleMobile(false);
   };
+  const [zaimySubMenuOpen, setZaimySubMenuOpen] = useState(false);
 
+  const toggleZaimySubMenu = () => {
+    setZaimySubMenuOpen(!zaimySubMenuOpen);
+  };
+
+  interface MenuClickHandler {
+    (linkName: string): void;
+  }
+
+  const handleMenuClick: MenuClickHandler = (linkName) => {
+    setActiveLink(linkName);
+    closeMobileMenu();
+  };
   return (
     <header
       className={`fixed top-0 w-full z-30 backdrop-blur-sm transition-transform duration-300 ${
@@ -154,7 +167,6 @@ const Header = () => {
               </ul>
             )}
           </li>
-          {/* Other Links */}
           <li>
             <Link
               href="/about"
@@ -202,86 +214,157 @@ const Header = () => {
       {mobileMenuOpen && (
         <div className="lg:hidden bg-blue-500 bg-opacity-95">
           <ul className="flex flex-col space-y-2 p-4">
-            <li>
-              <Link
-                href="/zaimy-online"
-                onClick={() => {
-                  setActiveLink("zaimy-online");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
+            <li className="relative">
+              <div className="flex items-center justify-between pr-2">
+                <Link
+                  href="/zaimy-online"
+                  onClick={() => handleMenuClick("zaimy-online")}
+                  className={`
+                    block px-4 py-2
+                    ${
+                      activeLink === "zaimy-online"
+                        ? "text-orange-500"
+                        : "text-white hover:text-orange-500"
+                    }
+                  `}
+                >
+                  Займы онлайн
+                </Link>
+
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    toggleZaimySubMenu();
+                  }}
+                  className="text-white hover:text-orange-500"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className={`h-5 w-5 transition-transform duration-300 ${
+                      zaimySubMenuOpen ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M5 15l7-7 7 7"
+                    />
+                  </svg>
+                </button>
+              </div>
+
+              <ul
+                className={`
+                  mt-2 ml-6 space-y-2
+                  overflow-hidden
+                  transition-all duration-300 ease-in-out
+                  ${
+                    zaimySubMenuOpen
+                      ? "max-h-40 opacity-100"
+                      : "max-h-0 opacity-0"
+                  }
+                `}
               >
-                Займы онлайн
-              </Link>
+                <li>
+                  <Link
+                    href="/zaimy-online/na-kartu"
+                    onClick={() => handleMenuClick("na-kartu")}
+                    className={`
+                      block px-4 py-1
+                      ${
+                        activeLink === "na-kartu"
+                          ? "text-orange-500"
+                          : "text-white hover:text-orange-500"
+                      }
+                    `}
+                  >
+                    На карту
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/zaimy-online/bez-otkaza"
+                    onClick={() => handleMenuClick("bez-otkaza")}
+                    className={`
+                      block px-4 py-1
+                      ${
+                        activeLink === "bez-otkaza"
+                          ? "text-orange-500"
+                          : "text-white hover:text-orange-500"
+                      }
+                    `}
+                  >
+                    Без отказа
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/zaimy-online/do-zarplaty"
+                    onClick={() => handleMenuClick("do-zarplaty")}
+                    className={`
+                      block px-4 py-1
+                      ${
+                        activeLink === "do-zarplaty"
+                          ? "text-orange-500"
+                          : "text-white hover:text-orange-500"
+                      }
+                    `}
+                  >
+                    До зарплаты
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/zaimy-online/bez-procentov"
+                    onClick={() => handleMenuClick("bez-procentov")}
+                    className={`
+                      block px-4 py-1
+                      ${
+                        activeLink === "bez-procentov"
+                          ? "text-orange-500"
+                          : "text-white hover:text-orange-500"
+                      }
+                    `}
+                  >
+                    Без процентов
+                  </Link>
+                </li>
+              </ul>
             </li>
-            <li>
-              <Link
-                href="/zaimy-online/na-kartu"
-                onClick={() => {
-                  setActiveLink("na-kartu");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
-              >
-                На карту
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/zaimy-online/bez-otkaza"
-                onClick={() => {
-                  setActiveLink("bez-otkaza");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
-              >
-                Без отказа
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/zaimy-online/do-zarplaty"
-                onClick={() => {
-                  setActiveLink("do-zarplaty");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
-              >
-                До зарплаты
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/zaimy-online/bez-procentov"
-                onClick={() => {
-                  setActiveLink("bez-procentov");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
-              >
-                Без процентов
-              </Link>
-            </li>
+
             <li>
               <Link
                 href="/about"
-                onClick={() => {
-                  setActiveLink("about");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
+                onClick={() => handleMenuClick("about")}
+                className={`
+                  block px-4 py-2
+                  ${
+                    activeLink === "about"
+                      ? "text-orange-500"
+                      : "text-white hover:text-orange-500"
+                  }
+                `}
               >
                 о нас
               </Link>
             </li>
+
             <li>
               <Link
                 href="/contact"
-                onClick={() => {
-                  setActiveLink("contact");
-                  closeMobileMenu();
-                }}
-                className="block px-4 py-2 text-white hover:text-orange-500"
+                onClick={() => handleMenuClick("contact")}
+                className={`
+                  block px-4 py-2
+                  ${
+                    activeLink === "contact"
+                      ? "text-orange-500"
+                      : "text-white hover:text-orange-500"
+                  }
+                `}
               >
                 контакт
               </Link>

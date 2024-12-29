@@ -29,7 +29,7 @@ const Popup: FC<PopupProps> = ({ isVisible, onClose, children }) => {
         className="
           relative bg-white rounded-lg shadow-lg p-4 sm:p-6
           w-full
-          max-w-full sm:max-w-[80%] md:max-w-2xl lg:max-w-3xl
+          max-w-auto sm:max-w-[80%] md:max-w-3xl lg:max-w-5xl 
           max-h-full overflow-auto
         "
       >
