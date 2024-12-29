@@ -134,10 +134,12 @@ const BestOffers = () => {
       <Popup isVisible={showPopup} onClose={togglePopup}>
         <header className="border-b pb-4 flex items-center gap-4">
           <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
-            <img
+            <Image
               src={bank?.icon || "/default-icon.png"}
-              alt={bank?.name}
-              className="w-12 h-12 object-contain"
+              alt={bank?.name || "default alt text"}
+              width={48}
+              height={48}
+              style={{ objectFit: "contain" }}
             />
           </div>
           <div>

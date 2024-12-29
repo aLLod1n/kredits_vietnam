@@ -7,6 +7,7 @@ import Link from "next/link";
 import ButtonSecondary from "../../button/ButtonSecondary";
 import Filter from "@/components/filter/Filter";
 import Popup from "@/components/popup/Popup";
+import Image from "next/image";
 
 interface Bank {
   organization?: string;
@@ -219,10 +220,12 @@ const Cradits = ({
         <Popup isVisible={showPopup} onClose={togglePopup}>
           <header className="border-b pb-4 flex items-center gap-2">
             <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
-              <img
+              <Image
                 src={selectedBank.icon || "/default-icon.png"}
                 alt={selectedBank.name}
-                className="w-12 h-12 object-contain"
+                width={48}
+                height={48}
+                style={{ objectFit: "contain" }}
               />
             </div>
             <div>

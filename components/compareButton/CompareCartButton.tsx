@@ -5,6 +5,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { RootState } from "@/store/store";
 import { clearComparison } from "@/store/slices/comparisonSlice";
 import { addBank, removeBank } from "../../store/slices/comparisonSlice";
+import Image from "next/image";
 
 import Popup from "../popup/Popup";
 interface Bank {
@@ -168,16 +169,22 @@ export default function CompareCartButton() {
                     "
                     >
                       {bank.icon && (
-                        <img
-                          src={bank.icon}
-                          alt={`${bank.name} logo`}
+                        <div
                           className="
-                      rounded-full
-                      w-10 h-10       
-                      sm:w-12 sm:h-12 
-                      object-cover
-                    "
-                        />
+                     relative 
+                     w-10 h-10 sm:w-12 sm:h-12 
+                     rounded-full
+                     overflow-hidden
+                   "
+                        >
+                          <Image
+                            src={bank.icon}
+                            alt={`${bank.name} logo`}
+                            width={48}
+                            height={48}
+                            style={{ objectFit: "cover" }}
+                          />
+                        </div>
                       )}
                       <h3
                         className="
