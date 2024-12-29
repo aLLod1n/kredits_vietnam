@@ -24,13 +24,13 @@ const Hero = ({ img }: HeroProps) => {
         </div>
 
         <div className="w-full sm:w-1/2">
-          <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[450px] pt-2">
+          <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[450px]">
             <Image
               src={img}
               alt="Hero"
               quality={100}
               fill
-              style={{ objectFit: "cover" }}
+              style={{ objectFit: "contain" }}
             />
           </div>
         </div>
