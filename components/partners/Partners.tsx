@@ -36,6 +36,7 @@ const Partners = () => {
                 width={128}
                 height={128}
                 className="rounded object-contain"
+                priority
               />
             </div>
           ))}
