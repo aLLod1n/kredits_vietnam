@@ -1,8 +1,11 @@
+// src/components/Header.tsx
+
 "use client";
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useRouter, usePathname } from "next/navigation"; // Import hooks
 
 const HamburgerIcon = ({ className }: { className: string }) => (
   <svg
@@ -45,6 +48,8 @@ const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showHeader, setShowHeader] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
+  const router = useRouter();
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -92,6 +97,7 @@ const Header = () => {
     setMobileMenuOpen(false);
     setDropdownVisibleMobile(false);
   };
+
   const [zaimySubMenuOpen, setZaimySubMenuOpen] = useState(false);
 
   const toggleZaimySubMenu = () => {
@@ -106,6 +112,18 @@ const Header = () => {
     setActiveLink(linkName);
     closeMobileMenu();
   };
+
+  // Scroll Handler
+  const handleScrollToExchangeRates = (
+    e: React.MouseEvent<HTMLParagraphElement, MouseEvent>
+  ) => {
+    e.preventDefault(); 
+    const target = document.getElementById("exchange-rates");
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <header
       className={`fixed top-0 w-full z-30 backdrop-blur-sm transition-transform duration-300 ${
@@ -167,6 +185,22 @@ const Header = () => {
               </ul>
             )}
           </li>
+
+          {pathname === "/" && (
+            <li>
+              <p
+                onClick={handleScrollToExchangeRates}
+                className={`px-3 py-2 rounded-md text-sm font-medium ${
+                  activeLink === "exchange-rates"
+                    ? "text-orange-500"
+                    : "text-white hover:text-orange-500"
+                }`}
+              >
+                Курсы обмена
+              </p>
+            </li>
+          )}
+
           <li>
             <Link
               href="/about"
@@ -335,6 +369,25 @@ const Header = () => {
                 </li>
               </ul>
             </li>
+
+            {/* New Exchange Rates Link */}
+            {pathname === "/" && (
+              <li>
+                <p
+                  onClick={handleScrollToExchangeRates}
+                  className={`
+                  block px-4 py-2
+                  ${
+                    activeLink === "exchange-rates"
+                      ? "text-orange-500"
+                      : "text-white hover:text-orange-500"
+                  }
+                `}
+                >
+                  Курсы обмена
+                </p>
+              </li>
+            )}
 
             <li>
               <Link

@@ -64,7 +64,6 @@ const Lending = ({
       <Calculator />
       <Hero img="/assets/hero.jpg" />
       <Partners />
-
       <Cradits
         moreButton={true}
         filter={false}
@@ -74,7 +73,6 @@ const Lending = ({
 "
         button="Посмотреть все компании"
       />
-
       <Cradits
         moreButton={true}
         filter={false}
@@ -83,7 +81,6 @@ const Lending = ({
         text="Среди потребителей пользуются спросом микрокредиты. Их еще называют ссудой до зарплаты. Это обуславливается тем, что проблемы с деньгами могут возникнуть в любой момент, когда займ нужен уже сейчас. Но обращение в банк занимает много времени и требует сбора пакета документов. А если у заемщика была просрочка по какому-либо кредиту или он на пенсии, то его ждет отказ. МФО в отличие от банков выдвигают меньше условий. Там могут получить ссуду даже клиенты с плохой кредитной историей, студенты, пенсионеры."
         button="Посмотреть все компании"
       />
-
       <Cradits
         moreButton={true}
         banks={fourUniqueBanks}
@@ -92,8 +89,9 @@ const Lending = ({
         button=""
         filter={false}
       />
-
-      <ExchangeRate rates={rates} currencies={currencies} error={error} />
+      <div id="exchange-rates">
+        <ExchangeRate rates={rates} currencies={currencies} error={error} />
+      </div>
       <BestOffers />
       <Offers />
       <ApprovalSection />

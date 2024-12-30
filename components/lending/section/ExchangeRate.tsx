@@ -64,7 +64,7 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
           <div className="flex-1 overflow-x-auto">
             <table className="w-full bg-white rounded-lg shadow-md border-collapse border border-gray-300">
               <thead>
-                <tr className="bg-blue-600 text-white text-left">
+                <tr className="bg-blue-500 text-white text-left">
                   <th className="py-3 px-4 sm:px-6 font-semibold text-sm sm:text-base tracking-wide border-b border-gray-200">
                     Валюта
                   </th>
@@ -140,7 +140,7 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
             </div>
             <div className="text-lg sm:text-xl font-semibold text-gray-800">
               <p>
-                <span className="font-bold text-blue-600">{amount} KZT</span>{" "}
+                <span className="font-bold text-blue-500">{amount} KZT</span>{" "}
                 равны{" "}
                 <span className="font-bold text-green-600">
                   {convertedAmount} {selectedCurrency}
