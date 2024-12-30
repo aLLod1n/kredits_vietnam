@@ -1,14 +1,14 @@
 {
-  "name": "lasles-vpn-landing-page",
+  "name": "kredits",
   "version": "0.1.0",
   "private": true,
-  "author": "ichsankurnia",
+  "author": "aLLod1n",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ichsankurnia/lasles-vpn-landing-page.git"
+    "url": "git+https://github.com/aLLod1n/kredits.git"
   },
   "bugs": {
-    "url": "https://github.com/ichsankurnia/lasles-vpn-landing-page/issues"
+    "url": "https://github.com/aLLod1n/kredits.git"
   },
   "scripts": {
     "dev": "next dev",
