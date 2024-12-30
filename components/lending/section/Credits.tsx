@@ -193,100 +193,272 @@ const Cradits = ({
       </div>
       {selectedBank && (
         <Popup isVisible={showPopup} onClose={togglePopup}>
-          <header className="border-b pb-4 flex items-center gap-2">
-            <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
-              <Image
-                src={selectedBank.icon || "/default-icon.png"}
-                alt={selectedBank.name}
-                width={48}
-                height={48}
-                style={{ objectFit: "contain" }}
-              />
-            </div>
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900">
-                {selectedBank.name}
-              </h2>
-              <p className="text-sm text-gray-500">
-                {selectedBank.details?.product}
-              </p>
-            </div>
-          </header>
+          {selectedBank.type === "microcredit" ? (
+            // Existing structure for microcredit
+            <>
+              <header className="border-b pb-4 flex items-center gap-2">
+                <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
+                  <Image
+                    src={selectedBank.icon || "/default-icon.png"}
+                    alt={selectedBank.name}
+                    width={48}
+                    height={48}
+                    style={{ objectFit: "contain" }}
+                  />
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-gray-900">
+                    {selectedBank.name}
+                  </h2>
+                  <p className="text-sm text-gray-500">
+                    {selectedBank.details?.product}
+                  </p>
+                </div>
+              </header>
 
-          <div className="mt-2">
-            <details className="border rounded-lg mb-2" open>
-              <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-                Условия
-              </summary>
-              <div className="p-2 space-y-2">
-                <p>
-                  <strong>Сумма:</strong>{" "}
-                  {selectedBank.details?.amount || "N/A"}
-                </p>
-                <p>
-                  <strong>Срок:</strong> {selectedBank.details?.term || "N/A"}
-                </p>
-                <p>
-                  <strong>Ставка:</strong> {selectedBank.details?.rate || "N/A"}
-                </p>
-                <p>
-                  <strong>ГЭСВ:</strong> {selectedBank.details?.GESV || "N/A"}
-                </p>
-              </div>
-            </details>
-
-            <details className="border rounded-lg mb-2" open>
-              <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-                Об организации
-              </summary>
-              <div className="p-2 space-y-2">
-                <p>
-                  <strong>Адрес:</strong>{" "}
-                  {selectedBank.details?.organization_info?.address || "N/A"}
-                </p>
-                <p>
-                  <strong>Телефон:</strong>{" "}
-                  {selectedBank.details?.organization_info?.phone || "N/A"}
-                </p>
-                <p>
-                  <strong>Веб-сайт:</strong>{" "}
-                  <a
-                    href={
-                      selectedBank.details?.organization_info?.website || "#"
-                    }
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-blue-600 underline hover:text-blue-800"
-                  >
-                    {selectedBank.details?.organization_info?.website || "N/A"}
-                  </a>
-                </p>
-              </div>
-            </details>
-
-            {selectedBank.details?.advantages &&
-              selectedBank.details.advantages.length > 0 && (
+              <div className="mt-2">
                 <details className="border rounded-lg mb-2" open>
                   <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-                    Преимущества
+                    Условия
                   </summary>
                   <div className="p-2 space-y-2">
-                    <ul className="list-disc pl-6 text-gray-700">
-                      {selectedBank.details.advantages.map(
-                        (adv: string, idx: number) => (
-                          <li key={idx}>{adv}</li>
-                        )
-                      )}
-                    </ul>
+                    <p>
+                      <strong>Сумма:</strong>{" "}
+                      {selectedBank.details?.amount || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Срок:</strong>{" "}
+                      {selectedBank.details?.term || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Ставка:</strong>{" "}
+                      {selectedBank.details?.rate || "N/A"}
+                    </p>
+                    <p>
+                      <strong>ГЭСВ:</strong>{" "}
+                      {selectedBank.details?.GESV || "N/A"}
+                    </p>
                   </div>
                 </details>
-              )}
-          </div>
-          <footer className="border-t pt-2 flex justify-end">
-            <ButtonSecondary className="px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
-              Подать заявку
-            </ButtonSecondary>
-          </footer>
+
+                <details className="border rounded-lg mb-2" open>
+                  <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                    Об организации
+                  </summary>
+                  <div className="p-2 space-y-2">
+                    <p>
+                      <strong>Адрес:</strong>{" "}
+                      {selectedBank.details?.organization_info?.address ||
+                        "N/A"}
+                    </p>
+                    <p>
+                      <strong>Телефон:</strong>{" "}
+                      {selectedBank.details?.organization_info?.phone || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Веб-сайт:</strong>{" "}
+                      <a
+                        href={
+                          selectedBank.details?.organization_info?.website ||
+                          "#"
+                        }
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-600 underline hover:text-blue-800"
+                      >
+                        {selectedBank.details?.organization_info?.website ||
+                          "N/A"}
+                      </a>
+                    </p>
+                  </div>
+                </details>
+
+                {selectedBank.details?.advantages &&
+                  selectedBank.details.advantages.length > 0 && (
+                    <details className="border rounded-lg mb-2" open>
+                      <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                        Преимущества
+                      </summary>
+                      <div className="p-2 space-y-2">
+                        <ul className="list-disc pl-6 text-gray-700">
+                          {selectedBank.details.advantages.map(
+                            (adv: string, idx: number) => (
+                              <li key={idx}>{adv}</li>
+                            )
+                          )}
+                        </ul>
+                      </div>
+                    </details>
+                  )}
+              </div>
+              <footer className="border-t pt-2 flex justify-end">
+                <ButtonSecondary className="px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
+                  Подать заявку
+                </ButtonSecondary>
+              </footer>
+            </>
+          ) : selectedBank.type === "bank" ? (
+            // New structure for selectedBank
+            <>
+              <header className="border-b pb-4 flex items-center gap-2">
+                <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
+                  <Image
+                    src={selectedBank.icon || "/default-icon.png"}
+                    alt={selectedBank.name}
+                    width={48}
+                    height={48}
+                    style={{ objectFit: "contain" }}
+                  />
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-gray-900">
+                    {selectedBank.name}
+                  </h2>
+                  <p className="text-sm text-gray-500">
+                    {selectedBank.details?.product}
+                  </p>
+                </div>
+              </header>
+
+              <div className="mt-2">
+                <details className="border rounded-lg mb-2" open>
+                  <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                    Условия
+                  </summary>
+                  <div className="p-2 space-y-2">
+                    <p>
+                      <strong>Сумма:</strong>{" "}
+                      {selectedBank.details?.amount || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Срок:</strong>{" "}
+                      {selectedBank.details?.term || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Ставка:</strong>{" "}
+                      {selectedBank.details?.rate || "N/A"}
+                    </p>
+                    <p>
+                      <strong>ГЭСВ:</strong>{" "}
+                      {selectedBank.details?.GESV || "N/A"}
+                    </p>
+                  </div>
+                </details>
+
+                <details className="border rounded-lg mb-2" open>
+                  <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                    Об организации
+                  </summary>
+                  <div className="p-2 space-y-2">
+                    <p>
+                      <strong>Адрес:</strong>{" "}
+                      {selectedBank.details?.organization_info?.address ||
+                        "N/A"}
+                    </p>
+                    <p>
+                      <strong>Телефон:</strong>{" "}
+                      {selectedBank.details?.organization_info?.phone || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Веб-сайт:</strong>{" "}
+                      <a
+                        href={
+                          selectedBank.details?.organization_info?.website ||
+                          "#"
+                        }
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-600 underline hover:text-blue-800"
+                      >
+                        {selectedBank.details?.organization_info?.website ||
+                          "N/A"}
+                      </a>
+                    </p>
+                  </div>
+                </details>
+
+                {/* Additional selectedBank-Specific Details */}
+                <details className="border rounded-lg mb-2" open>
+                  <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                    Дополнительные условия
+                  </summary>
+                  <div className="p-2 space-y-2">
+                    <p>
+                      <strong>Описание:</strong>{" "}
+                      {selectedBank.details?.description || "N/A"}
+                    </p>
+                    <p>
+                      <strong>Методы оплаты:</strong>{" "}
+                      {selectedBank.details?.payment_methods
+                        ? selectedBank.details.payment_methods.join(", ")
+                        : "N/A"}
+                    </p>
+                    <p>
+                      <strong>Методы погашения:</strong>{" "}
+                      {selectedBank.details?.repayment_methods
+                        ? selectedBank.details.repayment_methods.join(", ")
+                        : "N/A"}
+                    </p>
+                    <p>
+                      <strong>Типы платежей:</strong>{" "}
+                      {selectedBank.details?.payment_types
+                        ? selectedBank.details.payment_types.join(", ")
+                        : "N/A"}
+                    </p>
+                    <p>
+                      <strong>Условия:</strong>{" "}
+                      {selectedBank.details?.conditions
+                        ? Object.entries(selectedBank.details.conditions)
+                            .map(
+                              ([key, value]) =>
+                                `${key}: ${
+                                  Array.isArray(value)
+                                    ? value.join(", ")
+                                    : value
+                                }`
+                            )
+                            .join("; ")
+                        : "N/A"}
+                    </p>
+                    <p>
+                      <strong>Необходимые документы:</strong>{" "}
+                      {selectedBank.details?.documents
+                        ? selectedBank.details.documents.join(", ")
+                        : "N/A"}
+                    </p>
+                    <p>
+                      <strong>Досрочное погашение:</strong>{" "}
+                      {selectedBank.details?.early_repayment?.description ||
+                        "N/A"}
+                    </p>
+                  </div>
+                </details>
+
+                {selectedBank.details?.advantages &&
+                  selectedBank.details.advantages.length > 0 && (
+                    <details className="border rounded-lg mb-2" open>
+                      <summary className="p-2 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                        Преимущества
+                      </summary>
+                      <div className="p-2 space-y-2">
+                        <ul className="list-disc pl-6 text-gray-700">
+                          {selectedBank.details.advantages.map(
+                            (adv: string, idx: number) => (
+                              <li key={idx}>{adv}</li>
+                            )
+                          )}
+                        </ul>
+                      </div>
+                    </details>
+                  )}
+              </div>
+              <footer className="border-t pt-4 flex justify-end">
+                <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
+                  Подать заявку
+                </ButtonSecondary>
+              </footer>
+            </>
+          ) : null}
         </Popup>
       )}
     </>
