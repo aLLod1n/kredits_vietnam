@@ -15,11 +15,10 @@ const PrivacyPolicy: FC = () => {
             необходимые меры для того, чтобы защитить ваши личные данные,
             которые собираются на нашем сайте.
           </p>
-          <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
-            Какие данные мы собираем?
-          </h2>
         </div>
-
+        <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+          Какие данные мы собираем?
+        </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">

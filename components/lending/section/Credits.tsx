@@ -13,6 +13,7 @@ import { Entry } from "@/types/Entry"; // Import the Entry type
 interface CraditsProps {
   banks: Entry[]; // Use Entry type instead of Bank
   title: string;
+  text: string;
   button: string;
   filter: boolean;
   moreButton: boolean;
@@ -71,6 +72,7 @@ const parseTerm = (termStr: string): { min: number; max: number } | null => {
 const Cradits = ({
   banks,
   title,
+  text,
   button,
   filter,
   moreButton,
@@ -153,9 +155,7 @@ const Cradits = ({
           {title}
         </h2>
         <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4 sm:mb-6 pb-2">
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere vitae
-          laborum voluptates aut ea rerum esse qui, quo alias possimus, quam
-          aliquid nam, earum suscipit non magnam tempora itaque corporis.
+          {text}
         </p>
         {filter && (
           <Filter
@@ -263,7 +263,7 @@ const Cradits = ({
                           "#"
                         }
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener noreferrer nofollow"
                         className="text-blue-600 underline hover:text-blue-800"
                       >
                         {selectedBank.details?.organization_info?.website ||
@@ -367,7 +367,7 @@ const Cradits = ({
                           "#"
                         }
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener noreferrer nofollow"
                         className="text-blue-600 underline hover:text-blue-800"
                       >
                         {selectedBank.details?.organization_info?.website ||

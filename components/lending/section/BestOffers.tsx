@@ -1,5 +1,3 @@
-// src/components/lending/section/BestOffers.tsx
-
 import { useState } from "react";
 import Slider from "react-slick";
 import Link from "next/link";
@@ -8,8 +6,8 @@ import Image from "next/image";
 import microCompanies from "../../../data/microCompanies.json";
 import ButtonSecondary from "../../button/ButtonSecondary";
 import Popup from "../../popup/Popup";
-import { Entry } from "@/types/Entry"; // Import the Entry type
-import { normalizeEntries } from "@/utils/normalizeData"; // Import the normalization function
+import { Entry } from "@/types/Entry"; 
+import { normalizeEntries } from "@/utils/normalizeData"; 
 
 const BestOffers = () => {
   const settings = {
@@ -28,7 +26,23 @@ const BestOffers = () => {
     slidesToScroll: 1,
     responsive: [
       {
-        breakpoint: 770,
+        breakpoint: 1600,
+        settings: {
+          slidesToShow: 4,
+          slidesToScroll: 1,
+          initialSlide: 1,
+        },
+      },
+      {
+        breakpoint: 1300,
+        settings: {
+          slidesToShow: 3,
+          slidesToScroll: 1,
+          initialSlide: 1,
+        },
+      },
+      {
+        breakpoint: 870,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -38,17 +52,15 @@ const BestOffers = () => {
     ],
   };
 
-  // Normalize the data
   const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
 
-  // Filter high rating offers (rating >= 4.5)
   const highRatingOffers = normalizedEntries.filter(
     (offer) => parseFloat(offer.rating || "0") >= 4.5
   );
 
   const [sliderRef, setSliderRef] = useState<any>(null);
   const [showPopup, setShowPopup] = useState(false);
-  const [bank, setBank] = useState<Entry | null>(null); // Use Entry type
+  const [bank, setBank] = useState<Entry | null>(null);
 
   const togglePopup = () => {
     setShowPopup(!showPopup);

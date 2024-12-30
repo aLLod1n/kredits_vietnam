@@ -15,10 +15,10 @@ const TermsOfUse: FC = () => {
             предоставленной на этом сайте информации. В нем прописаны
             обязанности сторон – администрации ресурса и пользователей.
           </p>
-          <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
-            Использование информации на сайте
-          </h2>
         </div>
+        <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+          Использование информации на сайте:
+        </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
@@ -41,11 +41,7 @@ const TermsOfUse: FC = () => {
               персональной рекомендацией от редакции нашего сервиса.
             </p>
           </div>
-        </div>
-        <h2 className="text-lg sm:text-xl font-bold text-gray-800 my-4">
-          Права и обязанности пользователей:
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
               Обязательства соблюдать правила сайта
