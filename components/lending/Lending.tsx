@@ -57,7 +57,7 @@ const Lending = ({
     ...bank,
     name: bank.name || "Unnamed Bank",
     slug: bank.slug || "#",
-  }));
+  }));  
 
   return (
     <div className="relative">

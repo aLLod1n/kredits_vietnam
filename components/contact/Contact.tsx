@@ -27,7 +27,7 @@ const Contact = () => {
                   <Image
                     src="/assets/fb.jpg"
                     alt="Facebook"
-                    objectFit="cover"
+                    style={{ objectFit: "cover" }}
                     width={50}
                     height={50}
                     className="rounded-full"
@@ -37,7 +37,7 @@ const Contact = () => {
                   <Image
                     src="/assets/tl.jpg"
                     alt="Telegram"
-                    objectFit="cover"
+                    style={{ objectFit: "cover" }}
                     width={50}
                     height={50}
                     className="rounded-full"
@@ -47,7 +47,7 @@ const Contact = () => {
                   <Image
                     src="/assets/vk.jpg"
                     alt="VK"
-                    objectFit="cover"
+                    style={{ objectFit: "cover" }}
                     width={50}
                     height={50}
                     className="rounded-full"
@@ -61,8 +61,7 @@ const Contact = () => {
               <Image
                 src="/assets/contact.jpg"
                 alt="Contact Illustration"
-                layout="responsive"
-                objectFit="cover"
+                style={{ objectFit: "cover" }}
                 width={600}
                 height={400}
               />

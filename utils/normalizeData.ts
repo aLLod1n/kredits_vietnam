@@ -12,7 +12,7 @@ export const normalizeEntries = (rawData: any[]): Entry[] => {
         !type ||
         !item.slug ||
         (!item.name && type === "microcredit") ||
-        (!item.bank && type === "bank")
+        (!item.name && type === "bank")
       ) {
         console.warn(`Entry at index ${index} is missing required fields.`);
         return null;

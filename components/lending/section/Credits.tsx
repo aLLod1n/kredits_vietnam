@@ -167,9 +167,9 @@ const Cradits = ({
         )}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
           {filteredBanks.length > 0 ? (
-            filteredBanks.map((bank) => (
+            filteredBanks.map((bank, index) => (
               <BankCard
-                key={bank.id} // Use 'id' as key
+                key={`${index} + ${bank.slug}`} // Use 'id' as key
                 bank={bank}
                 setBank={setSelectedBank}
                 togglePopup={togglePopup}
