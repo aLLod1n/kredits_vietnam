@@ -190,7 +190,7 @@ const Header = () => {
             <li>
               <p
                 onClick={handleScrollToExchangeRates}
-                className={`px-3 py-2 rounded-md text-sm font-medium ${
+                className={`px-3 py-2 rounded-md text-sm font-medium cursor-pointer ${
                   activeLink === "exchange-rates"
                     ? "text-orange-500"
                     : "text-white hover:text-orange-500"
