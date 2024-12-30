@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,6 +11,17 @@ interface OrganizationInfo {
   director?: string;
 }
 
+interface EarlyRepayment {
+  description?: string;
+}
+
+interface Conditions {
+  age?: string;
+  registration?: string[];
+  purpose?: string[];
+  categories?: string[];
+}
+
 interface Details {
   product?: string;
   amount?: string;
@@ -24,9 +33,18 @@ interface Details {
   promotion?: string; // NeoCredit has "promotion"
   organization_info?: OrganizationInfo;
   updated_at?: string;
+  // Bank-specific fields
+  description?: string;
+  payment_methods?: string[];
+  repayment_methods?: string[];
+  payment_types?: string[];
+  conditions?: Conditions;
+  documents?: string[];
+  early_repayment?: EarlyRepayment;
 }
 
 interface Company {
+  type: "microcredit" | "bank";
   slug: string;
   organization?: string;
   name: string;
@@ -40,7 +58,7 @@ interface CompanyProfileProps {
 }
 
 const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
-  const { name, organization, icon, rating, details = {} } = company;
+  const { type, name, organization, icon, rating, details = {} } = company;
 
   const {
     product,
@@ -53,6 +71,14 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
     promotion,
     organization_info,
     updated_at,
+    // Bank-specific fields
+    description,
+    payment_methods,
+    repayment_methods,
+    payment_types,
+    conditions,
+    documents,
+    early_repayment,
   } = details;
 
   return (
@@ -100,6 +126,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
 
         {/* Details Section */}
         <div className="p-6 space-y-6">
+          {/* Common Details */}
           <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {amount && (
               <div className="bg-gray-100 p-4 rounded-lg">
@@ -145,6 +172,85 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
             )}
           </section>
 
+          {/* Bank-Specific Details */}
+          {type === "bank" && (
+            <section className="space-y-6">
+              {description && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Описание
+                  </h3>
+                  <p className="text-gray-800">{description}</p>
+                </div>
+              )}
+
+              {payment_methods && payment_methods.length > 0 && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Методы оплаты
+                  </h3>
+                  <p className="text-gray-800">{payment_methods.join(", ")}</p>
+                </div>
+              )}
+
+              {repayment_methods && repayment_methods.length > 0 && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Методы погашения
+                  </h3>
+                  <p className="text-gray-800">
+                    {repayment_methods.join(", ")}
+                  </p>
+                </div>
+              )}
+
+              {payment_types && payment_types.length > 0 && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Типы платежей
+                  </h3>
+                  <p className="text-gray-800">{payment_types.join(", ")}</p>
+                </div>
+              )}
+
+              {conditions && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Условия
+                  </h3>
+                  <p className="text-gray-800">
+                    {Object.entries(conditions)
+                      .map(([key, value]) =>
+                        Array.isArray(value)
+                          ? `${key}: ${value.join(", ")}`
+                          : `${key}: ${value}`
+                      )
+                      .join("; ")}
+                  </p>
+                </div>
+              )}
+
+              {documents && documents.length > 0 && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Необходимые документы
+                  </h3>
+                  <p className="text-gray-800">{documents.join(", ")}</p>
+                </div>
+              )}
+
+              {early_repayment && early_repayment.description && (
+                <div className="bg-gray-100 p-4 rounded-lg">
+                  <h3 className="text-sm font-semibold text-gray-700">
+                    Досрочное погашение
+                  </h3>
+                  <p className="text-gray-800">{early_repayment.description}</p>
+                </div>
+              )}
+            </section>
+          )}
+
+          {/* Advantages Section */}
           {advantages && advantages.length > 0 && (
             <section>
               <h3 className="text-xl font-semibold text-gray-800 mb-4">
@@ -158,6 +264,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
             </section>
           )}
 
+          {/* Organization Info Section */}
           {organization_info && (
             <section>
               <h3 className="text-xl font-semibold text-gray-800 mb-4">
@@ -206,6 +313,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
             </section>
           )}
 
+          {/* Updated At */}
           {updated_at && (
             <p className="text-sm text-gray-500 mt-4">
               Последнее обновление: {updated_at}
