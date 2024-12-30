@@ -38,7 +38,7 @@ const BestOffers = () => {
 
   interface Bank {
     organization?: string;
-    name: string;
+    name?: string;
     icon?: string;
     rating?: string;
     slug?: string;
@@ -71,7 +71,7 @@ const BestOffers = () => {
   };
 
   const highRatingOffers = microCompanies.filter(
-    (offer) => parseFloat(offer.rating) >= 4.5
+    (offer) => parseFloat(offer.rating || "0") >= 4.5
   );
 
   return (
