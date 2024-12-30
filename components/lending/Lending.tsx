@@ -1,5 +1,8 @@
+// src/pages/lending.tsx
+
 "use client";
-import React, { useState } from "react";
+
+import React from "react";
 import Calculator from "@/components/calculator/Calculator";
 import Hero from "@/components/lending/section/Hero";
 import Partners from "@/components/partners/Partners";
@@ -12,7 +15,8 @@ import FAQ1 from "@/components/lending/section/FAQ1";
 import Faq2 from "@/components/lending/section/FAQ2";
 import { useFade } from "@/hooks/useFade";
 import microCompanies from "@/data/microCompanies.json";
-import { banks } from "@/data/banks";
+import { Entry } from "@/types/Entry";
+import { normalizeEntries } from "@/utils/normalizeData";
 
 const Lending = ({
   rates,
@@ -24,27 +28,43 @@ const Lending = ({
   error: string | null;
 }) => {
   useFade({ direction: "up", options: [".fade-up"] });
-  const firstFourMicro = microCompanies.slice(0, 4).map((item) => ({
+
+  const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
+
+  const microcredits: Entry[] = normalizedEntries.filter(
+    (entry) => entry.type === "microcredit"
+  );
+
+  const banks: Entry[] = normalizedEntries.filter(
+    (entry) => entry.type === "bank"
+  );
+
+  const firstFourMicro = microcredits.slice(0, 4).map((item) => ({
     ...item,
-    slug: item.slug || "",
+    name: item.name || "Unnamed Microcredit",
+    slug: item.slug || "#",
   }));
-  const fourUniqueBanks = banks
-    .filter(
-      (bank, index, self) =>
-        self.findIndex((b) => b.bank === bank.bank) === index
-    )
-    .map((bank) => ({
-      ...bank,
-      name: bank.bank,
-      slug: "slug" in bank && typeof bank.slug === "string" ? bank.slug : "",
-    }))
-    .slice(0, 4);
+
+  const uniqueBanksMap = new Map<string, Entry>();
+  banks.forEach((bank) => {
+    if (!uniqueBanksMap.has(bank.name)) {
+      uniqueBanksMap.set(bank.name, bank);
+    }
+  });
+  const uniqueBanks = Array.from(uniqueBanksMap.values());
+
+  const fourUniqueBanks = uniqueBanks.slice(0, 4).map((bank) => ({
+    ...bank,
+    name: bank.name || "Unnamed Bank",
+    slug: bank.slug || "#",
+  }));
 
   return (
     <div className="relative">
       <Calculator />
       <Hero img="/assets/hero.jpg" />
       <Partners />
+
       <Cradits
         moreButton={true}
         filter={false}
@@ -60,6 +80,7 @@ const Lending = ({
         title="Микрокредиты онлайн"
         button="Посмотреть все компании"
       />
+
       <Cradits
         moreButton={true}
         banks={fourUniqueBanks}
@@ -67,6 +88,7 @@ const Lending = ({
         button=""
         filter={false}
       />
+
       <ExchangeRate rates={rates} currencies={currencies} error={error} />
       <BestOffers />
       <Offers />

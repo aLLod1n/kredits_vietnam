@@ -1,5 +1,822 @@
 [
   {
+    "Id": "1",
+    "type": "bank",
+    "slug": "bereke-bank",
+    "bank": "Bereke Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bereke_e7c4017fc2.svg",
+    "product": "Без залога онлайн (рефинансирование)",
+    "details": {
+      "rate": "8% - 42%",
+      "term": "7 - 60 мес.",
+      "amount": "150,000 - 8,000,000 ₸",
+      "description": "При оформлении кредита на срок от 25 месяцев предусмотрено снижение ставки вознаграждения во второй половине срока займа.",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": [
+        "Онлайн платеж картой",
+        "Кассы МФО",
+        "Системы денежных переводов",
+        "Банкоматы"
+      ],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Постоянная",
+        "purpose": ["Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "2",
+    "type": "bank",
+    "slug": "bereke-bank",
+    "bank": "Bereke Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bereke_e7c4017fc2.svg",
+    "product": "Без залога онлайн",
+    "details": {
+      "rate": "8% - 42%",
+      "term": "7 - 60 мес.",
+      "amount": "150,000 - 8,000,000 ₸",
+      "description": "При оформлении кредита на срок от 25 месяцев предусмотрено снижение ставки вознаграждения во второй половине срока займа.",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["Онлайн платеж картой", "Банкоматы", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Постоянная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "3",
+    "type": "bank",
+    "slug": "fortebank",
+    "bank": "ForteBank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Forte_Bank_306227da56.svg",
+    "product": "Кредит наличными / Рефинансирование",
+    "details": {
+      "rate": "17.5% - 37.9%",
+      "term": "6 - 60 мес.",
+      "amount": "50,000 - 8,000,000 ₸",
+      "description": "Возможно оформление с комиссией — от 2%",
+      "payment_methods": [
+        "Банковский счет",
+        "Банковская карта",
+        "Наличными в офисе"
+      ],
+      "repayment_methods": [
+        "Почта",
+        "Банкоматы",
+        "Платежные терминалы",
+        "Кассы МФО",
+        "Онлайн платеж картой"
+      ],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Постоянная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Справка о подтверждении дохода", "Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "4",
+    "type": "bank",
+    "slug": "fortebank",
+    "bank": "ForteBank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Forte_Bank_306227da56.svg",
+    "product": "Кредит под залог недвижимости",
+    "details": {
+      "rate": "19.5% - 23%",
+      "term": "12 - 120 мес.",
+      "amount": "500,000 - 200,000,000 ₸",
+      "description": "Частичное и полное досрочное погашение в любое время без штрафных санкций. Минимальная сумма погашения при частичном погашении: 2 ежемесячных взноса.",
+      "payment_methods": [
+        "Банковский счет",
+        "Банковская карта",
+        "Наличными в офисе"
+      ],
+      "repayment_methods": [
+        "Почта",
+        "Банкоматы",
+        "Платежные терминалы",
+        "Кассы МФО",
+        "Онлайн платеж картой"
+      ],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Постоянная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": [
+        "Справка о подтверждении дохода",
+        "Паспорт",
+        "ИИН",
+        "Документы на недвижимость"
+      ],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "5",
+    "type": "bank",
+    "slug": "home-credit-bank",
+    "bank": "Home Credit Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Houm_Kredit_d46b7fb887.svg",
+    "product": "Кредит онлайн",
+    "details": {
+      "rate": "19% - 38%",
+      "term": "6 - 60 мес.",
+      "amount": "10,000 - 8,000,000 ₸",
+      "description": "Возможно снижение ставки по кредиту и получение отсрочки платежа до двух раз при подключении опции 'Финансовая защита'; ставка по кредиту онлайн или в отделениях определяется индивидуально по результатам рассмотрения заявки.",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": [
+        "В отделениях любого банка",
+        "Кассы МФО",
+        "Платежные терминалы",
+        "Почта"
+      ],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 23 лет",
+        "registration": ["Временная", "Постоянная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "Свидетельство о временной регистрации", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "6",
+    "type": "bank",
+    "slug": "home-credit-bank",
+    "bank": "Home Credit Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Houm_Kredit_d46b7fb887.svg",
+    "product": "Рефинансирование",
+    "details": {
+      "rate": "19% - 38%",
+      "term": "6 - 60 мес.",
+      "amount": "10,000 - 8,000,000 ₸",
+      "description": "",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": [
+        "В отделениях любого банка",
+        "Кассы МФО",
+        "Платежные терминалы",
+        "Почта"
+      ],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 23 лет",
+        "registration": ["Временная", "Постоянная"],
+        "purpose": ["Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "Свидетельство о временной регистрации", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "7",
+    "type": "bank",
+    "slug": "solva",
+    "bank": "Solva",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
+    "product": "Микрокредит карта Лайт",
+    "details": {
+      "rate": "0,11% - 0,15%",
+      "term": "30 - 1,825 дн.",
+      "amount": "100,000 - 300,000 ₸",
+      "description": "",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["Онлайн платеж", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 18 лет",
+        "GESV": "до 46%"
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "8",
+    "type": "bank",
+    "slug": "kmf",
+    "bank": "KMF",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/KMF_408fba5150.svg",
+    "product": "Микрокредит онлайн",
+    "details": {
+      "rate": "от 0,07%",
+      "term": "90 - 1,080 дн.",
+      "amount": "50,000 - 3,000,000 ₸",
+      "description": "",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["Онлайн платеж", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 18 лет",
+        "GESV": "от 30,6%"
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "9",
+    "type": "bank",
+    "slug": "altyn-bank",
+    "bank": "Altyn Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
+    "product": "Рефинансирование",
+    "details": {
+      "rate": "7% - 30%",
+      "term": "6 - 60 мес.",
+      "amount": "150,000 - 8,000,000 ₸",
+      "description": "Кредит можно оформить с комиссией (комиссия за организацию займа — от 4% до 6% от суммы займа) или без комиссии.",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["Онлайн платеж картой"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Постоянная"],
+        "purpose": ["Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Справка о подтверждении дохода", "Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "10",
+    "type": "bank",
+    "slug": "altyn-bank",
+    "bank": "Altyn Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
+    "product": "Под залог недвижимого имущества (с подтверждением дохода)",
+    "details": {
+      "rate": "21% - 22%",
+      "term": "36 - 120 мес.",
+      "amount": "3,000,000 - 50,000,000 ₸",
+      "description": "Комиссия за рассмотрение вопросов по изменению ставки вознаграждения — 10,000 тенге.",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["Онлайн платеж картой"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "early_repayment": {
+        "description": "Комиссия за частичное/полное досрочное погашение займа: в течение первых 12 месяцев — 25,000 тенге; по истечении 12 месяцев — 0 тенге."
+      },
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Постоянная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": [
+        "Справка о подтверждении дохода",
+        "Паспорт",
+        "Документы на недвижимость"
+      ],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "11",
+    "type": "bank",
+    "slug": "altyn-bank",
+    "bank": "Altyn Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
+    "product": "Под залог недвижимого имущества (без подтверждения дохода)",
+    "details": {
+      "rate": "22% - 23%",
+      "term": "36 - 120 мес.",
+      "amount": "3,000,000 - 50,000,000 ₸",
+      "description": "Комиссия за рассмотрение вопросов по изменению условий займа: изменение метода погашения, изменение даты платежа, изменение срока кредита — 25,000 тенге.",
+      "payment_methods": ["Банковский счет"],
+      "repayment_methods": ["Онлайн платеж картой"],
+      "early_repayment": {
+        "description": "Комиссия за частичное/полное досрочное погашение займа: в течение первых 12 месяцев — 25,000 тенге; по истечении 12 месяцев — 0 тенге."
+      },
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Постоянная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "12",
+    "type": "bank",
+    "slug": "altyn-bank",
+    "bank": "Altyn Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
+    "product": "На любые цели",
+    "details": {
+      "rate": "7% - 30%",
+      "term": "6 - 60 мес.",
+      "amount": "150,000 - 8,000,000 ₸",
+      "description": "ГЭСВ — от 23,8% до 38%; кредит можно оформить с комиссией (комиссия за организацию займа — от 4% до 6% от суммы займа) или без комиссии.",
+      "payment_methods": ["Банковский счет"],
+      "repayment_methods": ["Онлайн платеж картой"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Постоянная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Справка о подтверждении дохода", "Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "13",
+    "type": "bank",
+    "slug": "vtb",
+    "bank": "VTB",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/VTB_Kz_ba6df64167.svg",
+    "product": "Кредит наличными",
+    "details": {
+      "rate": "20% - 38%",
+      "term": "12 - 84 мес.",
+      "amount": "200,000 - 6,000,000 ₸",
+      "description": "",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 22 лет",
+        "registration": ["Временная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "14",
+    "type": "bank",
+    "slug": "bank-rbk",
+    "bank": "Bank RBK",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bank_RBK_9f27c32e37.svg",
+    "product": "Нужный кредит — под залог",
+    "details": {
+      "rate": "22,5% - 29%",
+      "term": "12 - 120 мес.",
+      "amount": "750,000 - 75,000,000 ₸",
+      "description": "С подтверждением дохода: 22,5–24,5% годовых (ГЭСВ — от 25,7% до 35%); с косвенным подтверждением дохода: 24,5% годовых (ГЭСВ — от 28,3% до 35%).",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "early_repayment": {
+        "description": "2% от суммы полного/частичного досрочного погашения займа при рефинансировании."
+      },
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Временная"],
+        "purpose": ["Любой"],
+        "categories": ["Повторный", "Новый клиент"]
+      },
+      "documents": [
+        "Справка о подтверждении дохода",
+        "Паспорт",
+        "Документы на недвижимость",
+        "ИИН"
+      ],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "15",
+    "type": "bank",
+    "slug": "bank-rbk",
+    "bank": "Bank RBK",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bank_RBK_9f27c32e37.svg",
+    "product": "Нужный кредит — наличными",
+    "details": {
+      "rate": "8% - 35%",
+      "term": "6 - 84 мес.",
+      "amount": "200,000 - 8,000,000 ₸",
+      "description": "Условия кредитования с комиссией: 8–25% годовых (ГЭСВ — от 23% до 46%). Условия кредитования без комиссий: 35% годовых (ГЭСВ — от 37,2% до 41,2%).",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 23 лет",
+        "registration": ["Временная"],
+        "purpose": ["Любой"],
+        "categories": ["Повторный", "Новый клиент"]
+      },
+      "documents": ["Справка о подтверждении дохода", "Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "16",
+    "type": "bank",
+    "slug": "eurasian-bank",
+    "bank": "Eurasian Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Eurasian_Bank_b97c31cf9e.svg",
+    "product": "Кредит наличными",
+    "details": {
+      "rate": "20% - 36%",
+      "term": "1 - 72 мес.",
+      "amount": "20,000 - 7,000,000 ₸",
+      "description": "",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": [
+        "Кассы МФО",
+        "Онлайн платеж картой",
+        "Почта",
+        "Платежные терминалы"
+      ],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "early_repayment": {
+        "description": "Без штрафов и комиссий; без ограничений по сумме погашения"
+      },
+      "conditions": {
+        "age": "от 18 лет",
+        "registration": ["Постоянная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "17",
+    "type": "bank",
+    "slug": "nurbank",
+    "bank": "Nurbank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
+    "product": "Рефинансирование",
+    "details": {
+      "rate": "21,8% - 37%",
+      "term": "12 - 60 мес.",
+      "amount": "150,000 - 7,000,000 ₸",
+      "description": "21,8–29% годовых (ГЭСВ — от 24,2% до 33,1% годовых) с комиссией от 5,000 тенге; 33–37% годовых (ГЭСВ — от 38,3% до 43,9% годовых).",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Временная"],
+        "purpose": ["Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "18",
+    "type": "bank",
+    "slug": "nurbank",
+    "bank": "Nurbank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
+    "product": "Кредит на любые цели",
+    "details": {
+      "rate": "21,8% - 37%",
+      "term": "12 - 60 мес.",
+      "amount": "150,000 - 7,000,000 ₸",
+      "description": "33–37% годовых (ГЭСВ — от 38,4% до 43,9%) при оформлении без комиссий; 21,8–32,5% годовых (ГЭСВ — от 24,2% до 37,7%) при оформлении с комиссией — 6% от суммы кредита + 5,000 тенге.",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "repayment_methods": ["Кассы МФО", "В отделениях любого банка"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Временная"],
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "19",
+    "type": "bank",
+    "slug": "nurbank",
+    "bank": "Nurbank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
+    "product": "Залоговый кредит",
+    "details": {
+      "rate": "21,6% - 30,4%",
+      "term": "до 120 мес.",
+      "amount": "—",
+      "description": "21,6–27% годовых (ГЭСВ от 23,9% до 30,55% годовых) — с комиссиями; 30,4% годовых (ГЭСВ 34,98% годовых) — без комиссий.",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": ["Временная"],
+        "purpose": ["Любой", "Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "ИИН", "Документы на недвижимость"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "20",
+    "type": "bank",
+    "slug": "jusan-bank",
+    "bank": "Jusan Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
+    "rating": "5.0",
+    "product": "Онлайн кредит (рефинансирование)",
+    "details": {
+      "rate": "37%",
+      "term": "3 - 240 мес.",
+      "amount": "30,000 - 8,000,000 ₸",
+      "description": "досрочное погашение без штрафов и комиссий",
+      "payment_methods": [
+        "Банковский счет",
+        "Банковская карта",
+        "Наличными в офисе"
+      ],
+      "repayment_methods": [
+        "Банкоматы",
+        "Кассы МФО",
+        "Онлайн платеж картой",
+        "Платежные терминалы",
+        "Системы денежных переводов",
+        "Электронные платежные системы"
+      ],
+      "payment_types": ["Аннуитетные платежи"],
+      "conditions": {
+        "age": "от 18 лет",
+        "registration": "Постоянная",
+        "purpose": ["Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "ИИН"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "21",
+    "type": "bank",
+    "slug": "jusan-bank",
+    "bank": "Jusan Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
+    "rating": "5.0",
+    "product": "OGO-кредит",
+    "details": {
+      "rate": "37%",
+      "term": "3 - 60 мес.",
+      "amount": "30,000 - 8,000,000 ₸",
+      "description": "досрочное погашение без штрафов и комиссий",
+      "payment_methods": [
+        "Банковский счет",
+        "Банковская карта",
+        "Наличными с доставкой",
+        "Наличными в офисе"
+      ],
+      "repayment_methods": [
+        "Банкоматы",
+        "Кассы МФО",
+        "Системы денежных переводов",
+        "Электронные платежные системы",
+        "Онлайн платеж картой",
+        "Платежные терминалы"
+      ],
+      "payment_types": ["Аннуитетные платежи"],
+      "conditions": {
+        "age": "от 18 лет",
+        "registration": "Постоянная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["ИИН", "Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "22",
+    "type": "bank",
+    "slug": "jusan-bank",
+    "bank": "Jusan Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
+    "rating": "5.0",
+    "product": "Онлайн кредит",
+    "details": {
+      "rate": "37%",
+      "term": "3 - 120 мес.",
+      "amount": "30,000 - 3,600,000 ₸",
+      "description": "досрочное погашение без штрафов и комиссий",
+      "payment_methods": [
+        "Банковский счет",
+        "Банковская карта",
+        "Наличными в офисе"
+      ],
+      "repayment_methods": [
+        "Онлайн платеж картой",
+        "Банкоматы",
+        "Кассы МФО",
+        "Электронные платежные системы",
+        "Системы денежных переводов",
+        "Платежные терминалы"
+      ],
+      "payment_types": ["Аннуитетные платежи"],
+      "conditions": {
+        "age": "от 18 лет",
+        "registration": "Постоянная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "23",
+    "type": "bank",
+    "slug": "shinhan-bank",
+    "bank": "Shinhan Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/shinhanbank_e9bb359f4b.svg",
+    "rating": "5.0",
+    "product": "Кредит на потребительские цели под залог",
+    "details": {
+      "rate": "18% - 25%",
+      "term": "13 - 240 мес.",
+      "amount": "3,000,000 - 100,000,000 ₸",
+      "description": "1% от суммы погашения — комиссия за досрочное погашение кредита в первые 12 месяцев",
+      "payment_methods": ["Банковский счет", "Банковская карта"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Временная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": [
+        "Справка о подтверждении дохода",
+        "Паспорт",
+        "Документы на недвижимость",
+        "ИИН"
+      ],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "24",
+    "type": "bank",
+    "slug": "halyk-bank",
+    "bank": "Halyk Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Halyk_0fe03d25a7.svg",
+    "rating": "5.0",
+    "product": "Рефинансирование",
+    "details": {
+      "rate": "12% - 38%",
+      "term": "до 60 мес.",
+      "amount": "до 7,000,000 ₸",
+      "description": "со страховой премией за страхование жизни со скидкой — 4% от суммы займа; с комиссией за организацию займа — от 4% от суммы займа",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Временная",
+        "purpose": ["Рефинансирование"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "25",
+    "type": "bank",
+    "slug": "halyk-bank",
+    "bank": "Halyk Bank",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Halyk_0fe03d25a7.svg",
+    "rating": "5.0",
+    "product": "На неотложные нужды",
+    "details": {
+      "rate": "12% - 38%",
+      "term": "до 60 мес.",
+      "amount": "до 7,000,000 ₸",
+      "description": "Комиссия за досрочное (полное/частичное) погашение займа в отделениях банка: 0,1% от остатка задолженности (мин. 3,000 тенге) — до шести месяцев с даты получения займа, выданного на срок до одного года; до одного года с даты получения займа, выданного на срок свыше одного года; без комиссии — свыше шести месяцев с даты получения займа, выданного на срок до одного года; свыше одного года с даты получения займа, выданного на срок свыше одного года; без комиссии за полное погашение в течение 14 дней с даты оформления. Без комиссии в мобильном приложении «Halyk Homebank».",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
+      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
+      "conditions": {
+        "age": "от 21 года",
+        "registration": "Временная",
+        "purpose": ["Любой"],
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "26",
+    "type": "bank",
+    "slug": "salem",
+    "bank": "Salem.kz",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Salem_7a080a5e7d.svg",
+    "rating": "4.5",
+    "product": "Микрокредит онлайн",
+    "details": {
+      "rate": "0.04% - 0.15%",
+      "term": "180 - 1,080 дн.",
+      "amount": "от 500,000 ₸",
+      "description": "Переплата от 36,000 ₸",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "conditions": {
+        "age": "от 25 лет",
+        "registration": "Постоянная",
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт", "Свидетельство о временной регистрации"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "27",
+    "type": "bank",
+    "slug": "smartolet",
+    "bank": "Смартолет Финанс",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Smartolet_0b65640551.svg",
+    "product": "Смартолет деньги",
+    "details": {
+      "rate": "0,12%",
+      "term": "90 - 240 дн.",
+      "amount": "100,000 - 1,000,000 ₸",
+      "description": "",
+      "payment_methods": [],
+      "repayment_methods": [],
+      "payment_types": [],
+      "conditions": {
+        "age": "от 21 до 60 лет",
+        "GESV": "44,4% - 56%"
+      },
+      "advantages": [
+        "Возраст от 21 года",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Крупная сумма",
+        "Без подтверждения дохода"
+      ],
+      "organization": {
+        "phone": "+7 775 030 9251",
+        "address": "050051, г.Алматы, Проспект Достык, дом № 210",
+        "trademark": "ТОО «Микрофинансовая организация 'Смартолёт Финанс'»",
+        "website": "https://smartolet.kz/",
+        "director": "Сейтбеков Азамат Муратбегович",
+        "license": "02.22.0007.M. от 15.06.2023",
+        "BIN": "220440002322"
+      },
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "28",
+    "type": "bank",
+    "slug": "bastai",
+    "bank": "Bastai",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bastai_a9fc599d06.svg",
+    "rating": "5.0",
+    "product": "Микрокредит онлайн",
+    "details": {
+      "rate": "от 0.15%",
+      "term": "90 - 1,800 дн.",
+      "amount": "200,000 - 69,000,000 ₸",
+      "description": "Переплата 27,000 – 186,300,000 ₸",
+      "payment_methods": ["Банковская карта", "Банковский счет"],
+      "conditions": {
+        "age": "от 18 лет",
+        "registration": "Постоянная",
+        "categories": ["Новый клиент", "Повторный"]
+      },
+      "documents": ["Паспорт"],
+      "updated_at": "06.12.2024 09:34"
+    }
+  },
+  {
+    "Id": "29",
+    "type": "microcredit",
     "slug": "credit-365",
     "organization": "ТОО «МФО «Credit365 Kazakhstan»",
     "name": "Credit 365",
@@ -30,6 +847,8 @@
     }
   },
   {
+    "Id": "30",
+    "type": "microcredit",
     "slug": "acredit",
     "organization": "ТОО «Микрофинансовая организация «AUTO SIYLIQ FINANCE»",
     "name": "ACredit",
@@ -59,6 +878,8 @@
     }
   },
   {
+    "Id": "31",
+    "type": "microcredit",
     "slug": "kengo",
     "organization": "ТОО «МФО «Бизнес займ»",
     "name": "KenGo.kz",
@@ -88,6 +909,8 @@
     }
   },
   {
+    "Id": "32",
+    "type": "microcredit",
     "slug": "moneyman",
     "organization": "ТОО «Микрофинансовая организация «ФинтехФинанс»",
     "name": "Moneyman",
@@ -117,6 +940,8 @@
     }
   },
   {
+    "Id": "33",
+    "type": "microcredit",
     "slug": "creditplus",
     "organization": "ТОО «МФО Kredit Seven Kazakhstan»",
     "name": "Creditplus",
@@ -146,6 +971,8 @@
     }
   },
   {
+    "Id": "34",
+    "type": "microcredit",
     "slug": "moneyplus",
     "organization": "ТОО «Микрофинансовая организация «Moneyplus»",
     "name": "Moneyplus",
@@ -175,6 +1002,8 @@
     }
   },
   {
+    "Id": "35",
+    "type": "microcredit",
     "slug": "onecredit",
     "organization": "ТОО «Микрофинансовая организация «ONE CREDIT»",
     "name": "OneCredit",
@@ -204,6 +1033,8 @@
     }
   },
   {
+    "Id": "36",
+    "type": "microcredit",
     "slug": "zaimer",
     "organization": "ТОО «Микрофинансовая организация «Вивус»",
     "name": "Vivus.kz",
@@ -234,6 +1065,8 @@
     }
   },
   {
+    "Id": "37",
+    "type": "microcredit",
     "slug": "creditnova",
     "organization": "ТОО «МФО «CreditNova»",
     "name": "selfiecredit.kz",
@@ -264,6 +1097,8 @@
     }
   },
   {
+    "Id": "38",
+    "type": "microcredit",
     "slug": "turbomoney",
     "organization": "ТОО «Микрофинансовая организация аФинанс»",
     "name": "TurboMoney",
@@ -292,6 +1127,8 @@
     }
   },
   {
+    "Id": "39",
+    "type": "microcredit",
     "slug": "solva",
     "organization": "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
     "name": "Solva",
@@ -320,6 +1157,8 @@
     }
   },
   {
+    "Id": "40",
+    "type": "microcredit",
     "slug": "gmoney",
     "organization": "ТОО «Микрофинансовая организация «ЮНИКРЕДО»",
     "name": "GMoney",
@@ -349,6 +1188,8 @@
     }
   },
   {
+    "Id": "41",
+    "type": "microcredit",
     "slug": "ecommoney",
     "organization": "ТОО «Микрофинансовая организация «Keremet aqsha»",
     "name": "Ecommoney",
@@ -380,6 +1221,8 @@
     }
   },
   {
+    "Id": "42",
+    "type": "microcredit",
     "slug": "tengebai",
     "organization": "ТОО Микрофинансовая организация TodayFinance Kazakhstan",
     "name": "Tengebai.kz",
@@ -409,6 +1252,8 @@
     }
   },
   {
+    "Id": "43",
+    "type": "microcredit",
     "slug": "qanat",
     "organization": "ТОО «Микрофинансовая организация «Qanat finance»",
     "name": "Qanat.kz",
@@ -438,6 +1283,8 @@
     }
   },
   {
+    "Id": "44",
+    "type": "microcredit",
     "slug": "ccloan",
     "organization": "ТОО «МФО «СиСиЛоун.кз»",
     "name": "Ccloan.kz",
@@ -467,6 +1314,8 @@
     }
   },
   {
+    "Id": "45",
+    "type": "microcredit",
     "slug": "dengiclick",
     "organization": "ТОО «Микрофинансовая организация Lending and Financy technologies»",
     "name": "DM микрокредит",
@@ -496,6 +1345,8 @@
     }
   },
   {
+    "Id": "46",
+    "type": "microcredit",
     "slug": "tengeda",
     "organization": "ТОО МФО «Деньги говорят»",
     "name": "TengeDa",
@@ -526,6 +1377,8 @@
     }
   },
   {
+    "Id": "47",
+    "type": "microcredit",
     "slug": "quickmoney",
     "organization": "ТОО «Микрофинансовая организация «Quick Money»",
     "name": "QuickMoney",
@@ -555,6 +1408,8 @@
     }
   },
   {
+    "Id": "48",
+    "type": "microcredit",
     "slug": "kredit24",
     "organization": "ТОО «Микрофинансовая организация «KMF (КМФ)»",
     "name": "KMF",
@@ -584,6 +1439,8 @@
     }
   },
   {
+    "Id": "49",
+    "type": "microcredit",
     "slug": "chestnoe-slovo",
     "organization": "ТОО «МФО «Akshabar»",
     "name": "Честное слово",
@@ -613,6 +1470,8 @@
     }
   },
   {
+    "Id": "50",
+    "type": "microcredit",
     "slug": "freedom-credit",
     "organization": "ТОО «Микрофинансовая организация ФРИДОМ ФИНАНС Кредит»",
     "name": "Freedom Credit",
@@ -643,6 +1502,8 @@
     }
   },
   {
+    "Id": "51",
+    "type": "microcredit",
     "slug": "zaimer",
     "organization": "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
     "name": "Solva",
@@ -672,6 +1533,8 @@
     }
   },
   {
+    "Id": "52",
+    "type": "microcredit",
     "slug": "zaimer",
     "organization": "ТОО «Микрофинансовая организация «Робокэш.кз»",
     "name": "Займер",
@@ -700,6 +1563,8 @@
     }
   },
   {
+    "Id": "53",
+    "type": "microcredit",
     "slug": "zaimer",
     "organization": "ТОО «Микрофинансовая организация «Робокэш.кз»",
     "name": "Займер",
@@ -728,6 +1593,8 @@
     }
   },
   {
+    "Id": "54",
+    "type": "microcredit",
     "slug": "koke",
     "organization": "ТОО «Микрофинансовая организация «SF Offline»",
     "name": "Koke.kz",
@@ -752,6 +1619,8 @@
     }
   },
   {
+    "Id": "55",
+    "type": "microcredit",
     "slug": "salem-kredit",
     "organization": "ТОО «Микрофинансовая организация «Салем Кредит»",
     "name": "Salem.kz",
@@ -781,6 +1650,8 @@
     }
   },
   {
+    "Id": "56",
+    "type": "microcredit",
     "slug": "timezaim",
     "organization": "ТОО «Микрофинансовая организация «Express Аванс»",
     "name": "TimeZaim.kz",
@@ -810,6 +1681,8 @@
     }
   },
   {
+    "Id": "57",
+    "type": "microcredit",
     "slug": "credit-time",
     "organization": "ТОО «Микрофинансовая организация «Кредит Time»",
     "name": "Credit Time",
@@ -838,6 +1711,8 @@
     }
   },
   {
+    "Id": "58",
+    "type": "microcredit",
     "slug": "credit-time",
     "organization": "ТОО «Микрофинансовая организация «Кредит Time»",
     "name": "Credit Time",
@@ -868,6 +1743,8 @@
     }
   },
   {
+    "Id": "59",
+    "type": "microcredit",
     "slug": "tascredit",
     "organization": "ТОО «Микрофинансовая организация «TAS FINANCE GROUP»",
     "name": "Tascredit",
@@ -896,6 +1773,8 @@
     }
   },
   {
+    "Id": "60",
+    "type": "microcredit",
     "slug": "tascredit",
     "organization": "ТОО «Микрофинансовая организация «TAS FINANCE GROUP»",
     "name": "Tascredit",
@@ -924,6 +1803,8 @@
     }
   },
   {
+    "Id": "61",
+    "type": "microcredit",
     "slug": "sator",
     "organization": "ТОО «МФО «Sator»",
     "name": "SATOR",
@@ -948,6 +1829,8 @@
     }
   },
   {
+    "Id": "62",
+    "type": "microcredit",
     "slug": "sator",
     "organization": "ТОО «МФО «Sator»",
     "name": "SATOR",
@@ -972,6 +1855,8 @@
     }
   },
   {
+    "Id": "63",
+    "type": "microcredit",
     "slug": "swiss-capital",
     "organization": "ТОО «Микрофинансовая организация «Swiss Сapital (Свисс Капитал)»",
     "name": "Swiss Сapital",
@@ -1000,6 +1885,8 @@
     }
   },
   {
+    "Id": "64",
+    "type": "microcredit",
     "slug": "inko-credit",
     "organization": "ТОО «Микрофинансовая организация «Express Finance Group»",
     "name": "INKO Credit",
@@ -1029,6 +1916,8 @@
     }
   },
   {
+    "Id": "65",
+    "type": "microcredit",
     "slug": "inko-credit",
     "organization": "ТОО «Микрофинансовая организация «Express Finance Group»",
     "name": "INKO Credit",
@@ -1058,6 +1947,8 @@
     }
   },
   {
+    "Id": "66",
+    "type": "microcredit",
     "slug": "kazahstanskaya-mfo",
     "organization": "ТОО «Микрофинансовая организация «Казахстанская Микрофинансовая Компания»",
     "name": "Казахстанская МФО",
@@ -1087,6 +1978,8 @@
     }
   },
   {
+    "Id": "67",
+    "type": "microcredit",
     "slug": "kazahstanskaya-mfo",
     "organization": "ТОО «Микрофинансовая организация «Казахстанская Микрофинансовая Компания»",
     "name": "Казахстанская МФО",
@@ -1117,6 +2010,8 @@
     }
   },
   {
+    "Id": "68",
+    "type": "microcredit",
     "slug": "absolut-finance",
     "organization": "ТОО «Микрофинансовая организация «Absolut Finance»",
     "name": "Absolut Finance",
@@ -1147,6 +2042,8 @@
     }
   },
   {
+    "Id": "69",
+    "type": "microcredit",
     "slug": "dom-kreditov",
     "organization": "ТОО «Микрофинансовая организация «Дом кредитов»",
     "name": "Дом кредитов",
@@ -1175,6 +2072,8 @@
     }
   },
   {
+    "Id": "70",
+    "type": "microcredit",
     "slug": "capital-invest",
     "organization": "ТОО «Микрофинансовая организация «Капиталинвест»",
     "name": "Capital Invest",
@@ -1204,6 +2103,8 @@
     }
   },
   {
+    "Id": "71",
+    "type": "microcredit",
     "slug": "kausar-nesie",
     "organization": "ТОО «Микрофинансовая организация «Каусар Несие»",
     "name": "Каусар Несие",
@@ -1233,6 +2134,8 @@
     }
   },
   {
+    "Id": "72",
+    "type": "microcredit",
     "slug": "kausar-nesie",
     "organization": "ТОО «Микрофинансовая организация «Каусар Несие»",
     "name": "Каусар Несие",
@@ -1262,6 +2165,8 @@
     }
   },
   {
+    "Id": "73",
+    "type": "microcredit",
     "slug": "mikrokreditny-dom",
     "organization": "ТОО «Микрофинансовая организация «МикроКредитный Дом»",
     "name": "МикроКредитный Дом",
@@ -1291,6 +2196,8 @@
     }
   },
   {
+    "Id": "74",
+    "type": "microcredit",
     "slug": "centr-aziat",
     "organization": "ТОО «Центрально-Азиатская микрофинансовая организация»",
     "name": "Центрально-Азиатская МФО",
@@ -1321,6 +2228,8 @@
     }
   },
   {
+    "Id": "75",
+    "type": "microcredit",
     "slug": "centr-aziat",
     "organization": "ТОО «Центрально-Азиатская микрофинансовая организация»",
     "name": "Центрально-Азиатская МФО",
@@ -1352,6 +2261,8 @@
     }
   },
   {
+    "Id": "76",
+    "type": "microcredit",
     "slug": "money-online",
     "organization": "ТОО «Микрофинансовая организация «Money-online»",
     "name": "Money Online",
@@ -1380,6 +2291,8 @@
     }
   },
   {
+    "Id": "77",
+    "type": "microcredit",
     "slug": "astana-invest",
     "organization": "ТОО «Микрофинансовая организация «Астана Инвест»",
     "name": "Астана Инвест",
@@ -1410,6 +2323,8 @@
     }
   },
   {
+    "Id": "78",
+    "type": "microcredit",
     "slug": "astana-invest",
     "organization": "ТОО «Микрофинансовая организация «Астана Инвест»",
     "name": "Астана Инвест",
@@ -1440,6 +2355,8 @@
     }
   },
   {
+    "Id": "79",
+    "type": "microcredit",
     "slug": "tesqua-finance",
     "organization": "ТОО «Микрофинансовая организация «TESQUA FINANCE»",
     "name": "Tesqua Finance",
@@ -1470,6 +2387,8 @@
     }
   },
   {
+    "Id": "80",
+    "type": "microcredit",
     "slug": "qaryzzaim",
     "organization": "ТОО «Микрофинансовая организация «Мега Кредит»",
     "name": "Qaryzzaim",
@@ -1499,6 +2418,8 @@
     }
   },
   {
+    "Id": "81",
+    "type": "microcredit",
     "slug": "credia",
     "organization": "ТОО «Микрофинансовая организация «Credia»",
     "name": "Credia",
@@ -1528,6 +2449,8 @@
     }
   },
   {
+    "Id": "82",
+    "type": "microcredit",
     "slug": "1kredit",
     "organization": "ТОО «Микрофинансовая организация «1КРЕДИТ»",
     "name": "1КРЕДИТ",
@@ -1557,6 +2480,8 @@
     }
   },
   {
+    "Id": "83",
+    "type": "microcredit",
     "slug": "investkreditmarket",
     "organization": "ТОО «Микрофинансовая организация «ИнвестКредитМаркет»",
     "name": "ИнвестКредитМаркет",
@@ -1585,6 +2510,8 @@
     }
   },
   {
+    "Id": "84",
+    "type": "microcredit",
     "slug": "investkreditmarket",
     "organization": "ТОО «Микрофинансовая организация «ИнвестКредитМаркет»",
     "name": "ИнвестКредитМаркет",
@@ -1614,6 +2541,8 @@
     }
   },
   {
+    "Id": "85",
+    "type": "microcredit",
     "slug": "zhenil-aksha",
     "organization": "ТОО «Микрофинансовая организация «Жеңіл Ақша»",
     "name": "Жеңіл Ақша",
@@ -1643,6 +2572,8 @@
     }
   },
   {
+    "Id": "86",
+    "type": "microcredit",
     "slug": "centrofinans",
     "organization": "ТОО «Микрофинансовая организация «Центрофинанс Казахстан»",
     "name": "Центрофинанс",
@@ -1671,6 +2602,8 @@
     }
   },
   {
+    "Id": "87",
+    "type": "microcredit",
     "slug": "tez-bol",
     "organization": "ТОО «Микрофинансовая организация «Cash-U»",
     "name": "Tez Bol",
@@ -1700,6 +2633,8 @@
     }
   },
   {
+    "Id": "88",
+    "type": "microcredit",
     "slug": "jet-car",
     "organization": "ТОО «Микрофинансовая организация «Mogo Kazakhstan (Мого Казахстан)»",
     "name": "Jet Car",
@@ -1730,6 +2665,8 @@
     }
   },
   {
+    "Id": "89",
+    "type": "microcredit",
     "slug": "kronos-credit",
     "organization": "ТОО «МФО Kronos Credit»",
     "name": "Kronos Credit",
@@ -1759,6 +2696,8 @@
     }
   },
   {
+    "Id": "90",
+    "type": "microcredit",
     "slug": "altyn-kredit",
     "organization": "ТОО «Микрофинансовая организация «Алтын Кредит»",
     "name": "Алтын Кредит",
@@ -1787,6 +2726,8 @@
     }
   },
   {
+    "Id": "91",
+    "type": "microcredit",
     "slug": "r-finance",
     "organization": "ТОО МФО «R-Finance»",
     "name": "R-Finance",
@@ -1817,6 +2758,8 @@
     }
   },
   {
+    "Id": "92",
+    "type": "microcredit",
     "slug": "orbis-finance",
     "organization": "ТОО «Микрофинансовая организация «Orbis Finance»",
     "name": "Orbis Finance",
@@ -1847,6 +2790,8 @@
     }
   },
   {
+    "Id": "93",
+    "type": "microcredit",
     "slug": "toyota-finance",
     "organization": "ТОО «Микрофинансовая организация «Тойота Файнаншл Сервисез Казахстан»",
     "name": "Toyota Финанс",
@@ -1875,6 +2820,8 @@
     }
   },
   {
+    "Id": "94",
+    "type": "microcredit",
     "slug": "mycar-finance",
     "organization": "ТОО «МФО «MyCar Finance»",
     "name": "MyCar Finance",
@@ -1904,6 +2851,8 @@
     }
   },
   {
+    "Id": "95",
+    "type": "microcredit",
     "slug": "shinhan-finance",
     "organization": "ТОО «Микрофинансовая организация «Шинхан Финанс»",
     "name": "Shinhan Finance",
@@ -1932,6 +2881,8 @@
     }
   },
   {
+    "Id": "96",
+    "type": "microcredit",
     "slug": "chestnoe-slovo",
     "organization": "ТОО «МФО «Akshabar»",
     "name": "Честное слово",
@@ -1960,6 +2911,8 @@
     }
   },
   {
+    "Id": "97",
+    "type": "microcredit",
     "slug": "akshamat",
     "organization": "ТОО «Микрофинансовая организация «FB Кредит»",
     "name": "Ақшамат",
@@ -1989,6 +2942,8 @@
     }
   },
   {
+    "Id": "98",
+    "type": "microcredit",
     "slug": "tomi-kz",
     "organization": "ТОО Микрофинансовая организация «POS Credit»",
     "name": "Tomi.kz",
@@ -2018,6 +2973,8 @@
     }
   },
   {
+    "Id": "99",
+    "type": "microcredit",
     "slug": "smartolet",
     "organization": "ТОО «Микрофинансовая организация Смартолёт Финанс»",
     "name": "Смартолет",
@@ -2048,6 +3005,8 @@
     }
   },
   {
+    "Id": "100",
+    "type": "microcredit",
     "slug": "bastai",
     "organization": "ТОО «Микрофинансовая организация ATH Finance»",
     "name": "Bastai",
@@ -2078,6 +3037,8 @@
     }
   },
   {
+    "Id": "101",
+    "type": "microcredit",
     "slug": "neocredit",
     "organization": "ТОО МФО «LEGAL MONEY»",
     "name": "Neo Credit",
@@ -2109,6 +3070,8 @@
     }
   },
   {
+    "Id": "102",
+    "type": "microcredit",
     "slug": "altyn-coin",
     "organization": "ТОО «Микрофинансовая организация «ProCredit»",
     "name": "AltynCoin",
@@ -2139,6 +3102,8 @@
     }
   },
   {
+    "Id": "103",
+    "type": "microcredit",
     "slug": "kviku",
     "organization": "ТОО «Микрофинансовая организация «MFO№1»",
     "name": "Kviku",
