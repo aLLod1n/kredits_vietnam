@@ -1,4 +1,4 @@
-"use client";
+// src/components/lending/section/BestOffers.tsx
 
 import { useState } from "react";
 import Slider from "react-slick";
@@ -8,13 +8,15 @@ import Image from "next/image";
 import microCompanies from "../../../data/microCompanies.json";
 import ButtonSecondary from "../../button/ButtonSecondary";
 import Popup from "../../popup/Popup";
+import { Entry } from "@/types/Entry"; // Import the Entry type
+import { normalizeEntries } from "@/utils/normalizeData"; // Import the normalization function
 
 const BestOffers = () => {
   const settings = {
     dots: true,
     customPaging: function (i: any) {
       return (
-        <Link href="">
+        <Link href="#">
           <span className="mx-2 rounded-full h-4 w-4 block cursor-pointer transition-all"></span>
         </Link>
       );
@@ -36,43 +38,21 @@ const BestOffers = () => {
     ],
   };
 
-  interface Bank {
-    organization?: string;
-    name?: string;
-    icon?: string;
-    rating?: string;
-    slug?: string;
-    details?: {
-      product?: string;
-      description?: string;
-      amount?: string; // e.g., "20 000 – 300 000 ₸"
-      term?: string; // e.g., "5 – 30 дн.", "до 30 дн."
-      rate?: string;
-      GESV?: string;
-      repayment?: string;
-      advantages?: string[];
-      organization_info?: {
-        phone?: string;
-        address?: string;
-        website?: string;
-        license?: string;
-        BIN?: string;
-      };
-      updated_at?: string;
-    };
-  }
+  // Normalize the data
+  const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
+
+  // Filter high rating offers (rating >= 4.5)
+  const highRatingOffers = normalizedEntries.filter(
+    (offer) => parseFloat(offer.rating || "0") >= 4.5
+  );
 
   const [sliderRef, setSliderRef] = useState<any>(null);
   const [showPopup, setShowPopup] = useState(false);
-  const [bank, setBank] = useState<Bank | null>(null);
+  const [bank, setBank] = useState<Entry | null>(null); // Use Entry type
 
   const togglePopup = () => {
     setShowPopup(!showPopup);
   };
-
-  const highRatingOffers = microCompanies.filter(
-    (offer) => parseFloat(offer.rating || "0") >= 4.5
-  );
 
   return (
     <>
@@ -86,15 +66,14 @@ const BestOffers = () => {
           ref={setSliderRef}
           className="flex items-stretch justify-items-stretch"
         >
-          {highRatingOffers.map((offer, index) => (
+          {highRatingOffers.map((offer) => (
             <div
               className="px-3 flex items-stretch justify-center"
-              key={index}
+              key={offer.id} // Use 'id' as key
               style={{ maxWidth: "320px", margin: "0 auto" }}
             >
               <BankCard
                 bank={offer}
-                key={`${offer.name} + ${index}`}
                 setBank={setBank}
                 togglePopup={togglePopup}
               />
@@ -105,7 +84,7 @@ const BestOffers = () => {
           <div className="flex flex-none justify-between w-auto">
             <div
               className="mx-4 flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
-              onClick={sliderRef?.slickPrev}
+              onClick={() => sliderRef?.slickPrev()}
             >
               <Image
                 alt="arrow-back"
@@ -117,7 +96,7 @@ const BestOffers = () => {
             </div>
             <div
               className="flex items-center justify-center h-14 w-14 rounded-full bg-white border-orange-500 border hover:bg-orange-500 hover:text-white-500 transition-all text-orange-500 cursor-pointer"
-              onClick={sliderRef?.slickNext}
+              onClick={() => sliderRef?.slickNext()}
             >
               <Image
                 alt="arrow-next"
@@ -130,91 +109,93 @@ const BestOffers = () => {
           </div>
         </div>
       </div>
-      <Popup isVisible={showPopup} onClose={togglePopup}>
-        <header className="border-b pb-4 flex items-center gap-4">
-          <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
-            <Image
-              src={bank?.icon || "/default-icon.png"}
-              alt={bank?.name || "default alt text"}
-              width={48}
-              height={48}
-              style={{ objectFit: "contain" }}
-            />
-          </div>
-          <div>
-            <h2 className="text-2xl font-bold text-gray-900">{bank?.name}</h2>
-            <p className="text-sm text-gray-500">{bank?.details?.product}</p>
-          </div>
-        </header>
-        <div className="mt-6">
-          <details className="border rounded-lg mb-4">
-            <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-              Условия
-            </summary>
-            <div className="p-4 space-y-2">
-              <p>
-                <strong>Сумма:</strong> {bank?.details?.amount || "N/A"}
-              </p>
-              <p>
-                <strong>Срок:</strong> {bank?.details?.term || "N/A"}
-              </p>
-              <p>
-                <strong>Ставка:</strong> {bank?.details?.rate || "N/A"}
-              </p>
-              <p>
-                <strong>ГЭСВ:</strong> {bank?.details?.GESV || "N/A"}
-              </p>
+      {bank && (
+        <Popup isVisible={showPopup} onClose={togglePopup}>
+          <header className="border-b pb-4 flex items-center gap-4">
+            <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
+              <Image
+                src={bank.icon || "/default-icon.png"}
+                alt={bank.name || "default alt text"}
+                width={48}
+                height={48}
+                style={{ objectFit: "contain" }}
+              />
             </div>
-          </details>
-
-          <details className="border rounded-lg mb-4">
-            <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-              Об организации
-            </summary>
-            <div className="p-4 space-y-2">
-              <p>
-                <strong>Адрес:</strong>{" "}
-                {bank?.details?.organization_info?.address || "N/A"}
-              </p>
-              <p>
-                <strong>Телефон:</strong>{" "}
-                {bank?.details?.organization_info?.phone || "N/A"}
-              </p>
-              <p>
-                <strong>Веб-сайт:</strong>{" "}
-                <a
-                  href={bank?.details?.organization_info?.website || "#"}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-blue-600 underline hover:text-blue-800"
-                >
-                  {bank?.details?.organization_info?.website || "N/A"}
-                </a>
-              </p>
+            <div>
+              <h2 className="text-2xl font-bold text-gray-900">{bank.name}</h2>
+              <p className="text-sm text-gray-500">{bank.details?.product}</p>
             </div>
-          </details>
-
-          {bank?.details?.advantages && bank.details.advantages.length > 0 && (
+          </header>
+          <div className="mt-6">
             <details className="border rounded-lg mb-4">
               <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
-                Преимущества
+                Условия
               </summary>
               <div className="p-4 space-y-2">
-                <ul className="list-disc pl-6 text-gray-700">
-                  {bank?.details.advantages.map((adv: string, idx: number) => (
-                    <li key={idx}>{adv}</li>
-                  ))}
-                </ul>
+                <p>
+                  <strong>Сумма:</strong> {bank.details?.amount || "N/A"}
+                </p>
+                <p>
+                  <strong>Срок:</strong> {bank.details?.term || "N/A"}
+                </p>
+                <p>
+                  <strong>Ставка:</strong> {bank.details?.rate || "N/A"}
+                </p>
+                <p>
+                  <strong>ГЭСВ:</strong> {bank.details?.GESV || "N/A"}
+                </p>
               </div>
             </details>
-          )}
-        </div>
-        <footer className="border-t pt-4 flex justify-end">
-          <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
-            Подать заявку
-          </ButtonSecondary>
-        </footer>
-      </Popup>
+
+            <details className="border rounded-lg mb-4">
+              <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                Об организации
+              </summary>
+              <div className="p-4 space-y-2">
+                <p>
+                  <strong>Адрес:</strong>{" "}
+                  {bank.details?.organization_info?.address || "N/A"}
+                </p>
+                <p>
+                  <strong>Телефон:</strong>{" "}
+                  {bank.details?.organization_info?.phone || "N/A"}
+                </p>
+                <p>
+                  <strong>Веб-сайт:</strong>{" "}
+                  <a
+                    href={bank.details?.organization_info?.website || "#"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 underline hover:text-blue-800"
+                  >
+                    {bank.details?.organization_info?.website || "N/A"}
+                  </a>
+                </p>
+              </div>
+            </details>
+
+            {bank.details?.advantages && bank.details.advantages.length > 0 && (
+              <details className="border rounded-lg mb-4">
+                <summary className="p-4 cursor-pointer font-semibold text-gray-700 hover:bg-gray-100">
+                  Преимущества
+                </summary>
+                <div className="p-4 space-y-2">
+                  <ul className="list-disc pl-6 text-gray-700">
+                    {bank.details.advantages.map((adv: string, idx: number) => (
+                      <li key={idx}>{adv}</li>
+                    ))}
+                  </ul>
+                </div>
+              </details>
+            )}
+          </div>
+          <footer className="border-t pt-4 flex justify-end">
+            <ButtonSecondary className="px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
+              Подать заявку
+            </ButtonSecondary>
+          </footer>
+        </Popup>
+      )}
     </>
   );
 };

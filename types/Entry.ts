@@ -79,3 +79,4 @@ export interface Conditions {
 export interface EarlyRepayment {
   description?: string;
 }
+

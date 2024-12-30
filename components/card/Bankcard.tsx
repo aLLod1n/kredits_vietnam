@@ -7,39 +7,14 @@ import { useDispatch, useSelector } from "react-redux";
 import { addBank, removeBank } from "../../store/slices/comparisonSlice";
 import { RootState } from "../../store/store";
 import Link from "next/link";
-
-interface Bank {
-  slug: string;
-  organization?: string;
-  name: string;
-  icon?: string;
-  rating?: string;
-  details?: {
-    product?: string;
-    description?: string;
-    amount?: string;
-    term?: string;
-    rate?: string;
-    GESV?: string;
-    repayment?: string;
-    advantages?: string[];
-    organization_info?: {
-      address?: string;
-      phone?: string;
-      website?: string;
-    };
-    updated_at?: string;
-  };
-}
+import { Entry } from "@/types/Entry"; // Import the Entry type
 
 interface BankCardProps {
-  bank: Bank;
-  setBank: (bank: Bank) => void;
-  togglePopup: () => void;
-}
+  bank: Entry;
 
-interface Bank {
-  name: string;
+  setBank: (bank: Entry) => void;
+
+  togglePopup: () => void;
 }
 
 const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {

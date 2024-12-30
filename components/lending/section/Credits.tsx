@@ -8,35 +8,10 @@ import ButtonSecondary from "../../button/ButtonSecondary";
 import Filter from "@/components/filter/Filter";
 import Popup from "@/components/popup/Popup";
 import Image from "next/image";
-
-interface Bank {
-  organization?: string;
-  name: string;
-  icon?: string;
-  rating?: string;
-  slug: string;
-  details?: {
-    product?: string;
-    description?: string;
-    amount?: string; // e.g., "20 000 – 300 000 ₸"
-    term?: string; // e.g., "5 – 30 дн.", "до 30 дн."
-    rate?: string;
-    GESV?: string;
-    repayment?: string;
-    advantages?: string[];
-    organization_info?: {
-      phone?: string;
-      address?: string;
-      website?: string;
-      license?: string;
-      BIN?: string;
-    };
-    updated_at?: string;
-  };
-}
+import { Entry } from "@/types/Entry"; // Import the Entry type
 
 interface CraditsProps {
-  banks: Bank[];
+  banks: Entry[]; // Use Entry type instead of Bank
   title: string;
   button: string;
   filter: boolean;
@@ -101,7 +76,7 @@ const Cradits = ({
   moreButton,
 }: CraditsProps) => {
   const [showPopup, setShowPopup] = useState(false);
-  const [selectedBank, setSelectedBank] = useState<Bank | null>(null);
+  const [selectedBank, setSelectedBank] = useState<Entry | null>(null); // Use Entry type
 
   // Filter state
   const [loanAmount, setLoanAmount] = useState<number | "">("");
@@ -109,7 +84,7 @@ const Cradits = ({
   const [timeUnit, setTimeUnit] = useState<string>("day");
 
   // Filtered banks
-  const [filteredBanks, setFilteredBanks] = useState<Bank[]>(banks);
+  const [filteredBanks, setFilteredBanks] = useState<Entry[]>(banks);
 
   // Effect to filter banks based on loanAmount and duration
   useEffect(() => {
@@ -192,9 +167,9 @@ const Cradits = ({
         )}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
           {filteredBanks.length > 0 ? (
-            filteredBanks.map((bank, index) => (
+            filteredBanks.map((bank) => (
               <BankCard
-                key={`${bank.name}-${index}`}
+                key={bank.id} // Use 'id' as key
                 bank={bank}
                 setBank={setSelectedBank}
                 togglePopup={togglePopup}
