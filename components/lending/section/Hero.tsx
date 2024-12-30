@@ -13,7 +13,6 @@ const Hero = ({ img }: HeroProps) => {
       id="about"
     >
       <div className="flex flex-col-reverse sm:flex-row items-center gap-8">
-        {/* Text Content */}
         <div className="w-full sm:w-1/2 flex flex-col justify-center">
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-gray-800 leading-tight">
             Все онлайн кредиты в Казахстане

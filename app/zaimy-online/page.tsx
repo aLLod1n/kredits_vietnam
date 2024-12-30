@@ -1,7 +1,7 @@
 import { FC } from "react";
 import Credits from "@/components/lending/section/Credits";
 import Hero from "@/components/lending/section/Hero";
-import { micro } from "../../data/micro";
+import microCompanies from "../../data/microCompanies.json";
 
 const Page: FC = () => {
   return (
@@ -10,7 +10,7 @@ const Page: FC = () => {
       <Credits
         moreButton={false}
         filter={true}
-        banks={micro}
+        banks={microCompanies}
         title="Zaimi Microcredits"
         button="Посмотреть все компании"
       />

@@ -14,16 +14,13 @@ interface Params {
 const CompanyPage = async ({ params }: Params) => {
   const { slug } = params;
 
-  // Path to the companies data
-  const filePath = path.join(process.cwd(), "data", "companies.json");
+  const filePath = path.join(process.cwd(), "data", "microCompanies.json");
   const jsonData = await fs.readFile(filePath, "utf-8");
   const companies = JSON.parse(jsonData);
 
-  // Find the company by slug
   interface Company {
     slug: string;
     name: string;
-    // Add other properties of the company as needed
   }
 
   const company: Company | undefined = companies.find(
@@ -31,7 +28,7 @@ const CompanyPage = async ({ params }: Params) => {
   );
 
   if (!company) {
-    notFound(); // Triggers a 404 page
+    notFound();
   }
 
   return <CompanyProfile company={company} />;

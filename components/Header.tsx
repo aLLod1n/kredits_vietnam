@@ -215,7 +215,7 @@ const Header = () => {
         <div className="lg:hidden bg-blue-500 bg-opacity-95">
           <ul className="flex flex-col space-y-2 p-4">
             <li className="relative">
-              <div className="flex items-center justify-between pr-2">
+              <div className="flex items-center pr-2">
                 <Link
                   href="/zaimy-online"
                   onClick={() => handleMenuClick("zaimy-online")}

@@ -2,13 +2,16 @@
 
 import React from "react";
 import Image from "next/image";
-import { micro } from "../../data/micro";
+import microCompanies from "../../data/microCompanies.json";
 
 const Partners = () => {
   // Filter unique logos by ID
   const uniqueLogos = Array.from(
     new Map(
-      micro.map((bank) => [bank.name, { id: bank.name, src: bank.icon }])
+      microCompanies.map((bank) => [
+        bank.name,
+        { id: bank.name, src: bank.icon },
+      ])
     ).values()
   );
 

@@ -5,7 +5,7 @@ import Slider from "react-slick";
 import Link from "next/link";
 import BankCard from "../../card/Bankcard";
 import Image from "next/image";
-import { micro } from "../../../data/micro";
+import microCompanies from "../../../data/microCompanies.json";
 import ButtonSecondary from "../../button/ButtonSecondary";
 import Popup from "../../popup/Popup";
 
@@ -70,8 +70,7 @@ const BestOffers = () => {
     setShowPopup(!showPopup);
   };
 
-  // Filter micro data for high ratings (e.g., 4.5 or higher)
-  const highRatingOffers = micro.filter(
+  const highRatingOffers = microCompanies.filter(
     (offer) => parseFloat(offer.rating) >= 4.5
   );
 

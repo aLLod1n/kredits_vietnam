@@ -11,52 +11,115 @@ const PrivacyPolicy: FC = () => {
             Политика конфиденциальности
           </h1>
           <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-            Добро пожаловать на Zaim Online! Мы уважаем вашу конфиденциальность
-            и стремимся защитить ваши персональные данные. В данном документе
-            описывается, как мы собираем, используем и защищаем вашу информацию.
+            Наш сервис уважает конфиденциальность клиентов. Мы принимаем все
+            необходимые меры для того, чтобы защитить ваши личные данные,
+            которые собираются на нашем сайте.
           </p>
+          <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+            Какие данные мы собираем?
+          </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
-              Сбор информации
+              Использование Google Analytics
             </h2>
             <p className="text-gray-600 text-sm sm:text-base">
-              Мы собираем данные, которые вы предоставляете при регистрации,
-              оформлении заказов или взаимодействии с платформой. Эти данные
-              включают имя, адрес электронной почты, контактную информацию и
-              другие детали, необходимые для предоставления наших услуг.
+              Инструменты Google Analitycs помогают проводить анализ поведения
+              пользователей на нашем сайте, что включает просмотр страниц,
+              время, проведенное на нашем сайте.
             </p>
           </div>
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
-              Использование данных
+              Использование Google Search Console
             </h2>
             <p className="text-gray-600 text-sm sm:text-base">
-              Ваши данные используются для предоставления услуг, улучшения
-              функциональности платформы, обработки заказов и коммуникации с
-              вами. Мы также можем использовать анонимизированные данные для
-              аналитики.
+              Google Search Console помогает получать информацию о том, как
+              пользователи видят сайт в поисковых системах. Этот инструмент
+              помогает устранять ошибки, оптимизирует контент.
             </p>
           </div>
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
-              Защита данных
+              Использование SEO-инструментов
             </h2>
             <p className="text-gray-600 text-sm sm:text-base">
-              Мы принимаем все необходимые меры для защиты ваших данных от
-              несанкционированного доступа, изменения или удаления, используя
-              современные технологии и протоколы безопасности.
+              Собранные на сайте данные используются для улучшения SEO. Они
+              помогают собрать информацию, которая поможет сделать контент более
+              качественным и таким, что соответствует требованиям клиентов.
             </p>
           </div>
           <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
             <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
-              Общий доступ к данным
+              Цели использования собранной информации
             </h2>
             <p className="text-gray-600 text-sm sm:text-base">
-              Мы не передаем ваши персональные данные третьим лицам без вашего
-              согласия, за исключением случаев, предусмотренных законом.
+              Информация и данные, которые были собраны, используются для
+              проведения анализа эффективности сайта. Это делается с целью
+              повышения качества предоставляемых клиентам услуг.
+            </p>
+          </div>
+          <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
+            <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+              Как мы защищаем ваши данные?
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Для защиты аналитической информации наших клиентов от
+              несанкционированного доступа нами принимаются стандартные меры
+              безопасности. Пользователи могут быть уверены, что их персональная
+              информация не окажется в руках третьих лиц.
+            </p>
+          </div>
+          <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
+            <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+              Передача данных третьим лицам
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Пользовательские данные, собранные нами на сайте, не передаются
+              третьим лицам. Все партнерские ссылки, которые опубликованы на
+              ресурсе, указываются для повышения удобства клиентов.
+            </p>
+          </div>
+          <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
+            <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+              Использование cookies
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Использование Cookies дает возможность нам изучить и
+              проанализировать посещение пользователями страниц. Собранные
+              данные используются для улучшения сайта и его функционала.
+            </p>
+          </div>
+          <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
+            <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+              Ссылки на сторонние ресурсы
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Наш сайт может содержать ссылки на другие, сторонние ресурсы.
+              Переходя по ним, следует помнить, что у этих ресурсов есть свои
+              политики конфиденциальности.
+            </p>
+          </div>
+          <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
+            <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+              Изменения в политике конфиденциальности
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Администрация нашего ресурса оставляет за собой право вносить
+              изменения в политику конфиденциальности. Об этом мы уведомляем
+              клиентов сайта, разместив соответствующее сообщение на ресурсе.
+            </p>
+          </div>
+          <div className="border border-blue-500 bg-gray-50 p-4 sm:p-6 rounded-lg shadow-md">
+            <h2 className="text-lg sm:text-xl font-bold text-gray-800 mb-4">
+              Контактная информация
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Если у вас возникли вопросы к нам, вы можете задать их нашим
+              сотрудникам. Для этого нами предоставляется контактная форма и
+              email.
             </p>
           </div>
         </div>

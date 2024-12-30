@@ -11,7 +11,7 @@ import ApprovalSection from "@/components/lending/section/ApprovalSection";
 import FAQ1 from "@/components/lending/section/FAQ1";
 import Faq2 from "@/components/lending/section/FAQ2";
 import { useFade } from "@/hooks/useFade";
-import { micro } from "@/data/micro";
+import microCompanies from "@/data/microCompanies.json";
 import { banks } from "@/data/banks";
 
 const Lending = ({
@@ -24,7 +24,7 @@ const Lending = ({
   error: string | null;
 }) => {
   useFade({ direction: "up", options: [".fade-up"] });
-  const firstFourMicro = micro.slice(0, 4).map((item) => ({
+  const firstFourMicro = microCompanies.slice(0, 4).map((item) => ({
     ...item,
     slug: item.slug || "",
   }));
@@ -33,10 +33,10 @@ const Lending = ({
       (bank, index, self) =>
         self.findIndex((b) => b.bank === bank.bank) === index
     )
-    .map((bank) => ({ 
-      ...bank, 
-      name: bank.bank, 
-      slug: 'slug' in bank && typeof bank.slug === 'string' ? bank.slug : "" 
+    .map((bank) => ({
+      ...bank,
+      name: bank.bank,
+      slug: "slug" in bank && typeof bank.slug === "string" ? bank.slug : "",
     }))
     .slice(0, 4);
 
