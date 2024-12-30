@@ -13,7 +13,7 @@ import { Entry } from "@/types/Entry"; // Import the Entry type
 interface CraditsProps {
   banks: Entry[]; // Use Entry type instead of Bank
   title: string;
-  text: string;
+  text?: string;
   button: string;
   filter: boolean;
   moreButton: boolean;
