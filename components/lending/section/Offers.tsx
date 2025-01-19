@@ -65,6 +65,7 @@ const Offers = () => {
                 height={150}
                 className="mx-auto"
                 loading="lazy"
+                sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
             </div>
             <Link href={item.link} passHref className="w-full sm:mw-auto" aria-label={item.label}>

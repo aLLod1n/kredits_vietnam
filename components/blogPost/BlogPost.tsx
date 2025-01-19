@@ -37,6 +37,7 @@ const BlogPost = () => {
           objectFit="cover"
           className="rounded-lg shadow-lg"
           loading="lazy"
+          sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
       </div>
 

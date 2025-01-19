@@ -33,6 +33,7 @@ const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
                 className="rounded object-contain"
                 priority={isMobile ? true : false} 
                 loading={isMobile ? "eager" : "lazy"}
+                sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
             </div>
           ))}
