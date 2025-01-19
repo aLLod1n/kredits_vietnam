@@ -101,6 +101,7 @@ const FAQ1 = () => {
             alt="FAQ Illustration"
             fill
             style={{ objectFit: "cover" }}
+            loading="lazy"
           />
         </div>
       </div>

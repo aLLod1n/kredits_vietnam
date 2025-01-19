@@ -89,6 +89,7 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
                           width={24}
                           height={24}
                           className="rounded-full"
+                          loading="lazy"
                         />
                       )}
                       {currency}

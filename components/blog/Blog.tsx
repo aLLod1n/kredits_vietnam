@@ -25,7 +25,7 @@ const Blog = () => {
               layout="fill"
               objectFit="cover"
               className="rounded-lg"
-              priority
+              loading="lazy"
             />
           </div>
         </div>
@@ -45,6 +45,7 @@ const Blog = () => {
                   layout="fill"
                   objectFit="cover"
                   className="rounded-t-lg"
+                  loading="lazy"
                 />
               </div>
               <div className="p-4">

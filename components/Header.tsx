@@ -117,7 +117,7 @@ const Header = () => {
   const handleScrollToExchangeRates = (
     e: React.MouseEvent<HTMLParagraphElement, MouseEvent>
   ) => {
-    e.preventDefault(); 
+    e.preventDefault();
     const target = document.getElementById("exchange-rates");
     if (target) {
       target.scrollIntoView({ behavior: "smooth" });
@@ -136,7 +136,13 @@ const Header = () => {
           onClick={() => setActiveLink("")}
           className="flex items-center"
         >
-          <Image alt="logo" src="/assets/Logo.png" height={70} width={70} />
+          <Image
+            alt="logo"
+            src="/assets/Logo.png"
+            height={70}
+            width={70}
+            loading="lazy"
+          />
         </Link>
 
         <ul className="hidden lg:flex space-x-6 text-white items-center">

@@ -50,6 +50,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             className="rounded-full"
             width={48}
             height={48}
+            loading="lazy"
           />
         </Link>
         <div className="flex flex-col flex-1">

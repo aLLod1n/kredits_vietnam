@@ -114,6 +114,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
               alt={`${name} Logo`}
               fill
               className="object-contain rounded-full"
+              loading="lazy"
             />
           </div>
 

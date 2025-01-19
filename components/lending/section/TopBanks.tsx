@@ -115,6 +115,7 @@ const MicroloansTable = () => {
                         src={loan.logoUrl}
                         alt={`${loan.name} logo`}
                         className="w-10 h-10 rounded-full object-cover"
+                        loading="lazy"
                       />
                       <a
                         href={loan.link}

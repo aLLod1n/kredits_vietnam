@@ -36,6 +36,7 @@ const BlogPost = () => {
           layout="fill"
           objectFit="cover"
           className="rounded-lg shadow-lg"
+          loading="lazy"
         />
       </div>
 

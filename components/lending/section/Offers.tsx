@@ -64,6 +64,7 @@ const Offers = () => {
                 width={150}
                 height={150}
                 className="mx-auto"
+                loading="lazy"
               />
             </div>
             <Link href={item.link} passHref className="w-full sm:mw-auto ">

@@ -183,6 +183,7 @@ export default function CompareCartButton() {
                             width={48}
                             height={48}
                             style={{ objectFit: "cover" }}
+                            loading="lazy"
                           />
                         </div>
                       )}

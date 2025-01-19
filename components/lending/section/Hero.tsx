@@ -30,6 +30,7 @@ const Hero = ({ img }: HeroProps) => {
               quality={100}
               fill
               style={{ objectFit: "contain" }}
+              loading="lazy"
             />
           </div>
         </div>

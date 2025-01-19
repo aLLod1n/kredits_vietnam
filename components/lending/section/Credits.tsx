@@ -204,6 +204,7 @@ const Cradits = ({
                     width={48}
                     height={48}
                     style={{ objectFit: "contain" }}
+                    loading="lazy"
                   />
                 </div>
                 <div>
@@ -308,6 +309,7 @@ const Cradits = ({
                     width={48}
                     height={48}
                     style={{ objectFit: "contain" }}
+                    loading="lazy"
                   />
                 </div>
                 <div>
