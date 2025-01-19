@@ -4,19 +4,28 @@ import React, { useMemo } from "react";
 import Image from "next/image";
 import microCompanies from "../../data/microCompanies.json";
 
-const Partners = () => {
-  const logosToDisplay = useMemo(() => {
-    const uniqueLogos = Array.from(
-      new Map(
-        microCompanies.map((bank) => [
-          bank.name,
-          { id: bank.name, src: bank.icon },
-        ])
-      ).values()
-    );
+interface Logo {
+  id: string;
+  src: string;
+}
 
-    return uniqueLogos.concat(uniqueLogos);
-  }, [microCompanies]);
+interface PartnersProps {
+  uniqueLogos: Logo[];
+}
+
+const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
+  // const logosToDisplay = useMemo(() => {
+  //   const uniqueLogos = Array.from(
+  //     new Map(
+  //       microCompanies.map((bank) => [
+  //         bank.name,
+  //         { id: bank.name, src: bank.icon },
+  //       ])
+  //     ).values()
+  //   );
+
+  //   return uniqueLogos.concat(uniqueLogos);
+  // }, [microCompanies]);
 
   return (
     <div className="relative w-full bg-gray-50 py-12 overflow-hidden">
@@ -25,7 +34,7 @@ const Partners = () => {
       </h2>
       <div className="relative w-full flex items-center">
         <div className="flex animate-marquee whitespace-nowrap">
-          {logosToDisplay.map((logo, index) => (
+          {uniqueLogos.map((logo, index) => (
             <div
               key={`${logo.id}-${index}`}
               className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 bg-white rounded-lg shadow-md flex items-center justify-center mx-4 cursor-pointer"
