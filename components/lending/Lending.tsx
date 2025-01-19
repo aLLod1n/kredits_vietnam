@@ -64,7 +64,7 @@ const Lending: React.FC<LendingProps> = ({
   }));
 
   return (
-    <div className="relative">
+    <main className="relative">
       <Calculator />
       <Hero img="/assets/hero.jpg" />
       <Partners uniqueLogos={uniqueLogos} />
@@ -101,7 +101,7 @@ const Lending: React.FC<LendingProps> = ({
       <ApprovalSection />
       <FAQ1 />
       <InfoSection />
-    </div>
+    </main>
   );
 };
 

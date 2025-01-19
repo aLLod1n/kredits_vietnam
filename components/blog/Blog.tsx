@@ -33,11 +33,15 @@ const Blog = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {blogs.map((blog) => (
-          <div
+          <article
             className="flex flex-col bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
             key={blog.link}
           >
-            <Link href={`/blog/${blog.link}`} className="flex-1" aria-label={blog.title}>
+            <Link
+              href={`/blog/${blog.link}`}
+              className="flex-1"
+              aria-label={blog.title}
+            >
               <div className="relative h-48">
                 <Image
                   src={blog.image}
@@ -57,7 +61,7 @@ const Blog = () => {
                 </p>
               </div>
             </Link>
-          </div>
+          </article>
         ))}
       </div>
     </div>
