@@ -111,10 +111,14 @@ const ExchangeRateTable: React.FC<ExchangeRateTableProps> = ({
               Конвертер валют
             </h3>
             <div className="mb-4 sm:mb-6">
-              <label className="block text-gray-700 font-semibold mb-2">
+              <label
+                className="block text-gray-700 font-semibold mb-2"
+                htmlFor="amountKZT"
+              >
                 Сумма (в KZT):
               </label>
               <input
+                id="amountKZT"
                 type="number"
                 className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
                 value={amount}

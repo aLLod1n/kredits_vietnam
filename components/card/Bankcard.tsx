@@ -117,8 +117,12 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
         <ButtonSecondary>Подать заявку</ButtonSecondary>
       </div>
       <div className="mt-4 border-t border-white pt-4">
-        <label className="flex items-center space-x-2 cursor-pointer">
+        <label
+          className="flex items-center space-x-2 cursor-pointer"
+          htmlFor="markBank"
+        >
           <input
+            id="markBank"
             type="checkbox"
             checked={isSelected}
             onChange={handleCheckboxChange}

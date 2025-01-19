@@ -226,6 +226,7 @@ export default function CompareCartButton() {
                     >
                       <input
                         type="checkbox"
+                        id={`checkbox-${bank.name}`}
                         checked={selectedBanks.some(
                           (b) => b.name === bank.name
                         )}
