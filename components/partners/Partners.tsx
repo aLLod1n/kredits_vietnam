@@ -31,7 +31,7 @@ const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
                 width={128}
                 height={128}
                 className="rounded object-contain"
-                priority={isMobile ? true : false} // Make sure the image loads immediately on mobile
+                priority={isMobile ? true : false} 
                 loading={isMobile ? "eager" : "lazy"}
               />
             </div>

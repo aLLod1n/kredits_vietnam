@@ -122,7 +122,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
           htmlFor="markBank"
         >
           <input
-            id="markBank"
+            id={`markBank-${bank.name}`}
             type="checkbox"
             checked={isSelected}
             onChange={handleCheckboxChange}
