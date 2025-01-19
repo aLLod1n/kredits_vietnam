@@ -1,6 +1,5 @@
 "use client";
-
-import React, { useEffect, useState } from "react";
+import useIsMobile from "../../hooks/useMobile";
 import Image from "next/image";
 
 interface Logo {
@@ -13,30 +12,8 @@ interface PartnersProps {
 }
 
 const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
+  const isMobile = useIsMobile();
   const displayedLogos = uniqueLogos.slice(0, 10);
-
-  const [loaded, setLoaded] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setLoaded(true); // Trigger image load when it enters viewport
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-
-    const images = document.querySelectorAll(".lazy-image");
-    images.forEach((img) => observer.observe(img));
-
-    return () => {
-      observer.disconnect();
-    };
-  }, []);
-  
   return (
     <div className="relative w-full bg-gray-50 py-12 overflow-hidden">
       <h2 className="text-center text-3xl font-extrabold text-gray-600 mb-8">
@@ -55,8 +32,8 @@ const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
                 width={128}
                 height={128}
                 className="rounded object-contain"
-                // priority
-                loading="lazy"
+                priority={isMobile ? true : false} // Make sure the image loads immediately on mobile
+                loading={isMobile ? "eager" : "lazy"}
               />
             </div>
           ))}
