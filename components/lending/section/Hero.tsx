@@ -27,9 +27,11 @@ const Hero = ({ img }: HeroProps) => {
             <Image
               src={img}
               alt="Hero"
-              quality={100}
+              quality={80}
               fill
               style={{ objectFit: "contain" }}
+              loading="lazy"
+              sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           </div>
         </div>

@@ -43,6 +43,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
           passHref
           rel="noopener noreferrer"
           className="block"
+          aria-label={bank.name}
         >
           <Image
             src={bank.icon || "/default-icon.png"}
@@ -50,6 +51,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             className="rounded-full"
             width={48}
             height={48}
+            loading="lazy"
           />
         </Link>
         <div className="flex flex-col flex-1">
@@ -58,6 +60,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             passHref
             rel="noopener noreferrer"
             className="text-lg font-bold text-white hover:underline mb-1"
+            aria-label={bank.name}
           >
             {bank.name}
           </Link>
@@ -114,8 +117,12 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
         <ButtonSecondary>Подать заявку</ButtonSecondary>
       </div>
       <div className="mt-4 border-t border-white pt-4">
-        <label className="flex items-center space-x-2 cursor-pointer">
+        <label
+          className="flex items-center space-x-2 cursor-pointer"
+          htmlFor="markBank"
+        >
           <input
+            id={`markBank-${bank.name}`}
             type="checkbox"
             checked={isSelected}
             onChange={handleCheckboxChange}

@@ -183,6 +183,7 @@ export default function CompareCartButton() {
                             width={48}
                             height={48}
                             style={{ objectFit: "cover" }}
+                            loading="lazy"
                           />
                         </div>
                       )}
@@ -225,6 +226,7 @@ export default function CompareCartButton() {
                     >
                       <input
                         type="checkbox"
+                        id={`checkbox-${bank.name}`}
                         checked={selectedBanks.some(
                           (b) => b.name === bank.name
                         )}

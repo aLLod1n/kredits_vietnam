@@ -114,6 +114,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
               alt={`${name} Logo`}
               fill
               className="object-contain rounded-full"
+              loading="lazy"
             />
           </div>
 
@@ -289,6 +290,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
                       className="text-blue-600 hover:text-blue-800"
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label="Visit Website"
                     >
                       {organization_info.website}
                     </Link>

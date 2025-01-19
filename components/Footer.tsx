@@ -29,6 +29,7 @@ const Footer = () => {
                   width={40}
                   height={40}
                   className="rounded-full"
+                  loading="lazy"
                 />
               </div>
             ))}
@@ -42,13 +43,19 @@ const Footer = () => {
           <h3 className="text-base sm:text-lg font-bold mb-4">Страницы</h3>
           <ul className="space-y-2">
             <li className="hover:text-orange-300 transition text-sm sm:text-base">
-              <Link href="/blog">Блог</Link>
+              <Link href="/blog" aria-label="Visit Blog">
+                Блог
+              </Link>
             </li>
             <li className="hover:text-orange-300 transition text-sm sm:text-base">
-              <Link href="/about">О нас</Link>
+              <Link href="/about" aria-label="Visit About">
+                О нас
+              </Link>
             </li>
             <li className="hover:text-orange-300 transition text-sm sm:text-base">
-              <Link href="/contact">Контакт</Link>
+              <Link href="/contact" aria-label="Visit Contact">
+                Контакт
+              </Link>
             </li>
           </ul>
         </div>
@@ -83,12 +90,14 @@ const Footer = () => {
           <div className="flex space-x-4 mt-4 sm:mt-0">
             <Link
               href="/terms-of-use"
+              aria-label="Terms of Use"
               className="hover:text-orange-300 transition text-xs sm:text-sm"
             >
               Условия обслуживания
             </Link>
             <Link
               href="/privacy-policy"
+              aria-label="Privacy Policy"
               className="hover:text-orange-300 transition text-xs sm:text-sm"
             >
               Политика конфиденциальности

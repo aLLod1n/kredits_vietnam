@@ -1,7 +1,9 @@
 import Parser from "rss-parser";
 import Lending from "@/components/lending/Lending";
+import microCompanies from "../data/microCompanies.json";
 
 type Rates = { [key: string]: number };
+type UniqueLogos = { id: string; src: string }[];
 
 export default async function HomePage() {
   const parser = new Parser();
@@ -9,14 +11,13 @@ export default async function HomePage() {
   let error: string | null = null;
 
   try {
-    // Fetch and parse the RSS feed
     const feed = await parser.parseURL(
       "https://nationalbank.kz/rss/rates_all.xml"
     );
 
     rates = feed.items.reduce((acc: Rates, item) => {
       const currencyCode = item.title ? item.title.split(" ")[0] : "Unknown";
-      const rate = item.content ? parseFloat(item.content) : 0; // Fallback to 0 if invalid
+      const rate = item.content ? parseFloat(item.content) : 0;
       acc[currencyCode] = rate;
       return acc;
     }, {});
@@ -25,7 +26,23 @@ export default async function HomePage() {
     error = "Failed to fetch rates.";
   }
 
+  const uniqueLogos: UniqueLogos = Array.from(
+    new Map(
+      microCompanies.map((bank) => [
+        bank.name,
+        { id: bank.name, src: bank.icon },
+      ])
+    ).values()
+  );
+
   const currencies = ["EUR", "USD", "GBP", "CNY", "JPY", "CHF", "RUB", "GEL"];
 
-  return <Lending rates={rates} currencies={currencies} error={error} />;
+  return (
+    <Lending
+      rates={rates}
+      currencies={currencies}
+      error={error}
+      uniqueLogos={uniqueLogos}
+    />
+  );
 }

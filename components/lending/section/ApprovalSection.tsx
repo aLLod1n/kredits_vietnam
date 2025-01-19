@@ -19,6 +19,8 @@ const ApprovalSection = () => {
             height={300}
             alt="Percentage"
             className="mx-auto lg:mx-0"
+            loading="lazy"
+            sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
         </div>
 

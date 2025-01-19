@@ -31,6 +31,7 @@ const Contact = () => {
                     width={50}
                     height={50}
                     className="rounded-full"
+                    loading="lazy"
                   />
                 </div>
                 <div className="flex items-center space-x-2 cursor-pointer">
@@ -41,6 +42,7 @@ const Contact = () => {
                     width={50}
                     height={50}
                     className="rounded-full"
+                    loading="lazy"
                   />
                 </div>
                 <div className="flex items-center space-x-2 cursor-pointer">
@@ -51,6 +53,7 @@ const Contact = () => {
                     width={50}
                     height={50}
                     className="rounded-full"
+                    loading="lazy"
                   />
                 </div>
               </div>
@@ -64,6 +67,7 @@ const Contact = () => {
                 style={{ objectFit: "cover" }}
                 width={600}
                 height={400}
+                loading="lazy"
               />
             </div>
           </div>

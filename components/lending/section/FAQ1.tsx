@@ -101,6 +101,8 @@ const FAQ1 = () => {
             alt="FAQ Illustration"
             fill
             style={{ objectFit: "cover" }}
+            loading="lazy"
+            sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
         </div>
       </div>

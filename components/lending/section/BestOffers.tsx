@@ -14,7 +14,7 @@ const BestOffers = () => {
     dots: true,
     customPaging: function (i: any) {
       return (
-        <Link href="#">
+        <Link href="#" aria-label={`Go to slide ${i + 1}`}>
           <span className="mx-2 rounded-full h-4 w-4 block cursor-pointer transition-all"></span>
         </Link>
       );
@@ -104,6 +104,7 @@ const BestOffers = () => {
                 className="h-6 w-6"
                 height={24}
                 width={24}
+                loading="lazy"
               />
             </div>
             <div
@@ -116,6 +117,7 @@ const BestOffers = () => {
                 className="h-6 w-6"
                 height={24}
                 width={24}
+                loading="lazy"
               />
             </div>
           </div>
@@ -131,6 +133,7 @@ const BestOffers = () => {
                 width={48}
                 height={48}
                 style={{ objectFit: "contain" }}
+                loading="lazy"
               />
             </div>
             <div>

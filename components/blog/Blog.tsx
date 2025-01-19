@@ -25,7 +25,8 @@ const Blog = () => {
               layout="fill"
               objectFit="cover"
               className="rounded-lg"
-              priority
+              loading="lazy"
+              sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           </div>
         </div>
@@ -33,11 +34,15 @@ const Blog = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {blogs.map((blog) => (
-          <div
+          <article
             className="flex flex-col bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
             key={blog.link}
           >
-            <Link href={`/blog/${blog.link}`} className="flex-1">
+            <Link
+              href={`/blog/${blog.link}`}
+              className="flex-1"
+              aria-label={blog.title}
+            >
               <div className="relative h-48">
                 <Image
                   src={blog.image}
@@ -45,6 +50,7 @@ const Blog = () => {
                   layout="fill"
                   objectFit="cover"
                   className="rounded-t-lg"
+                  loading="lazy"
                 />
               </div>
               <div className="p-4">
@@ -56,7 +62,7 @@ const Blog = () => {
                 </p>
               </div>
             </Link>
-          </div>
+          </article>
         ))}
       </div>
     </div>

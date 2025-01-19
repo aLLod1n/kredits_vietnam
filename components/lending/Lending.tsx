@@ -18,14 +18,18 @@ import { Entry } from "@/types/Entry";
 import { normalizeEntries } from "@/utils/normalizeData";
 import InfoSection from "./section/InfoSection";
 
-const Lending = ({
-  rates,
-  currencies,
-  error,
-}: {
+interface LendingProps {
   rates: { [key: string]: number };
   currencies: string[];
   error: string | null;
+  uniqueLogos: { id: string; src: string }[];
+}
+
+const Lending: React.FC<LendingProps> = ({
+  rates,
+  currencies,
+  error,
+  uniqueLogos,
 }) => {
   useFade({ direction: "up", options: [".fade-up"] });
 
@@ -60,10 +64,10 @@ const Lending = ({
   }));
 
   return (
-    <div className="relative">
+    <main className="relative">
       <Calculator />
       <Hero img="/assets/hero.jpg" />
-      <Partners />
+      <Partners uniqueLogos={uniqueLogos} />
       <Cradits
         moreButton={true}
         filter={false}
@@ -97,7 +101,7 @@ const Lending = ({
       <ApprovalSection />
       <FAQ1 />
       <InfoSection />
-    </div>
+    </main>
   );
 };
 

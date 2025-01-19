@@ -97,10 +97,14 @@ const Calculator: FC<CalculatorProps> = () => {
       {activeTab === "microcredits" && (
         <div className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-white mb-1">
+            <label
+              className="block text-sm font-medium text-white mb-1"
+              htmlFor="microAmount"
+            >
               Сумма займа (KZT)
             </label>
             <input
+              id="microAmount"
               type="text"
               value={microAmount}
               onChange={(e) =>
@@ -110,10 +114,14 @@ const Calculator: FC<CalculatorProps> = () => {
             />
           </div>
           <div>
-            <label className="block text-sm font-medium text-white mb-1">
+            <label
+              className="block text-sm font-medium text-white mb-1"
+              htmlFor="microDuration"
+            >
               Срок в днях (дн.)
             </label>
             <input
+              id="microDuration"
               type="text"
               value={microDuration}
               onChange={(e) =>
@@ -123,10 +131,14 @@ const Calculator: FC<CalculatorProps> = () => {
             />
           </div>
           <div>
-            <label className="block text-sm font-medium text-white mb-1">
+            <label
+              className="block text-sm font-medium text-white mb-1"
+              htmlFor="microDailyRate"
+            >
               Ставка в день, %
             </label>
             <input
+              id="microDailyRate"
               type="text"
               value={microDailyRate}
               onChange={(e) =>
@@ -156,10 +168,14 @@ const Calculator: FC<CalculatorProps> = () => {
       {activeTab === "credits" && (
         <div className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-white mb-1">
+            <label
+              className="block text-sm font-medium text-white mb-1"
+              htmlFor="amount"
+            >
               Сумма кредита (KZT)
             </label>
             <input
+              id="amount"
               type="text"
               value={creditAmount}
               onChange={(e) =>
@@ -169,10 +185,14 @@ const Calculator: FC<CalculatorProps> = () => {
             />
           </div>
           <div>
-            <label className="block text-sm font-medium text-white mb-1">
+            <label
+              className="block text-sm font-medium text-white mb-1"
+              htmlFor="duration"
+            >
               Срок в месяцах (мес.)
             </label>
             <input
+              id="duration"
               type="text"
               value={creditDuration}
               onChange={(e) =>
@@ -182,10 +202,14 @@ const Calculator: FC<CalculatorProps> = () => {
             />
           </div>
           <div>
-            <label className="block text-sm font-medium text-white mb-1">
+            <label
+              className="block text-sm font-medium text-white mb-1"
+              htmlFor="amountYear"
+            >
               Ставка в год, %
             </label>
             <input
+              id="amountYear"
               type="text"
               value={creditYearlyRate}
               onChange={(e) =>

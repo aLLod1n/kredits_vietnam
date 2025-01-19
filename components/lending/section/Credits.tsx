@@ -182,7 +182,7 @@ const Cradits = ({
           )}
         </div>
         {moreButton && (
-          <Link href="/zaimy-online" className="flex justify-center">
+          <Link href="/zaimy-online" className="flex justify-center" aria-label="More Banks">
             {button && (
               <ButtonPrimary className="w-full bg-white text-black border border-blue-500">
                 {button}
@@ -204,6 +204,7 @@ const Cradits = ({
                     width={48}
                     height={48}
                     style={{ objectFit: "contain" }}
+                    loading="lazy"
                   />
                 </div>
                 <div>
@@ -308,6 +309,7 @@ const Cradits = ({
                     width={48}
                     height={48}
                     style={{ objectFit: "contain" }}
+                    loading="lazy"
                   />
                 </div>
                 <div>
