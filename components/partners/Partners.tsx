@@ -1,8 +1,6 @@
 "use client";
 
-import React, { useMemo } from "react";
 import Image from "next/image";
-import microCompanies from "../../data/microCompanies.json";
 
 interface Logo {
   id: string;
@@ -14,19 +12,7 @@ interface PartnersProps {
 }
 
 const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
-  // const logosToDisplay = useMemo(() => {
-  //   const uniqueLogos = Array.from(
-  //     new Map(
-  //       microCompanies.map((bank) => [
-  //         bank.name,
-  //         { id: bank.name, src: bank.icon },
-  //       ])
-  //     ).values()
-  //   );
-
-  //   return uniqueLogos.concat(uniqueLogos);
-  // }, [microCompanies]);
-
+  const displayedLogos = uniqueLogos.slice(0, 10);
   return (
     <div className="relative w-full bg-gray-50 py-12 overflow-hidden">
       <h2 className="text-center text-3xl font-extrabold text-gray-600 mb-8">
@@ -34,7 +20,7 @@ const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
       </h2>
       <div className="relative w-full flex items-center">
         <div className="flex animate-marquee whitespace-nowrap">
-          {uniqueLogos.map((logo, index) => (
+          {displayedLogos.map((logo, index) => (
             <div
               key={`${logo.id}-${index}`}
               className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 bg-white rounded-lg shadow-md flex items-center justify-center mx-4 cursor-pointer"
@@ -45,7 +31,8 @@ const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
                 width={128}
                 height={128}
                 className="rounded object-contain"
-                priority
+                // priority
+                loading="lazy"
               />
             </div>
           ))}
