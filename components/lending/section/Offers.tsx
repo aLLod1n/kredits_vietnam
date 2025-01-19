@@ -67,7 +67,7 @@ const Offers = () => {
                 loading="lazy"
               />
             </div>
-            <Link href={item.link} passHref className="w-full sm:mw-auto ">
+            <Link href={item.link} passHref className="w-full sm:mw-auto" aria-label={item.label}>
               <ButtonPrimary className="w-full sm:mw-auto ">
                 {item.label}
               </ButtonPrimary>

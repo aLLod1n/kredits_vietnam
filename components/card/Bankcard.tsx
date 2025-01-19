@@ -43,6 +43,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
           passHref
           rel="noopener noreferrer"
           className="block"
+          aria-label={bank.name}
         >
           <Image
             src={bank.icon || "/default-icon.png"}
@@ -59,6 +60,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             passHref
             rel="noopener noreferrer"
             className="text-lg font-bold text-white hover:underline mb-1"
+            aria-label={bank.name}
           >
             {bank.name}
           </Link>

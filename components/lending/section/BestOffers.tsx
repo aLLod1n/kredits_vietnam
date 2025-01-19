@@ -14,7 +14,7 @@ const BestOffers = () => {
     dots: true,
     customPaging: function (i: any) {
       return (
-        <Link href="#">
+        <Link href="#" aria-label={`Go to slide ${i + 1}`}>
           <span className="mx-2 rounded-full h-4 w-4 block cursor-pointer transition-all"></span>
         </Link>
       );

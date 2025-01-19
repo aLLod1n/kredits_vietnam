@@ -37,7 +37,7 @@ const Blog = () => {
             className="flex flex-col bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
             key={blog.link}
           >
-            <Link href={`/blog/${blog.link}`} className="flex-1">
+            <Link href={`/blog/${blog.link}`} className="flex-1" aria-label={blog.title}>
               <div className="relative h-48">
                 <Image
                   src={blog.image}

@@ -290,6 +290,7 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
                       className="text-blue-600 hover:text-blue-800"
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label="Visit Website"
                     >
                       {organization_info.website}
                     </Link>

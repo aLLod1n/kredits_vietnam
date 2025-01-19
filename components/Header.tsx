@@ -133,6 +133,7 @@ const Header = () => {
       <nav className="max-w-screen-xl px-6 sm:px-8 lg:px-16 mx-auto flex items-center justify-between h-16 lg:h-20">
         <Link
           href="/"
+          aria-label="Navigate to Home"
           onClick={() => setActiveLink("")}
           className="flex items-center"
         >
@@ -153,6 +154,7 @@ const Header = () => {
           >
             <Link
               href="/zaimy-online"
+              aria-label="Navigate to Zaimy Online"
               onClick={() => setActiveLink("zaimy-online")}
               className={`px-3 py-2 rounded-md text-sm font-medium ${
                 activeLink === "zaimy-online"
@@ -211,6 +213,7 @@ const Header = () => {
             <Link
               href="/about"
               onClick={() => setActiveLink("about")}
+              aria-label="Navigate to About"
               className={`px-3 py-2 rounded-md text-sm font-medium ${
                 activeLink === "about"
                   ? "text-orange-500"
@@ -223,6 +226,7 @@ const Header = () => {
           <li>
             <Link
               href="/contact"
+              aria-label="Navigate to Contact"
               onClick={() => setActiveLink("contact")}
               className={`px-3 py-2 rounded-md text-sm font-medium ${
                 activeLink === "contact"
@@ -258,6 +262,7 @@ const Header = () => {
               <div className="flex items-center pr-2">
                 <Link
                   href="/zaimy-online"
+                  aria-label="Navigate to Zaimy Online"
                   onClick={() => handleMenuClick("zaimy-online")}
                   className={`
                     block px-4 py-2
@@ -312,6 +317,7 @@ const Header = () => {
                 <li>
                   <Link
                     href="/zaimy-online/na-kartu"
+                    aria-label="Navigate to Na Kartu"
                     onClick={() => handleMenuClick("na-kartu")}
                     className={`
                       block px-4 py-1
@@ -328,6 +334,7 @@ const Header = () => {
                 <li>
                   <Link
                     href="/zaimy-online/bez-otkaza"
+                    aria-label="Navigate to Bez Otkaza"
                     onClick={() => handleMenuClick("bez-otkaza")}
                     className={`
                       block px-4 py-1
@@ -344,6 +351,7 @@ const Header = () => {
                 <li>
                   <Link
                     href="/zaimy-online/do-zarplaty"
+                    aria-label="Navigate to Do Zarplaty"
                     onClick={() => handleMenuClick("do-zarplaty")}
                     className={`
                       block px-4 py-1
@@ -360,6 +368,7 @@ const Header = () => {
                 <li>
                   <Link
                     href="/zaimy-online/bez-procentov"
+                    aria-label="Navigate to Bez Procentov"
                     onClick={() => handleMenuClick("bez-procentov")}
                     className={`
                       block px-4 py-1
@@ -415,6 +424,7 @@ const Header = () => {
             <li>
               <Link
                 href="/contact"
+                aria-label="Navigate to Contact"
                 onClick={() => handleMenuClick("contact")}
                 className={`
                   block px-4 py-2
