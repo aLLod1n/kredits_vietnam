@@ -5,7 +5,6 @@ import Image from "next/image";
 import microCompanies from "../../data/microCompanies.json";
 
 const Partners = () => {
-  // Use useMemo to avoid recomputing logos on every render
   const logosToDisplay = useMemo(() => {
     const uniqueLogos = Array.from(
       new Map(
@@ -16,7 +15,6 @@ const Partners = () => {
       ).values()
     );
 
-    // Duplicate logos to create a seamless marquee effect
     return uniqueLogos.concat(uniqueLogos);
   }, [microCompanies]);
 
@@ -38,8 +36,7 @@ const Partners = () => {
                 width={128}
                 height={128}
                 className="rounded object-contain"
-                // priority
-                loading="lazy" // Lazy load images
+                priority
               />
             </div>
           ))}
