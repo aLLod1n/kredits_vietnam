@@ -63,7 +63,7 @@ const Lending = ({
     <div className="relative">
       <Calculator />
       <Hero img="/assets/hero.jpg" />
-      {/* <Partners /> */}
+      <Partners />
       <Cradits
         moreButton={true}
         filter={false}
