@@ -18,6 +18,9 @@ const Partners = () => {
   // Duplicate logos to create a seamless marquee effect
   const logosToDisplay = uniqueLogos.concat(uniqueLogos);
 
+  console.log(logosToDisplay, "logosToDisplay");
+  
+
   return (
     <div className="relative w-full bg-gray-50 py-12 overflow-hidden">
       <h2 className="text-center text-3xl font-extrabold text-gray-600 mb-8">
