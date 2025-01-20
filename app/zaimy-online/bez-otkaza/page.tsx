@@ -7,9 +7,9 @@ import { Entry } from "@/types/Entry";
 import { normalizeEntries } from "@/utils/normalizeData";
 
 export const metadata: Metadata = {
-  title: "Займы без отказа — Получите деньги за 15 минут | Zaimyinfo",
+  title: "Займ без отказа 24/7: Мгновенное одобрение на Zaimyinfo.kz",
   description:
-    "Срочно нужен займ? Узнайте, как получить деньги без отказа на карту, даже с плохой КИ.",
+    "Оформите займ без отказа в Казахстане с моментальным одобрением и быстрым получением денег на карту. Доступно круглосуточно!",
   robots: "follow, index",
   icons: {
     icon: "/favicon//favicon.ico",

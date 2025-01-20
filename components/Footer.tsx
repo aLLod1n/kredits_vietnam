@@ -35,7 +35,7 @@ const Footer = () => {
             ))}
           </div>
           <p className="mt-4 text-gray-300 text-sm sm:text-base">
-            &copy; {new Date().getFullYear()} - Kredits
+            &copy; {new Date().getFullYear()} - © 2025 Все права защищены
           </p>
         </div>
 

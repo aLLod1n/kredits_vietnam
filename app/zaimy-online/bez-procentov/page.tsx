@@ -8,9 +8,9 @@ import { Entry } from "@/types/Entry";
 import { normalizeEntries } from "@/utils/normalizeData";
 
 export const metadata: Metadata = {
-  title: "Займы без процентов — Первый займ бесплатно | Zaimyinfo",
+  title: "Займ без процентов 24/7:  Займы без комиссии | Zaimyinfo.kz",
   description:
-    "Возьмите первый займ без переплат! Сравните МФО Казахстана, где можно получить деньги без процентов.",
+    "Выберите займ без процентов в Казахстане. Быстрое оформление и деньги на карту без переплат и скрытых комиссий — доступно 24/7!",
   robots: "follow, index",
   icons: {
     icon: "/favicon//favicon.ico",

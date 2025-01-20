@@ -1,6 +1,7 @@
 "use client";
 
 import { FC } from "react";
+import type { Metadata } from "next";
 import ButtonSecondary from "../button/ButtonSecondary";
 import Image from "next/image";
 import { useDispatch, useSelector } from "react-redux";
@@ -16,6 +17,18 @@ interface BankCardProps {
 
   togglePopup: () => void;
 }
+
+export const metadata: Metadata = {
+  title: "Займ онлайн  24/7: Получите деньги за 5 минут | Zaimyinfo.Kz",
+  description:
+    "Все онлайн микрозаймы в Казахстане на 💳 карту с ставкой от 0.01% в день. Сравните компании, быстро, без отказа, справок и поручителей.",
+  robots: "follow, index",
+  icons: {
+    icon: "/favicon//favicon.ico",
+    apple: "/favicon/apple-icon-180x180.png",
+  },
+  authors: [{ name: "bezhan kalichava", url: "/" }],
+};
 
 const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
   const dispatch = useDispatch();

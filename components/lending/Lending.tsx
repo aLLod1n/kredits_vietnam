@@ -17,6 +17,8 @@ import microCompanies from "@/data/microCompanies.json";
 import { Entry } from "@/types/Entry";
 import { normalizeEntries } from "@/utils/normalizeData";
 import InfoSection from "./section/InfoSection";
+import { faqs } from "./content";
+import { infosection } from "./content";
 
 interface LendingProps {
   rates: { [key: string]: number };
@@ -103,8 +105,8 @@ const Lending: React.FC<LendingProps> = ({
       <BestOffers />
       <Offers />
       <ApprovalSection />
-      <FAQ1 />
-      <InfoSection />
+      <FAQ1 faqs={faqs} lending={true} />
+      <InfoSection infosection={infosection} h2Indices={[0, 1, 4]} />
     </main>
   );
 };
