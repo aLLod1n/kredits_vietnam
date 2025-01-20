@@ -33,8 +33,11 @@ const Blog = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
-        {/* {blogs.map((blog) => (
+      <div
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12"
+        style={{ display: "none" }}
+      >
+        {blogs.map((blog) => (
           <article
             className="flex flex-col bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
             key={blog.link}
@@ -64,7 +67,7 @@ const Blog = () => {
               </div>
             </Link>
           </article>
-        ))} */}
+        ))}
       </div>
     </div>
   );
