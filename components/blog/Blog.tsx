@@ -10,11 +10,12 @@ const Blog = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
         <div className="flex flex-col justify-center items-start">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-gray-900 leading-tight mb-4">
-            Welcome to Our Blog
+            Добро пожаловать в наш блог — Всё о кредитах и финансах в Казахстане
           </h1>
           <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
-            Discover insights, tips, and updates from our team. Explore articles
-            tailored to your interests.
+            Читайте полезные статьи о займах, микрокредитах и
+            онлайн-кредитовании. Советы, обзоры, сравнения и последние новости
+            финансового рынка Казахстана.
           </p>
         </div>
         <div className="flex justify-center items-center">
@@ -33,7 +34,7 @@ const Blog = () => {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
-        {blogs.map((blog) => (
+        {/* {blogs.map((blog) => (
           <article
             className="flex flex-col bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
             key={blog.link}
@@ -63,7 +64,7 @@ const Blog = () => {
               </div>
             </Link>
           </article>
-        ))}
+        ))} */}
       </div>
     </div>
   );

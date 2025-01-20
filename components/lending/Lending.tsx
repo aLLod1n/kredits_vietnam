@@ -66,7 +66,11 @@ const Lending: React.FC<LendingProps> = ({
   return (
     <main className="relative">
       <Calculator />
-      <Hero img="/assets/hero.jpg" />
+      <Hero
+        img="/assets/hero.jpg"
+        title="Все онлайн кредиты в Казахстане"
+        description="Сравните все онлайн-кредиты в одном месте."
+      />
       <Partners uniqueLogos={uniqueLogos} />
       <Cradits
         moreButton={true}

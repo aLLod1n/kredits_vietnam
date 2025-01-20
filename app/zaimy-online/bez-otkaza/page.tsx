@@ -1,9 +1,22 @@
 import { FC } from "react";
+import type { Metadata } from "next";
 import Credits from "@/components/lending/section/Credits";
 import Hero from "@/components/lending/section/Hero";
 import microCompanies from "../../../data/microCompanies.json";
 import { Entry } from "@/types/Entry";
 import { normalizeEntries } from "@/utils/normalizeData";
+
+export const metadata: Metadata = {
+  title: "Займы без отказа — Получите деньги за 15 минут | Zaimyinfo",
+  description:
+    "Срочно нужен займ? Узнайте, как получить деньги без отказа на карту, даже с плохой КИ.",
+  robots: "follow, index",
+  icons: {
+    icon: "/favicon//favicon.ico",
+    apple: "/favicon/apple-icon-180x180.png",
+  },
+  authors: [{ name: "bezhan kalichava", url: "/" }],
+};
 
 const Page: FC = () => {
   const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
@@ -13,7 +26,11 @@ const Page: FC = () => {
   );
   return (
     <>
-      <Hero img="/assets/hands.webp" />
+      <Hero
+        img="/assets/hands.webp"
+        title="Займы без отказа — получите деньги в любое время"
+        description="Максимальный шанс одобрения! Узнайте, как получить займ без отказа даже при плохой кредитной истории."
+      />
       <Credits
         moreButton={false}
         filter={true}

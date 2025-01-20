@@ -13,9 +13,9 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "Kredits",
+  title: "Онлайн-Кредиты в Казахстане — Сравнение и Оформление",
   description:
-    "Landing page VPN Kredits Best VPN For Privacy, Country and Cheapest",
+    "Сравните онлайн-кредит в Казахстане за 5 минут! Быстрое оформление, низкие ставки, надежные банки и МФО.",
   robots: "follow, index",
   icons: {
     icon: "/favicon//favicon.ico",
