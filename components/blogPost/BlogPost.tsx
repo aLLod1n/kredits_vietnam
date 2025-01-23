@@ -3,8 +3,10 @@
 import { useParams } from "next/navigation";
 import Image from "next/image";
 import { blogs } from "../../data/blogs";
+import { useFade } from "@/hooks/useFade";
 
 const BlogPost = () => {
+  useFade({ direction: "up", options: [".fade-up"] });
   const { slug } = useParams(); // Use `useParams` for app directory dynamic routing
 
   // Find the blog data based on the slug

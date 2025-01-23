@@ -9,6 +9,7 @@ import Filter from "@/components/filter/Filter";
 import Popup from "@/components/popup/Popup";
 import Image from "next/image";
 import { Entry } from "@/types/Entry"; // Import the Entry type
+import { useFade } from "@/hooks/useFade";
 
 interface CraditsProps {
   banks: Entry[]; // Use Entry type instead of Bank
@@ -79,6 +80,7 @@ const Cradits = ({
 }: CraditsProps) => {
   const [showPopup, setShowPopup] = useState(false);
   const [selectedBank, setSelectedBank] = useState<Entry | null>(null); // Use Entry type
+  useFade({ direction: "up", options: [".fade-up"] });
 
   // Filter state
   const [loanAmount, setLoanAmount] = useState<number | "">("");
@@ -182,7 +184,11 @@ const Cradits = ({
           )}
         </div>
         {moreButton && (
-          <Link href="/zaimy-online" className="flex justify-center" aria-label="More Banks">
+          <Link
+            href="/zaimy-online"
+            className="flex justify-center"
+            aria-label="More Banks"
+          >
             {button && (
               <ButtonPrimary className="w-full bg-white text-black border border-blue-500">
                 {button}

@@ -1,8 +1,10 @@
 "use client";
 
 import React, { FC } from "react";
+import { useFade } from "@/hooks/useFade";
 
 const TermsOfUse: FC = () => {
+  useFade({ direction: "up", options: [".fade-up"] });
   return (
     <div className="flex flex-col py-10 sm:py-16 gap-20 fade-up" id="faq2">
       <div className="max-w-screen-lg mx-auto px-4 sm:px-8 xl:px-16 mt-16">

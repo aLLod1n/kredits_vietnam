@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { blogs } from "../../data/blogs"; // Import your blogs array
+import { blogs } from "../../data/blogs";
+import { useFade } from "@/hooks/useFade";
 
 const Blog = () => {
+  useFade({ direction: "up", options: [".fade-up"] });
   return (
     <div className="max-w-screen-xl mt-24 px-4 sm:px-6 lg:px-8 mx-auto fade-up">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">

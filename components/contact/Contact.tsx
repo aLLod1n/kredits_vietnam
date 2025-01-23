@@ -1,7 +1,9 @@
 import React from "react";
 import Image from "next/image";
+import { useFade } from "@/hooks/useFade";
 
 const Contact = () => {
+  useFade({ direction: "up", options: [".fade-up"] });
   return (
     <div className="flex flex-col justify-center min-h-screen gap-20 fade-up">
       <div className="pt-10">
