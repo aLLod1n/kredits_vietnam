@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.zaimyinfo.kz
+
+# Sitemaps
+Sitemap: https://www.zaimyinfo.kz/sitemap.xml
