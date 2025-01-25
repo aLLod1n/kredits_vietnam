@@ -6,6 +6,7 @@ export interface BaseEntry {
   id: number;
   type: EntryType;
   slug: string;
+  affiliate?: string;
   name: string;
   icon?: string;
   rating?: string;
