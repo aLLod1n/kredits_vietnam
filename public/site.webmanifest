@@ -1,12 +1,12 @@
 {
   "$schema": "https://json.schemastore.org/web-manifest-combined.json",
-  "name": "LaslesVPN",
-  "short_name": "LaslesVPN",
+  "name": "Сравните все онлайн кредитные компании 24/7 | Zaimyinfo.Kz",
+  "short_name": "Zaimyinfo",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#F53838",
-  "description": "LaslesVPN Best VPN For Privacy, Country and Cheapest.",
+  "description": "Zaimyinfo.kz помогает найти надежные онлайн кредиты с быстрым одобрением и выгодными условиями от проверенных компаний в Казахстане.",
   "icons": [
     {
       "src": "/favicon/android-icon-36x36.png",
