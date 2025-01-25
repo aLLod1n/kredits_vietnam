@@ -35,8 +35,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Twitter Title",
-    description: "Twitter Description",
+    title: "Сравните все онлайн кредитные компании 24/7 | Zaimyinfo.Kz",
+    description: "Zaimyinfo.kz помогает найти...",
     images: ["https://zaimyinfo.kz/assets/withlink.png"],
   },
   robots: "follow, index",
