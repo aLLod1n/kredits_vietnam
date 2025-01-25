@@ -72,6 +72,10 @@ export default function RootLayout({
             gtag('config', 'G-K5RYP2WGQX');
           `}
         </Script>
+        <meta
+          name="google-site-verification"
+          content="2g2NxBF1fsEjxfB8GYCu9jGp-5sXNWQoYJTxHi-EeRY"
+        />
       </head>
       <body className={roboto.className}>
         <ReduxProvider>
