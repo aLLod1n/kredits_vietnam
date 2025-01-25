@@ -153,9 +153,11 @@ const Cradits = ({
         className="max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col fade-up"
         id="banks"
       >
-        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed text-gray-800 mb-6 sm:mb-8">
-          {title}
-        </h2>
+        {title && (
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed text-gray-800 mb-6 sm:mb-8">
+            {title}
+          </h2>
+        )}
         <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4 sm:mb-6 pb-2">
           {text}
         </p>

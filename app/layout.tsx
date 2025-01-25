@@ -17,9 +17,31 @@ export const metadata: Metadata = {
   title: "Сравните все онлайн кредитные компании 24/7 | Zaimyinfo.Kz",
   description:
     "Zaimyinfo.kz помогает найти надежные онлайн кредиты с быстрым одобрением и выгодными условиями от проверенных компаний в Казахстане.",
+  // Additional metadata fields
+  openGraph: {
+    type: "website",
+    url: "https://zaimyinfo.kz",
+    title: "Сравните все онлайн кредитные компании 24/7 | Zaimyinfo.Kz",
+    description:
+      "Zaimyinfo.kz помогает найти надежные онлайн кредиты с быстрым одобрением и выгодными условиями от проверенных компаний в Казахстане.",
+    images: [
+      {
+        url: "https://zaimyinfo.kz/assets/withlink.png",
+        width: 1200,
+        height: 630,
+        alt: "все онлайн кредитные компании",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Twitter Title",
+    description: "Twitter Description",
+    images: ["https://zaimyinfo.kz/assets/withlink.png"],
+  },
   robots: "follow, index",
   icons: {
-    icon: "/favicon//favicon.ico",
+    icon: "/favicon/favicon.ico",
     apple: "/favicon/apple-icon-180x180.png",
   },
   authors: [{ name: "bezhan kalichava", url: "/" }],

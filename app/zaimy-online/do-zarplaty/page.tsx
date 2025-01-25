@@ -22,13 +22,14 @@ export const metadata: Metadata = {
 const Page: FC = () => {
   const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
 
-  const microcredits: Entry[] = normalizedEntries.filter(
-    (entry) => entry.type === "microcredit"
-  );
+  const microcredits: Entry[] = normalizedEntries
+  .filter((entry) => entry.type === "microcredit")
+  .slice(16, 24);
   return (
     <>
       <Hero
-        img="/assets/money.webp"
+        img="/assets/Do zarplaty.svg"
+        alt="Займ до зарплаты онлайн в Казахстане"
         title="Займы до зарплаты — быстрое решение финансовых трудностей"
         description="Нужны деньги до следующей зарплаты? Узнайте, как получить займ на выгодных условиях за считанные минуты."
       />
@@ -36,7 +37,7 @@ const Page: FC = () => {
         moreButton={false}
         filter={true}
         banks={microcredits}
-        title="Zaimi Microcredits"
+        title=""
         button="Посмотреть все компании"
       />
     </>

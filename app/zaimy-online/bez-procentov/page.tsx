@@ -22,14 +22,15 @@ export const metadata: Metadata = {
 const Page: FC = () => {
   const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
 
-  const microcredits: Entry[] = normalizedEntries.filter(
-    (entry) => entry.type === "microcredit"
-  );
+  const microcredits: Entry[] = normalizedEntries
+  .filter((entry) => entry.type === "microcredit")
+  .slice(8, 16);
 
   return (
     <>
       <Hero
-        img="/assets/dowtrand.webp"
+        img="/assets/bez procentov.svg"
+        alt="Первый займ без процентов онлайн"
         title="Займы без процентов — бесплатное кредитование для новых клиентов"
         description="Возьмите первый займ без переплат! Узнайте, какие МФО предлагают деньги без процентов и скрытых комиссий."
       />
@@ -37,7 +38,7 @@ const Page: FC = () => {
         moreButton={false}
         filter={true}
         banks={microcredits}
-        title="Zaimi Microcredits"
+        title=""
         button="Посмотреть все компании"
       />
     </>

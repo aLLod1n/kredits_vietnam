@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React from "react";
 import Image from "next/image";
 import { useFade } from "@/hooks/useFade";
@@ -58,19 +58,22 @@ const About = () => {
 
             <div className="w-full h-auto space-y-4">
               <div className="border border-blue-500 text-orange-500 text-center py-4 rounded-lg">
-                Наша миссия
+                Онлайн кредиты
               </div>
               <div className="border border-blue-500 text-orange-500 text-center py-4 rounded-lg">
-                История компании
+                Микрокредиты
               </div>
               <div className="border border-blue-500 text-orange-500 text-center py-4 rounded-lg">
-                Ценности и цели
+                Долгосрочные кредиты
               </div>
               <div className="border border-blue-500 text-orange-500 text-center py-4 rounded-lg">
-                Как мы работаем
+                Курс валют
               </div>
               <div className="border border-blue-500 text-orange-500 text-center py-4 rounded-lg">
-                Свяжитесь с нами
+                Блог
+              </div>
+              <div className="border border-blue-500 text-orange-500 text-center py-4 rounded-lg">
+                Контакт
               </div>
             </div>
           </div>

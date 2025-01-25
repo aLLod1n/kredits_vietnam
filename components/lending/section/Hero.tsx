@@ -4,11 +4,12 @@ import Image from "next/image";
 
 interface HeroProps {
   img: string;
+  alt: string;
   title: string;
   description: string;
 }
 
-const Hero = ({ img, title, description }: HeroProps) => {
+const Hero = ({ img, alt, title, description }: HeroProps) => {
   return (
     <section
       className="max-w-screen-xl mt-16 lg:mt-20 px-4 sm:px-6 lg:px-8 mx-auto fade-up"
@@ -28,7 +29,7 @@ const Hero = ({ img, title, description }: HeroProps) => {
           <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[450px]">
             <Image
               src={img}
-              alt="Hero"
+              alt={alt}
               quality={80}
               fill
               style={{ objectFit: "contain" }}

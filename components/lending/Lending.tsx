@@ -70,6 +70,7 @@ const Lending: React.FC<LendingProps> = ({
       <Calculator />
       <Hero
         img="/assets/hero.jpg"
+        alt="Сравнение онлайн кредитов и займов в Казахстане – лучшие предложения"
         title="Все онлайн кредиты в Казахстане"
         description="Сравните все онлайн-кредиты в одном месте."
       />

@@ -22,7 +22,7 @@ const BlogPost = () => {
 
   return (
     <div className="max-w-screen-lg mt-32 px-8 xl:px-16 mx-auto fade-up">
-      <header className="mb-12">
+      {/* <header className="mb-12">
         <h1 className="text-5xl font-extrabold text-gray-800 mb-4 leading-tight">
           {blog.title}
         </h1>
@@ -57,7 +57,7 @@ const BlogPost = () => {
 
       <footer className="mt-16 border-t pt-8 text-center">
         <p className="text-gray-500">© 2024 Your Blog. All rights reserved.</p>
-      </footer>
+      </footer> */}
     </div>
   );
 };

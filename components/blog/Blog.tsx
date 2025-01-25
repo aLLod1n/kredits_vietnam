@@ -45,7 +45,7 @@ const Blog = () => {
             key={blog.link}
           >
             <Link
-              href={`/blog/${blog.link}`}
+              href={`/blog`}
               className="flex-1"
               aria-label={blog.title}
             >

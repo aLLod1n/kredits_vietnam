@@ -21,13 +21,14 @@ export const metadata: Metadata = {
 const Page: FC = () => {
   const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
 
-  const microcredits: Entry[] = normalizedEntries.filter(
-    (entry) => entry.type === "microcredit"
-  );
+  const microcredits: Entry[] = normalizedEntries
+    .filter((entry) => entry.type === "microcredit")
+    .slice(24, 32);
   return (
     <>
       <Hero
-        img="/assets/tcards.webp"
+        img="/assets/на_карту.svg"
+        alt="Быстрый займ на карту без отказа"
         title="Займы на карту — быстрые переводы без лишних сложностей"
         description="Оформите займ онлайн и получите деньги прямо на свою банковскую карту в течение нескольких минут."
       />
@@ -35,7 +36,7 @@ const Page: FC = () => {
         moreButton={false}
         filter={true}
         banks={microcredits}
-        title="Zaimi Microcredits"
+        title=""
         button="Посмотреть все компании"
       />
     </>

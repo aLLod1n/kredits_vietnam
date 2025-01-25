@@ -21,13 +21,15 @@ export const metadata: Metadata = {
 const Page: FC = () => {
   const normalizedEntries: Entry[] = normalizeEntries(microCompanies);
 
-  const microcredits: Entry[] = normalizedEntries.filter(
-    (entry) => entry.type === "microcredit"
-  );
+  const microcredits: Entry[] = normalizedEntries
+    .filter((entry) => entry.type === "microcredit")
+    .slice(0, 8);
+    
   return (
     <>
       <Hero
-        img="/assets/hands.webp"
+        img="/assets/bez otkaza.svg"
+        alt="Моментальный займ без отказа на карту"
         title="Займы без отказа — получите деньги в любое время"
         description="Максимальный шанс одобрения! Узнайте, как получить займ без отказа даже при плохой кредитной истории."
       />
@@ -35,7 +37,7 @@ const Page: FC = () => {
         moreButton={false}
         filter={true}
         banks={microcredits}
-        title="Zaimi Microcredits"
+        title=""
         button="Посмотреть все компании"
       />
     </>
