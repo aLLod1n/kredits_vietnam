@@ -8,8 +8,9 @@ import ButtonSecondary from "../../button/ButtonSecondary";
 import Filter from "@/components/filter/Filter";
 import Popup from "@/components/popup/Popup";
 import Image from "next/image";
-import { Entry } from "@/types/Entry"; // Import the Entry type
+import { Entry } from "@/types/Entry";
 import { useFade } from "@/hooks/useFade";
+import { usePathname } from "next/navigation";
 
 interface CraditsProps {
   banks: Entry[]; // Use Entry type instead of Bank
@@ -80,6 +81,8 @@ const Cradits = ({
 }: CraditsProps) => {
   const [showPopup, setShowPopup] = useState(false);
   const [selectedBank, setSelectedBank] = useState<Entry | null>(null); // Use Entry type
+  const [itemsToShow, setItemsToShow] = useState(12);
+  const pathname = usePathname();
   useFade({ direction: "up", options: [".fade-up"] });
 
   // Filter state
@@ -147,6 +150,10 @@ const Cradits = ({
     setShowPopup(!showPopup);
   };
 
+  const handleShowMore = () => {
+    setItemsToShow((prev) => prev + 12);
+  };
+
   return (
     <>
       <div
@@ -171,38 +178,47 @@ const Cradits = ({
         )}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
           {filteredBanks.length > 0 ? (
-            filteredBanks.map((bank, index) => (
-              <BankCard
-                key={`${index} + ${bank.slug}`} // Use 'id' as key
-                bank={bank}
-                setBank={setSelectedBank}
-                togglePopup={togglePopup}
-              />
-            ))
+            filteredBanks
+              .slice(0, itemsToShow)
+              .map((bank, index) => (
+                <BankCard
+                  key={`${index} + ${bank.slug}`}
+                  bank={bank}
+                  setBank={setSelectedBank}
+                  togglePopup={togglePopup}
+                />
+              ))
           ) : (
             <p className="col-span-full text-center text-gray-500">
               Нет банков, соответствующих вашим критериям.
             </p>
           )}
         </div>
-        {moreButton && (
-          <Link
-            href="/zaimy-online"
-            className="flex justify-center"
-            aria-label="More Banks"
-          >
-            {button && (
+        {moreButton &&
+          (pathname === "/zaimy-online" ? (
+            <div className="flex justify-center">
+              <ButtonPrimary
+                className="w-full bg-white text-black border border-blue-500"
+                onClick={handleShowMore}
+              >
+                {button}
+              </ButtonPrimary>
+            </div>
+          ) : (
+            <Link
+              href="/zaimy-online"
+              className="flex justify-center"
+              aria-label="More Banks"
+            >
               <ButtonPrimary className="w-full bg-white text-black border border-blue-500">
                 {button}
               </ButtonPrimary>
-            )}
-          </Link>
-        )}
+            </Link>
+          ))}
       </div>
       {selectedBank && (
         <Popup isVisible={showPopup} onClose={togglePopup}>
           {selectedBank.type === "microcredit" ? (
-            // Existing structure for microcredit
             <>
               <header className="border-b pb-4 flex items-center gap-2">
                 <div className="w-16 h-16 bg-gray-100 flex items-center justify-center rounded-full">
@@ -301,7 +317,10 @@ const Cradits = ({
                   )}
               </div>
               <footer className="border-t pt-2 flex justify-end">
-                <ButtonSecondary className="px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all">
+                <ButtonSecondary
+                  className="px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition-all"
+                  onClick={handleShowMore}
+                >
                   Подать заявку
                 </ButtonSecondary>
               </footer>

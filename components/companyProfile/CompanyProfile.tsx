@@ -1,7 +1,6 @@
 import React from "react";
 import Image from "next/image";
 import ButtonSecondary from "../button/ButtonSecondary";
-import Link from "next/link";
 
 interface OrganizationInfo {
   phone?: string;
@@ -82,68 +81,53 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
 
   return (
     <>
-      <div className="relative w-full mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col bg-blue-500 items-center justify-center">
-        {/* Existing Section */}
-        <section className="pt-10 relative z-10 max-w-screen-xl flex flex-col justify-center">
-          <header className="flex align-center ">
-            <div className="relative w-32 h-32 md:w-40 md:h-40 mr-0 md:mr-6 mb-4 md:mb-0 ">
+      <div className="relative w-full mt-[70px] mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col items-center justify-center bg-blue-500 from-blue-500">
+        <section className="pt-16 px-16 relative z-10 max-w-screen-xl w-full flex flex-col justify-center">
+          <header className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left">
+            <div className="relative w-32 h-32 md:w-40 md:h-40 mr-0 md:mr-6 mb-4 md:mb-0">
               <Image
                 src={icon || "/default-icon.png"}
                 alt={`${name} Logo`}
                 className="rounded-full"
-                width={300}
-                height={300}
+                width={160}
+                height={160}
                 loading="lazy"
               />
             </div>
-            <div className="flex flex-col justify-between align-center">
-              <h1 className="text-3xl text-white">{name}</h1>
-              <div>
-                <div className="Base-styled__ParameterBody mb-2">
-                  <span className="font-bold text-white">Сумма</span>
-                  <span
-                    data-test="product-item-base-amount"
-                    className="ml-2 text-white"
-                  >
-                    {amount || "N/A"}
-                  </span>
+            <div className="flex flex-col justify-between">
+              <h1 className="text-3xl text-white font-bold mb-4">{name}</h1>
+              <div className="space-y-2">
+                <div className="flex items-center">
+                  <span className="font-bold text-white">Сумма:</span>
+                  <span className="ml-2 text-white">{amount || "N/A"}</span>
                 </div>
-                <div className="Base-styled__ParameterBody mb-2">
-                  <span className="font-bold text-white">Срок</span>
-                  <span
-                    data-test="product-item-base-period"
-                    className="ml-2 text-white"
-                  >
-                    {term || "N/A"}
-                  </span>
+                <div className="flex items-center">
+                  <span className="font-bold text-white">Срок:</span>
+                  <span className="ml-2 text-white">{term || "N/A"}</span>
                 </div>
-                <div className="Base-styled__ParameterBody mb-2">
-                  <span className="font-bold text-white">Ставка</span>
-                  <span
-                    data-test="product-item-base-rate"
-                    className="ml-2 text-white"
-                  >
-                    {rate || "N/A"}
-                  </span>
+                <div className="flex items-center">
+                  <span className="font-bold text-white">Ставка:</span>
+                  <span className="ml-2 text-white">{rate || "N/A"}</span>
                 </div>
               </div>
             </div>
           </header>
-          <div className="flex justify-center items-center height-fit-content">
-            <div className="flex flex-col items-center justify-center p-6 text-center gap-[80px]">
-              <h2 className="text-xl sm:text-3xl font-semibold text-gray-800 mb-4 text-white">
-                Получите кредит в ФортеБанке в Казахстане.
+          <div className="flex flex-col md:flex-row items-center justify-between pb-12">
+            <div className="flex flex-col items-center md:items-start text-center md:text-left p-6">
+              <h2 className="text-xl sm:text-3xl font-semibold text-white mb-4">
+                Получите кредит в {name} в Казахстане.
               </h2>
               <ButtonSecondary>Подать заявку</ButtonSecondary>
             </div>
-            <Image
-              src={"/assets/Forcompany.svg"}
-              alt={`logo`}
-              className="rounded-full"
-              width={500}
-              height={500}
-              loading="lazy"
-            />
+            <div className="hidden md:block">
+              <Image
+                src="/assets/Forcompany.svg"
+                alt="Company Illustration"
+                width={500}
+                height={500}
+                loading="lazy"
+              />
+            </div>
           </div>
         </section>
         <svg
@@ -153,69 +137,90 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
         >
           <path
             fill="white"
-            fill-opacity="1"
+            fillOpacity="1"
             d="M0,160L1440,288L1440,320L0,320Z"
           ></path>
         </svg>
       </div>
-      {/* New Section for Additional Details */}
-      <section className="relative max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col ">
+
+      {/* Additional Details Section */}
+      <section className="relative max-w-screen-xl mb-6 sm:mt-6 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col">
         <div className="bg-white p-6 rounded-lg shadow-lg mb-6">
-          <h2 className="text-2xl font-semibold text-gray-800 mb-4">
+          <h2 className="text-2xl font-semibold text-gray-800 mb-6">
             Дополнительная информация
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h3 className="text-lg font-bold text-gray-700">
+              <h3 className="text-lg font-bold text-gray-700 mb-4">
                 Контактная информация
               </h3>
-              <p className="text-gray-600">
-                Телефон: {organization_info?.phone || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Адрес: {organization_info?.address || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Вебсайт: {organization_info?.website || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Лицензия: {organization_info?.license || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                БИН: {organization_info?.BIN || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Директор: {organization_info?.director || "N/A"}
-              </p>
+              <div className="space-y-2">
+                <p className="text-gray-600">
+                  <span className="font-bold">Телефон:</span>{" "}
+                  {organization_info?.phone || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Адрес:</span>{" "}
+                  {organization_info?.address || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Вебсайт:</span>{" "}
+                  {organization_info?.website || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Лицензия:</span>{" "}
+                  {organization_info?.license || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">БИН:</span>{" "}
+                  {organization_info?.BIN || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Директор:</span>{" "}
+                  {organization_info?.director || "N/A"}
+                </p>
+              </div>
             </div>
             <div>
-              <h3 className="text-lg font-bold text-gray-700">Условия</h3>
-              <p className="text-gray-600">
-                Возраст: {conditions?.age || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Регистрация: {conditions?.registration?.join(", ") || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Цель: {conditions?.purpose?.join(", ") || "N/A"}
-              </p>
-              <p className="text-gray-600">
-                Категории: {conditions?.categories?.join(", ") || "N/A"}
-              </p>
+              <h3 className="text-lg font-bold text-gray-700 mb-4">Условия</h3>
+              <div className="space-y-2">
+                <p className="text-gray-600">
+                  <span className="font-bold">Возраст:</span>{" "}
+                  {conditions?.age || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Регистрация:</span>{" "}
+                  {conditions?.registration?.join(", ") || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Цель:</span>{" "}
+                  {conditions?.purpose?.join(", ") || "N/A"}
+                </p>
+                <p className="text-gray-600">
+                  <span className="font-bold">Категории:</span>{" "}
+                  {conditions?.categories?.join(", ") || "N/A"}
+                </p>
+              </div>
             </div>
           </div>
-          <div className="mt-4">
-            <h3 className="text-lg font-bold text-gray-700">Преимущества</h3>
-            <ul className="list-disc list-inside text-gray-600">
-              {advantages?.map((advantage, index) => (
-                <li key={index}>{advantage}</li>
-              ))}
-            </ul>
-          </div>
-          <div className="mt-4">
-            <h3 className="text-lg font-bold text-gray-700">Описание</h3>
-            <p className="text-gray-600">{description || "N/A"}</p>
-          </div>
+          {advantages && advantages.length > 0 && (
+            <div className="mt-6">
+              <h3 className="text-lg font-bold text-gray-700 mb-4">
+                Преимущества
+              </h3>
+              <ul className="list-disc list-inside text-gray-600">
+                {advantages.map((advantage, index) => (
+                  <li key={index}>{advantage}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {description && (
+            <div className="mt-6">
+              <h3 className="text-lg font-bold text-gray-700 mb-4">Описание</h3>
+              <p className="text-gray-600">{description}</p>
+            </div>
+          )}
         </div>
       </section>
     </>

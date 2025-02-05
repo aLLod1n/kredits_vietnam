@@ -23,7 +23,12 @@ const About = () => {
                 </p>
               </div>
               <div className="flex flex-wrap gap-6 sm:gap-10 text-base sm:text-lg text-gray-700 mb-8">
-                <div className="flex items-center space-x-2 cursor-pointer">
+                <a
+                  href="https://www.facebook.com/zaimyinfokz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 cursor-pointer"
+                >
                   <Image
                     src="/assets/fb.jpg"
                     alt="Facebook"
@@ -32,8 +37,13 @@ const About = () => {
                     className="rounded-full"
                     loading="lazy"
                   />
-                </div>
-                <div className="flex items-center space-x-2 cursor-pointer">
+                </a>
+                <a
+                  href="https://t.me/zaimyinfokz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 cursor-pointer"
+                >
                   <Image
                     src="/assets/tl.jpg"
                     alt="Telegram"
@@ -42,8 +52,13 @@ const About = () => {
                     className="rounded-full"
                     loading="lazy"
                   />
-                </div>
-                <div className="flex items-center space-x-2 cursor-pointer">
+                </a>
+                <a
+                  href="https://vk.com/zaimyinfo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 cursor-pointer"
+                >
                   <Image
                     src="/assets/vk.jpg"
                     alt="VK"
@@ -52,7 +67,7 @@ const About = () => {
                     className="rounded-full"
                     loading="lazy"
                   />
-                </div>
+                </a>
               </div>
             </div>
 

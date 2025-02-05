@@ -27,39 +27,51 @@ const Contact = () => {
                 <button className="bg-blue-500 text-white px-4 py-2 sm:px-6 sm:py-3 rounded-lg shadow-lg hover:bg-orange-500 transition duration-300">
                   Отправить
                 </button>
-                <div className="flex items-center space-x-2 cursor-pointer">
+                <a
+                  href="https://www.facebook.com/zaimyinfokz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 cursor-pointer"
+                >
                   <Image
                     src="/assets/fb.jpg"
                     alt="Facebook"
-                    style={{ objectFit: "cover" }}
                     width={50}
                     height={50}
                     className="rounded-full"
                     loading="lazy"
                   />
-                </div>
-                <div className="flex items-center space-x-2 cursor-pointer">
+                </a>
+                <a
+                  href="https://t.me/zaimyinfokz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 cursor-pointer"
+                >
                   <Image
                     src="/assets/tl.jpg"
                     alt="Telegram"
-                    style={{ objectFit: "cover" }}
                     width={50}
                     height={50}
                     className="rounded-full"
                     loading="lazy"
                   />
-                </div>
-                <div className="flex items-center space-x-2 cursor-pointer">
+                </a>
+                <a
+                  href="https://vk.com/zaimyinfo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 cursor-pointer"
+                >
                   <Image
                     src="/assets/vk.jpg"
                     alt="VK"
-                    style={{ objectFit: "cover" }}
                     width={50}
                     height={50}
                     className="rounded-full"
                     loading="lazy"
                   />
-                </div>
+                </a>
               </div>
             </div>
 

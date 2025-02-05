@@ -37,7 +37,7 @@ const Page: FC = () => {
         description="Сравните все займы и микрокредиты в одном месте."
       />
       <Credits
-        moreButton={false}
+        moreButton={true}
         filter={true}
         banks={microcredits}
         title="Лучшие Условия для Быстрых Займов"
