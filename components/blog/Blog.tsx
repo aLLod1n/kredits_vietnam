@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { blogs } from "../../data/blogs";
+// import { blogs } from "../../data/blogs";
 import { useFade } from "@/hooks/useFade";
 
 const Blog = () => {
@@ -35,7 +35,7 @@ const Blog = () => {
         </div>
       </div>
 
-      <div
+      {/* <div
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12"
         style={{ display: "none" }}
       >
@@ -70,7 +70,7 @@ const Blog = () => {
             </Link>
           </article>
         ))}
-      </div>
+      </div> */}
     </div>
   );
 };

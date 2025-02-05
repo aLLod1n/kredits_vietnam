@@ -61,6 +61,11 @@ const Header = () => {
         setShowHeader(true);
       }
 
+      if (mobileMenuOpen && currentScrollY > lastScrollY) {
+        setMobileMenuOpen(false);
+        setDropdownVisibleMobile(false);
+      }
+
       setLastScrollY(currentScrollY);
     };
 
@@ -69,7 +74,7 @@ const Header = () => {
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
-  }, [lastScrollY]);
+  }, [lastScrollY, mobileMenuOpen]);
 
   useEffect(() => {
     const handleResize = () => {

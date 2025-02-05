@@ -53,11 +53,14 @@ export const viewport: Viewport = {
 
 export default function RootLayout({
   children,
+  params,
 }: Readonly<{
   children: React.ReactNode;
+  params: { slug: string };
 }>) {
+  const canonicalUrl = `https://zaimyinfo.kz/zaimy-online/${params.slug}`;
   return (
-    <html lang="en">
+    <html lang="ru">
       <head>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-K5RYP2WGQX"
@@ -76,6 +79,8 @@ export default function RootLayout({
           name="google-site-verification"
           content="2g2NxBF1fsEjxfB8GYCu9jGp-5sXNWQoYJTxHi-EeRY"
         />
+        <meta name="yandex-verification" content="17cc8b80c07cf28c" />
+        <link rel="canonical" href={canonicalUrl} />
       </head>
       <body className={roboto.className}>
         <ReduxProvider>

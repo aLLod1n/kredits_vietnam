@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import ButtonSecondary from "../button/ButtonSecondary";
 import Link from "next/link";
 
 interface OrganizationInfo {
@@ -30,10 +31,9 @@ interface Details {
   repayment?: string;
   GESV?: string;
   advantages?: string[];
-  promotion?: string; // NeoCredit has "promotion"
+  promotion?: string;
   organization_info?: OrganizationInfo;
   updated_at?: string;
-  // Bank-specific fields
   description?: string;
   payment_methods?: string[];
   repayment_methods?: string[];
@@ -71,7 +71,6 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
     promotion,
     organization_info,
     updated_at,
-    // Bank-specific fields
     description,
     payment_methods,
     repayment_methods,
@@ -82,248 +81,144 @@ const CompanyProfile: React.FC<CompanyProfileProps> = ({ company }) => {
   } = details;
 
   return (
-    <div className="container mx-auto px-4 pt-20 pb-8 sm:pt-28 sm:pb-16">
-      {/* Header Section */}
-      <header className="text-center mb-8">
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-800">
-          {name}
-        </h1>
-
-        {organization && (
-          <p className="mt-1 text-gray-600 text-sm sm:text-base">
-            <strong>Организация:</strong> {organization}
-          </p>
-        )}
-
-        {rating && rating.trim() !== "" && (
-          <div className="flex justify-center items-center mt-2">
-            <span className="text-yellow-500 text-lg md:text-xl">⭐</span>
-            <span className="ml-2 text-gray-700">{rating}</span>
-          </div>
-        )}
-      </header>
-
-      {/* Main Card */}
-      <div className="bg-white shadow-lg rounded-lg overflow-hidden">
-        {/* Top: Logo + Product */}
-        <div className="flex flex-col md:flex-row items-center p-6 border-b border-gray-200">
-          {/* Logo */}
-          <div className="relative w-32 h-32 md:w-40 md:h-40 mr-0 md:mr-6 mb-4 md:mb-0">
+    <>
+      <div className="relative w-full mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col bg-blue-500 items-center justify-center">
+        {/* Existing Section */}
+        <section className="pt-10 relative z-10 max-w-screen-xl flex flex-col justify-center">
+          <header className="flex align-center ">
+            <div className="relative w-32 h-32 md:w-40 md:h-40 mr-0 md:mr-6 mb-4 md:mb-0 ">
+              <Image
+                src={icon || "/default-icon.png"}
+                alt={`${name} Logo`}
+                className="rounded-full"
+                width={300}
+                height={300}
+                loading="lazy"
+              />
+            </div>
+            <div className="flex flex-col justify-between align-center">
+              <h1 className="text-3xl text-white">{name}</h1>
+              <div>
+                <div className="Base-styled__ParameterBody mb-2">
+                  <span className="font-bold text-white">Сумма</span>
+                  <span
+                    data-test="product-item-base-amount"
+                    className="ml-2 text-white"
+                  >
+                    {amount || "N/A"}
+                  </span>
+                </div>
+                <div className="Base-styled__ParameterBody mb-2">
+                  <span className="font-bold text-white">Срок</span>
+                  <span
+                    data-test="product-item-base-period"
+                    className="ml-2 text-white"
+                  >
+                    {term || "N/A"}
+                  </span>
+                </div>
+                <div className="Base-styled__ParameterBody mb-2">
+                  <span className="font-bold text-white">Ставка</span>
+                  <span
+                    data-test="product-item-base-rate"
+                    className="ml-2 text-white"
+                  >
+                    {rate || "N/A"}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </header>
+          <div className="flex justify-center items-center height-fit-content">
+            <div className="flex flex-col items-center justify-center p-6 text-center gap-[80px]">
+              <h2 className="text-xl sm:text-3xl font-semibold text-gray-800 mb-4 text-white">
+                Получите кредит в ФортеБанке в Казахстане.
+              </h2>
+              <ButtonSecondary>Подать заявку</ButtonSecondary>
+            </div>
             <Image
-              src={icon || "/default-icon.png"}
-              alt={`${name} Logo`}
-              fill
-              className="object-contain rounded-full"
+              src={"/assets/Forcompany.svg"}
+              alt={`logo`}
+              className="rounded-full"
+              width={500}
+              height={500}
               loading="lazy"
             />
           </div>
-
-          {product && (
-            <h2 className="text-xl sm:text-2xl font-semibold text-gray-800 text-center md:text-left">
-              {product}
-            </h2>
-          )}
-        </div>
-
-        {/* Details Section */}
-        <div className="p-6 space-y-6">
-          {/* Common Details */}
-          <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {amount && (
-              <div className="bg-gray-100 p-4 rounded-lg">
-                <h3 className="text-sm font-semibold text-gray-700">
-                  Сумма займа
-                </h3>
-                <p className="text-gray-800">{amount}</p>
-              </div>
-            )}
-            {term && (
-              <div className="bg-gray-100 p-4 rounded-lg">
-                <h3 className="text-sm font-semibold text-gray-700">Срок</h3>
-                <p className="text-gray-800">{term}</p>
-              </div>
-            )}
-            {rate && (
-              <div className="bg-gray-100 p-4 rounded-lg">
-                <h3 className="text-sm font-semibold text-gray-700">Ставка</h3>
-                <p className="text-gray-800">{rate}</p>
-              </div>
-            )}
-            {repayment && (
-              <div className="bg-gray-100 p-4 rounded-lg">
-                <h3 className="text-sm font-semibold text-gray-700">
-                  Погашение
-                </h3>
-                <p className="text-gray-800">{repayment}</p>
-              </div>
-            )}
-            {GESV && (
-              <div className="bg-gray-100 p-4 rounded-lg">
-                <h3 className="text-sm font-semibold text-gray-700">ГЭСВ</h3>
-                <p className="text-gray-800">{GESV}</p>
-              </div>
-            )}
-            {promotion && (
-              <div className="bg-gray-100 p-4 rounded-lg sm:col-span-2 lg:col-span-3">
-                <h3 className="text-sm font-semibold text-gray-700">
-                  Акция / Промо
-                </h3>
-                <p className="text-gray-800">{promotion}</p>
-              </div>
-            )}
-          </section>
-
-          {/* Bank-Specific Details */}
-          {type === "bank" && (
-            <section className="space-y-6">
-              {description && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Описание
-                  </h3>
-                  <p className="text-gray-800">{description}</p>
-                </div>
-              )}
-
-              {payment_methods && payment_methods.length > 0 && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Методы оплаты
-                  </h3>
-                  <p className="text-gray-800">{payment_methods.join(", ")}</p>
-                </div>
-              )}
-
-              {repayment_methods && repayment_methods.length > 0 && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Методы погашения
-                  </h3>
-                  <p className="text-gray-800">
-                    {repayment_methods.join(", ")}
-                  </p>
-                </div>
-              )}
-
-              {payment_types && payment_types.length > 0 && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Типы платежей
-                  </h3>
-                  <p className="text-gray-800">{payment_types.join(", ")}</p>
-                </div>
-              )}
-
-              {conditions && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Условия
-                  </h3>
-                  <p className="text-gray-800">
-                    {Object.entries(conditions)
-                      .map(([key, value]) =>
-                        Array.isArray(value)
-                          ? `${key}: ${value.join(", ")}`
-                          : `${key}: ${value}`
-                      )
-                      .join("; ")}
-                  </p>
-                </div>
-              )}
-
-              {documents && documents.length > 0 && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Необходимые документы
-                  </h3>
-                  <p className="text-gray-800">{documents.join(", ")}</p>
-                </div>
-              )}
-
-              {early_repayment && early_repayment.description && (
-                <div className="bg-gray-100 p-4 rounded-lg">
-                  <h3 className="text-sm font-semibold text-gray-700">
-                    Досрочное погашение
-                  </h3>
-                  <p className="text-gray-800">{early_repayment.description}</p>
-                </div>
-              )}
-            </section>
-          )}
-
-          {/* Advantages Section */}
-          {advantages && advantages.length > 0 && (
-            <section>
-              <h3 className="text-xl font-semibold text-gray-800 mb-4">
-                Преимущества
-              </h3>
-              <ul className="list-disc list-inside space-y-2 text-gray-700">
-                {advantages.map((adv, idx) => (
-                  <li key={idx}>{adv}</li>
-                ))}
-              </ul>
-            </section>
-          )}
-
-          {/* Organization Info Section */}
-          {organization_info && (
-            <section>
-              <h3 className="text-xl font-semibold text-gray-800 mb-4">
+        </section>
+        <svg
+          className="absolute bottom-0 left-0 w-full"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1440 300"
+        >
+          <path
+            fill="white"
+            fill-opacity="1"
+            d="M0,160L1440,288L1440,320L0,320Z"
+          ></path>
+        </svg>
+      </div>
+      {/* New Section for Additional Details */}
+      <section className="relative max-w-screen-xl mt-8 mb-6 sm:mt-14 sm:mb-14 px-4 sm:px-6 lg:px-16 mx-auto flex flex-col ">
+        <div className="bg-white p-6 rounded-lg shadow-lg mb-6">
+          <h2 className="text-2xl font-semibold text-gray-800 mb-4">
+            Дополнительная информация
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-gray-700">
                 Контактная информация
               </h3>
-              <ul className="list-disc list-inside space-y-2 text-gray-700">
-                {organization_info.phone && (
-                  <li>
-                    <strong>Телефон:</strong> {organization_info.phone}
-                  </li>
-                )}
-                {organization_info.address && (
-                  <li>
-                    <strong>Адрес:</strong> {organization_info.address}
-                  </li>
-                )}
-                {organization_info.website && (
-                  <li>
-                    <strong>Сайт:</strong>{" "}
-                    <Link
-                      href={organization_info.website}
-                      className="text-blue-600 hover:text-blue-800"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Visit Website"
-                    >
-                      {organization_info.website}
-                    </Link>
-                  </li>
-                )}
-                {organization_info.license && (
-                  <li>
-                    <strong>Лицензия:</strong> {organization_info.license}
-                  </li>
-                )}
-                {organization_info.BIN && (
-                  <li>
-                    <strong>БИН:</strong> {organization_info.BIN}
-                  </li>
-                )}
-                {organization_info.director && (
-                  <li>
-                    <strong>Директор:</strong> {organization_info.director}
-                  </li>
-                )}
-              </ul>
-            </section>
-          )}
-
-          {/* Updated At */}
-          {updated_at && (
-            <p className="text-sm text-gray-500 mt-4">
-              Последнее обновление: {updated_at}
-            </p>
-          )}
+              <p className="text-gray-600">
+                Телефон: {organization_info?.phone || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Адрес: {organization_info?.address || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Вебсайт: {organization_info?.website || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Лицензия: {organization_info?.license || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                БИН: {organization_info?.BIN || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Директор: {organization_info?.director || "N/A"}
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold text-gray-700">Условия</h3>
+              <p className="text-gray-600">
+                Возраст: {conditions?.age || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Регистрация: {conditions?.registration?.join(", ") || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Цель: {conditions?.purpose?.join(", ") || "N/A"}
+              </p>
+              <p className="text-gray-600">
+                Категории: {conditions?.categories?.join(", ") || "N/A"}
+              </p>
+            </div>
+          </div>
+          <div className="mt-4">
+            <h3 className="text-lg font-bold text-gray-700">Преимущества</h3>
+            <ul className="list-disc list-inside text-gray-600">
+              {advantages?.map((advantage, index) => (
+                <li key={index}>{advantage}</li>
+              ))}
+            </ul>
+          </div>
+          <div className="mt-4">
+            <h3 className="text-lg font-bold text-gray-700">Описание</h3>
+            <p className="text-gray-600">{description || "N/A"}</p>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </>
   );
 };
 

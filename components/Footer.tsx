@@ -15,23 +15,39 @@ const Footer = () => {
           </p>
           <div className="flex gap-6">
             {[
-              { src: "/assets/fb.jpg", alt: "Facebook" },
-              { src: "/assets/tl.jpg", alt: "Telegram" },
-              { src: "/assets/vk.jpg", alt: "VK" },
+              {
+                src: "/assets/fb.jpg",
+                alt: "Facebook",
+                href: "https://www.facebook.com/zaimyinfokz",
+              },
+              {
+                src: "/assets/tl.jpg",
+                alt: "Telegram",
+                href: "https://t.me/zaimyinfokz",
+              },
+              {
+                src: "/assets/vk.jpg",
+                alt: "VK",
+                href: "https://vk.com/zaimyinfo",
+              },
             ].map((icon, index) => (
-              <div
+              <Link
                 key={index}
-                className="cursor-pointer hover:opacity-80 transition"
+                href={icon.href}
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <Image
-                  src={icon.src}
-                  alt={icon.alt}
-                  width={40}
-                  height={40}
-                  className="rounded-full"
-                  loading="lazy"
-                />
-              </div>
+                <div className="cursor-pointer hover:opacity-80 transition">
+                  <Image
+                    src={icon.src}
+                    alt={icon.alt}
+                    width={40}
+                    height={40}
+                    className="rounded-full"
+                    loading="lazy"
+                  />
+                </div>
+              </Link>
             ))}
           </div>
           <p className="mt-4 text-gray-300 text-sm sm:text-base">

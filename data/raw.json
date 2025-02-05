@@ -1,0 +1,1023 @@
+[
+  {
+    "name": "CreditBar",
+    "legal_info": {
+      "brand": "ТОО «МФО «CreditBar (КредитБар)»",
+      "license": "01.23.0001.M от 20.03.2023",
+      "BIN": "нет инфо",
+      "legal_address": "г. Астана, район «Есиль», улица Дінмұхамед Қонаев, здание № 12/1, Встроенное помещение 27"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 300000 ₸",
+        "term": "от 5 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 300000 ₸",
+        "term": "от 5 до 365 дней",
+        "interest_rate": "1.5 %",
+        "GESV": "547.5 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 75 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "На банковскую карту, банковский счет",
+      "issuance_time": "1 мин",
+      "required_documents": ["Удостоверение личности"]
+    },
+    "contact_info": {
+      "phone": "+7 (771) 933 33 33",
+      "email": "info@creditbar.kz",
+      "support_working_hours": "Пн-Вс / 9.00-21.00",
+      "website": "creditbar.kz",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "Finlite",
+    "legal_info": {
+      "brand": "ТОО «Development Way»",
+      "BIN": "240240032737",
+      "legal_address": "г.Алматы, Бостандыкский район, Бульвар Бухар Жырау, дом 26/1",
+      "director": "АЛИМБЕКОВА ГАЛИЯ НУРГАЛИЕВНА"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "1 %",
+        "GESV": "365 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 60 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт", "банковская карта", "мобильный телефон"]
+    },
+    "contact_info": {
+      "phone": "+77273133637",
+      "email": "support@finlite.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "finlite.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "ExCash",
+    "legal_info": {
+      "brand": "ТОО «Development Way»",
+      "BIN": "240240032737",
+      "legal_address": "Алматы, Бостандыкский район, бульвар Бухар Жырау, дом 26/1, почтовый индекс 050021",
+      "director": "Алимбекова Галия Нургалиевна"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 1000 до 500000 ₸",
+        "term": "от 1 до 180 дней",
+        "interest_rate": "0.1 %",
+        "GESV": "36.5 %"
+      },
+      "second_loan": {
+        "amount": "от 1000 до 500000 ₸",
+        "term": "от 1 до 180 дней",
+        "interest_rate": "0.1 %",
+        "GESV": "36.5 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 60 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту, счет в банке",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт", "ИИН", "телефон"]
+    },
+    "contact_info": {
+      "phone": "+77273133637",
+      "email": "support@excash.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "excash.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "ExpressLoans",
+    "legal_info": {
+      "brand": "ТОО «Khan Corp»",
+      "BIN": "240740017454",
+      "legal_address": "Казахстан, город Алматы, ул. Ауэзова, дом 14А, 5-й этаж, почтовый индекс 050026",
+      "director": "ИБРАИМОВА АЙГЕРИМ МАКСАТОВНА"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 1000 до 500000 ₸",
+        "term": "от 1 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 1000 до 500000 ₸",
+        "term": "от 1 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 60 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "На карту, счет в банке",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт", "банковская карта"]
+    },
+    "contact_info": {
+      "phone": "+7 727 313 36 37",
+      "email": "support@expressloans.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "expressloans.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "GoZaym",
+    "legal_info": {
+      "brand": "ТОО \"Giper soft\"",
+      "license": "№ 02.21.0010.M",
+      "BIN": "200340016315",
+      "legal_address": "Республика Казахстан, г. Алматы, Медеуский р-н, 050000, Микрорайон Самал-1, дом 28"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 3 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 3 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "Банковская карта МИР, VISA, MasterCard",
+      "issuance_time": "от 3х до 15 мин",
+      "required_documents": [
+        "Возраст от 18 лет",
+        "Любая кредитная история",
+        "Указание в анкете только достоверных данных"
+      ]
+    },
+    "contact_info": {
+      "phone": "+7 (717) 276-05-61",
+      "email": "info@gozaym.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "gozaym.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "SoZaym",
+    "legal_info": {
+      "brand": "ТОО \"Giper soft\"",
+      "license": "№ 02.21.0010.M",
+      "BIN": "200340016315",
+      "legal_address": "Казахстан, г. Алматы, 050000, Медеуский р-н, Микрорайон Самал-1, дом 28"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 50000 ₸",
+        "term": "от 3 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 50000 ₸",
+        "term": "от 3 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "Банковские карты МИР, VISA, MasterCard",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт", "Телефон", "Банковская карта или счет"]
+    },
+    "contact_info": {
+      "phone": "+7 (717) 276-05-61",
+      "email": "info@soszaim.kz",
+      "support_working_hours": "24/7",
+      "website": "soszaim.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Fincash",
+    "legal_info": {
+      "brand": "ТОО «Development Way»",
+      "BIN": "240240032737",
+      "legal_address": "Казахстан, г. Алматы, Бостандыкский район, бульвар Бухар Жырау, дом 26/1, 050021",
+      "director": ""
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 500000 ₸",
+        "term": "от 5 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 500000 ₸",
+        "term": "от 5 до 365 дней",
+        "interest_rate": "0.8 %",
+        "GESV": "292 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 75 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту, счет в банке",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт или другое удостоверение личности"]
+    },
+    "contact_info": {
+      "phone": "+77273133637",
+      "email": "hello@fincash.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "fincash.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Mobilezaim",
+    "legal_info": {
+      "brand": "ТДО \"GranIT co\"",
+      "BIN": "221140025204",
+      "legal_address": "Казахстан, город Алматы, Медеуский район, улица Чаплина, дом 71/66, почтовый индекс 050000",
+      "director": "Босый Валентин Геннадьевич"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "На карту",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт", "карта", "телефон с выходом в интернет"]
+    },
+    "contact_info": {
+      "phone": "+77172760561",
+      "email": "info@mobilezaim.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "mobilezaim.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Lemonza",
+    "legal_info": {
+      "brand": "ТОО «Лемонза»",
+      "BIN": "220440016678",
+      "legal_address": "г.Астана, район Сарыарка, улица Бейбітшілік, здание 14",
+      "director": "ВАРШАВСКИЙ АНТОН МИХАЙЛОВИЧ"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 150000 ₸",
+        "term": "от 14 до 1800 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 150000 ₸",
+        "term": "от 14 до 1800 дней",
+        "interest_rate": "0.8 %",
+        "GESV": "292 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 65 лет",
+      "decision_time": "5 мин",
+      "ways_of_receiving": "На карту",
+      "issuance_time": "20 мин",
+      "required_documents": [
+        "Паспорт гражданина Казахстана",
+        "банковская карта"
+      ]
+    },
+    "contact_info": {
+      "phone": "+7 (775) 879 24 83",
+      "email": "info@lemonza.kz",
+      "support_working_hours": "Круглосуточно",
+      "website": "lemonza.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "CashOff",
+    "legal_info": {
+      "brand": "ТОО «CashOff»",
+      "BIN": "210440026010",
+      "legal_address": "Казахстан, г.Алматы, проспект Нұрсұлтан Назарбаев, дом 113/55, н.п. 40",
+      "director": "Белов Дмитрий Александрович"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.1 %",
+        "GESV": "36.5 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 65 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту, счет",
+      "issuance_time": "15 мин",
+      "required_documents": ["Удостоверение личности", "интернет"]
+    },
+    "contact_info": {
+      "phone": "+77273122823",
+      "email": "hello@cashoff.pro",
+      "support_working_hours": "24/7",
+      "website": "cashoff.pro",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "TakeMoney",
+    "legal_info": {
+      "brand": "ТОО \"Перфрманс\"",
+      "BIN": "210440026010",
+      "legal_address": "Казахстан, 050010, г. Алматы, пр. Нурсултан Назарбаев 113/55, н.п. 40"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 350000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 350000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "1 %",
+        "GESV": "365 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 60 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту, банковский счет",
+      "issuance_time": "20 мин",
+      "required_documents": ["Удостоверение личности", "выход в интернет"]
+    },
+    "contact_info": {
+      "phone": "+77273122823",
+      "email": "hello@takemoney.kz",
+      "support_working_hours": "Пн-Вс: 9.00-18.00",
+      "website": "takemoney.kz",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "EasyCash",
+    "legal_info": {
+      "brand": "ТОО Перфоманс КЗ",
+      "BIN": "210440026010",
+      "legal_address": "050000, г. Алматы, проспект Нурсултан Назарбаев, дом 113/55, н.п. 40",
+      "director": "Белов Дмитрий Александрович"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 500000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "2 %",
+        "GESV": "730 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "20 мин",
+      "ways_of_receiving": "На карту, банковский счет",
+      "issuance_time": "5 мин",
+      "required_documents": ["гражданство Казахстана", "банковская карта"]
+    },
+    "contact_info": {
+      "phone": "+7 (727) 312-28-23",
+      "email": "hello@easycash.kz",
+      "support_working_hours": "24/7",
+      "website": "easycash.kz",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "Finpug",
+    "legal_info": {
+      "brand": "ТОО «Финпаг КЗ»",
+      "BIN": "1303493484621",
+      "legal_address": "Республика Казахстан, г. Алматы, пр.Аль-Фараби, д.19",
+      "director": "Нет инфо"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 200000 ₸",
+        "term": "от 5 до 365 дней",
+        "interest_rate": "0.1 %",
+        "GESV": "36.5 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 300000 ₸",
+        "term": "от 5 до 365 дней",
+        "interest_rate": "0.8 %",
+        "GESV": "292 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 21 до 65 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "на карту",
+      "issuance_time": "10 мин",
+      "required_documents": ["Паспорт", "мобильный телефон", "банковская карта"]
+    },
+    "contact_info": {
+      "phone": "",
+      "email": "affiliate@livornica.com",
+      "support_working_hours": "Нет информации",
+      "website": "finpug.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Finloo",
+    "legal_info": {
+      "brand": "ИП Антон Олефир",
+      "legal_address": "Украина, 03056, Киев, Борщаговская, 144",
+      "director": "Антон Олефир"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 350000 ₸",
+        "term": "от 3 до 30 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 350000 ₸",
+        "term": "от 3 до 30 дней",
+        "interest_rate": "1 %",
+        "GESV": "365 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "На карту, счет в банке",
+      "issuance_time": "15 мин",
+      "required_documents": ["Удостоверение личности", "телефон"]
+    },
+    "contact_info": {
+      "phone": "-",
+      "email": "info@finloo.kz",
+      "support_working_hours": "24/7",
+      "messengers_and_socials": [
+        {
+          "platform": "Telegram",
+          "link": "https://t.me/finloo_office",
+          "icon": "telegram.svg"
+        }
+      ],
+      "website": "finloo.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Daikredit",
+    "legal_info": {
+      "brand": "нет данных",
+      "legal_address": ""
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 200000 ₸",
+        "term": "от 3 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 200000 ₸",
+        "term": "от 3 до 365 дней",
+        "interest_rate": "2 %",
+        "GESV": "730 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 75 лет",
+      "decision_time": "10-30 мин",
+      "ways_of_receiving": "на карту, счет в банке",
+      "issuance_time": "10 мин",
+      "required_documents": ["Паспорт или ИНН", "телефон"]
+    },
+    "contact_info": {
+      "phone": "нет",
+      "email": "info@daikredit.kz",
+      "support_working_hours": "Круглосуточно 24/7",
+      "website": "www.daikredit.kz",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "Crezu",
+    "legal_info": {
+      "brand": "ТОО «Crezu» (Крезу)",
+      "BIN": "191140013143",
+      "license": "",
+      "legal_address": "Казахстан, 050000, г. Алматы, Алмалинский район, улица Макатаева, дом 127Б",
+      "director": "ГРАЧЁВ ДМИТРИЙ ВЛАДИМИРОВИЧ"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 172000 ₸",
+        "term": "от 90 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 172000 ₸",
+        "term": "от 90 до 365 дней",
+        "interest_rate": "1 %",
+        "GESV": "365 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту, счет в банке",
+      "issuance_time": "15 мин",
+      "required_documents": [
+        "Паспорт",
+        "номер телефона",
+        "банковская карта или счет"
+      ]
+    },
+    "contact_info": {
+      "phone": "нет инфо",
+      "email": "",
+      "support_working_hours": "Неизвестно",
+      "website": "tengeplus.kz",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Crezu",
+    "legal_info": {
+      "brand": "ТОО «Crezu»",
+      "BIN": "191140013143",
+      "license": "Нет",
+      "legal_address": "Казахстан, город Алматы, Алмалинский район, улица Макатаева, дом 127Б, 050000",
+      "director": "Грачев Дмитрий Владимирович"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 200000 ₸",
+        "term": "от 1 до 90 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 200000 ₸",
+        "term": "от 1 до 90 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 65 лет",
+      "decision_time": "4 мин",
+      "ways_of_receiving": "На банковскую карту",
+      "issuance_time": "Круглосуточно",
+      "required_documents": ["Удостоверение личности или паспорт"]
+    },
+    "contact_info": {
+      "phone": "Нет",
+      "email": "crezu@crezu.com",
+      "support_working_hours": "Круглосуточно",
+      "website": "https://crezu.kz/",
+      "offline_offices": "Нет"
+    }
+  },
+  {
+    "name": "Performance KZ",
+    "legal_info": {
+      "brand": "ТОО \"ПЕРФОМАНС КЗ\"",
+      "BIN": "210440026010",
+      "license": "Эта кампания является брокером",
+      "legal_address": "Адрес - Республика Казахстан, город Алматы, Медеуский район, Проспект Достык, здание 38, почтовый индекс 050010",
+      "director": "Белов Дмитрий Александрович"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 350000 ₸",
+        "term": "от 5 до 180 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 350000 ₸",
+        "term": "от 5 до 180 дней",
+        "interest_rate": "2 %",
+        "GESV": "730 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "на карту, наличными",
+      "issuance_time": "10 мин",
+      "required_documents": ["паспорт"]
+    },
+    "contact_info": {
+      "phone": "+7 (727) 349-52-32",
+      "email": "hello@credithero.kz",
+      "support_working_hours": "неизвестно",
+      "website": "https://credithero.kz/",
+      "offline_offices": ""
+    }
+  },
+  {
+    "name": "Anton Olefir",
+    "legal_info": {
+      "brand": "ИП Антон Олефир",
+      "legal_address": "Украина, г.Киев, ул.Борщаговская д.144",
+      "director": "Антон Олефир"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 10000 до 170000 ₸",
+        "term": "от 30 до 360 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 10000 до 170000 ₸",
+        "term": "от 30 до 360 дней",
+        "interest_rate": "2 %",
+        "GESV": "730 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 20 до 65 лет",
+      "decision_time": "20 мин",
+      "ways_of_receiving": "на карту, счет в банке",
+      "issuance_time": "10 мин",
+      "required_documents": [
+        "Телефон с выходом в интернет",
+        "банковская карта",
+        "документ удостоверяющий личность"
+      ]
+    },
+    "contact_info": {
+      "phone": "нет",
+      "email": "info@finapps.com",
+      "support_working_hours": "Круглосуточно",
+      "website": "finapps.kz",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "Credy",
+    "legal_info": {
+      "brand": "Credy (регистрация в Эстонии)",
+      "legal_address": "Tornimäe 2, 15010 Tallinn, Estonia"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 200000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.01 %",
+        "GESV": "3.65 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 200000 ₸",
+        "term": "от 1 до 365 дней",
+        "interest_rate": "0.1 %",
+        "GESV": "36.5 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "15 мин",
+      "ways_of_receiving": "На карту, счет в банке",
+      "issuance_time": "15 мин",
+      "required_documents": ["Паспорт", "телефон с выходом в интернет"]
+    },
+    "contact_info": {
+      "phone": "-",
+      "email": "info@credy.com",
+      "support_working_hours": "24/7",
+      "website": "www.credy.kz",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "ПЕРФОМАНС КЗ",
+    "legal_info": {
+      "brand": "ТОО 'ПЕРФОМАНС КЗ'",
+      "license": "Эта кампания является брокером",
+      "BIN_code": "210440026010",
+      "legal_address": "Республика Казахстан, город Алматы, Медеуский район, Проспект Достык, здание 38, почтовый индекс 050010",
+      "CEO": "Белов Дмитрий Александрович"
+    },
+    "loan_info": {
+      "first_loan": {
+        "amount": "от 5000 до 350000 ₸",
+        "term": "от 5 до 180 дней",
+        "interest_rate": "2 %",
+        "GESV": "730 %"
+      },
+      "second_loan": {
+        "amount": "от 5000 до 350000 ₸",
+        "term": "от 5 до 180 дней",
+        "interest_rate": "2 %",
+        "GESV": "730 %"
+      }
+    },
+    "requirements_and_documents": {
+      "age": "от 18 до 70 лет",
+      "decision_time": "10 мин",
+      "ways_of_receiving": "на карту, наличными",
+      "issuance_time": "5 мин",
+      "required_documents": ["паспорт"]
+    },
+    "contact_info": {
+      "phone": "+7 (727) 349-52-32",
+      "email": "hello@cashradar.kz",
+      "support_working_hours": "неизвестно",
+      "website": "https://cashradar.kz/",
+      "offline_offices": "нет"
+    }
+  },
+  {
+    "name": "KrediStar",
+    "url": "https://vyborzayma.kz/loans/kreditstar/",
+    "logo": "https://vyborzayma.kz/wp-content/uploads/2023/04/ks200-170x170.jpg",
+    "loan_terms": {
+      "interest_rate": "0.01% per day (GЭСВ 0.12%)",
+      "loan_amount": "10,000 - 170,000 KZT",
+      "borrower_age": "18 - 75 years",
+      "approval_time": "15 minutes",
+      "loan_duration": "90 - 360 days"
+    },
+    "additional_information": {
+      "repayment_methods": ["Bank Account", "Card", "Online"],
+      "working_hours": "00:00 - 24:00",
+      "required_documents": "Passport"
+    },
+    "apply_link": "https://vyborzayma.kz/zaglushka/?url=aHR0cHM6Ly90cmsueHBsaW5rLmlvL2NsaWNrP3BpZD0zNjUmb2ZmZXJfaWQ9NjAz"
+  },
+  {
+    "name": "SOSCredit",
+    "url": "https://vyborzayma.kz/loans/soscredit/",
+    "logo": "https://vyborzayma.kz/wp-content/uploads/2023/02/soskz-170x170.png",
+    "loan_terms": {
+      "interest_rate": "0.79% per day",
+      "loan_amount": "10,000 - 170,000 KZT",
+      "borrower_age": "18 - 75 years",
+      "approval_time": "15 minutes",
+      "loan_duration": "90 - 365 days"
+    },
+    "additional_information": {
+      "repayment_methods": ["Bank Account", "Card", "Cash", "Online", "Office"],
+      "working_hours": "00:00 - 24:00"
+    },
+    "apply_link": "https://vyborzayma.kz/zaglushka/?url=aHR0cHM6Ly90cmsueHBsaW5rLmlvL2NsaWNrP3BpZD0zNjUmb2ZmZXJfaWQ9NDEy"
+  },
+  {
+    "name": "SOSO",
+    "url": "https://vyborzayma.kz/loans/soso/",
+    "logo": "https://vyborzayma.kz/wp-content/uploads/2023/02/soso-170x170.jpg",
+    "loan_terms": {
+      "interest_rate": "0.01% per day",
+      "loan_amount": "10,000 - 170,000 KZT",
+      "borrower_age": "18 - 75 years",
+      "approval_time": "5 minutes",
+      "loan_duration": "1 - 90 days"
+    },
+    "additional_information": {
+      "repayment_methods": ["Bank Account", "Card"],
+      "working_hours": "00:00 - 24:00"
+    },
+    "apply_link": "https://vyborzayma.kz/zaglushka/?url=aHR0cHM6Ly90cmsueHBsaW5rLmlvL2NsaWNrP3BpZD0zNjUmb2ZmZXJfaWQ9NDEz"
+  },
+  {
+    "name": "Creditnice KZ",
+    "url": "https://izaim.kz/loans/creditnice-kz/",
+    "logo": "https://izaim.kz/wp-content/uploads/2024/12/creditnice_kz.svg",
+    "loan_terms": {
+      "first_loan": {
+        "interest_rate": "0.01% per day",
+        "loan_amount": "1,000 - 500,000 KZT",
+        "loan_duration": "1 - 30 days",
+        "annual_percentage_rate": "3.65%"
+      },
+      "repeat_loan": {
+        "interest_rate": "0.01% per day",
+        "loan_amount": "1,000 - 500,000 KZT",
+        "loan_duration": "1 - 365 days",
+        "annual_percentage_rate": "3.65%"
+      }
+    },
+    "eligibility": {
+      "borrower_age": "18 - 70 years",
+      "approval_time": "15 minutes",
+      "disbursement_time": "10 minutes",
+      "required_documents": ["Passport", "Personal bank card"],
+      "employment_requirement": "Not required",
+      "credit_history": "Loans available for bad credit"
+    },
+    "repayment": {
+      "methods": [
+        "Card payment via personal account",
+        "Bank transfer",
+        "Kassa24"
+      ],
+      "early_repayment": "Available",
+      "loan_extension": "On request",
+      "overdue_penalty": "On request"
+    },
+    "contact_information": {
+      "legal_name": "ИП Бадашков Владимир Александрович",
+      "BIN_code": "850915301831",
+      "director": "Бадашков Владимир Александрович",
+      "legal_address": "обл. Алматинская, р-он Жамбылский, с. Узынагаш, 040600, Байдибек би, 6, 6",
+      "email": "creditnice@creditnice.kz",
+      "website": "https://creditnice.kz",
+      "customer_support_hours": "24/7",
+      "offline_branches": "No"
+    },
+    "apply_link": "https://doafftracking.tech/creditnice.kz/e809t/56016"
+  },
+  {
+    "name": "Cashport KZ",
+    "url": "https://izaim.kz/loans/cashport-kz/",
+    "logo": "https://izaim.kz/wp-content/uploads/2024/12/cashport.jpg",
+    "loan_terms": {
+      "first_loan": {
+        "interest_rate": "0.01% per day",
+        "loan_amount": "5,000 - 500,000 KZT",
+        "loan_duration": "1 - 180 days",
+        "annual_percentage_rate": "3.65%"
+      },
+      "repeat_loan": {
+        "interest_rate": "0.1% per day",
+        "loan_amount": "5,000 - 500,000 KZT",
+        "loan_duration": "1 - 180 days",
+        "annual_percentage_rate": "36.5%"
+      }
+    },
+    "eligibility": {
+      "borrower_age": "18 - 60 years",
+      "approval_time": "5 minutes",
+      "disbursement_time": "15 minutes",
+      "required_documents": [
+        "Kazakhstan Citizen Passport",
+        "IIN",
+        "Mobile phone",
+        "Personal bank card"
+      ],
+      "employment_requirement": "Not required",
+      "credit_history": "Loans available for bad credit"
+    },
+    "repayment": {
+      "methods": [
+        "Card payment via personal account",
+        "Bank transfer",
+        "Through terminal"
+      ],
+      "early_repayment": "Available",
+      "loan_extension": "Individual consideration",
+      "overdue_penalty": "Individual consideration"
+    },
+    "contact_information": {
+      "legal_name": "ТОО «Khan Corp»",
+      "BIN_code": "240740017454",
+      "director": "ИБРАИМОВА АЙГЕРИМ МАКСАТОВНА",
+      "registration_date": "16/07/2024",
+      "legal_address": "Казахстан, город Алматы, ул. Ауэзова, дом 14А, 5-й этаж, 050026",
+      "phone": "+7 727 313 36 37",
+      "email": "support@cashport.kz",
+      "website": "https://cashport.kz",
+      "customer_support_hours": "24/7",
+      "offline_branches": "No"
+    },
+    "apply_link": "https://doafftracking.tech/cashport.kz/e809t/56868"
+  },
+  {
+    "name": "Binixo",
+    "loan_terms": {
+      "loan_amount": "5,000 - 200,000 KZT",
+      "annual_percentage_rate": "From 3.65%",
+      "loan_duration": "1 - 365 days",
+      "special_offer": "0.01% interest for new customers"
+    },
+    "eligibility": {
+      "borrower_age": "18 - 65 years",
+      "approval_time": "15 minutes",
+      "collateral_required": "No",
+      "income_proof_required": "No"
+    },
+    "repayment": {
+      "methods": "Determined individually"
+    },
+    "disbursement": {
+      "methods": ["Bank card", "IBAN"]
+    },
+    "additional_features": [
+      "Personalized offers",
+      "Online agreement",
+      "Loan extension"
+    ],
+    "contact_information": {
+      "legal_entity": "Infinsacom KFT",
+      "license": "Not specified"
+    }
+  },
+  {
+    "name": "Finanso",
+    "loan_terms": {
+      "loan_amount": "10,000 - 200,000 KZT",
+      "annual_percentage_rate": "Up to 56%",
+      "loan_duration": "5 - 60 days",
+      "daily_interest_rate": "0.01%"
+    },
+    "eligibility": {
+      "borrower_age": "18 - 60 years",
+      "approval_time": "Within 15 minutes",
+      "collateral_required": "No",
+      "income_proof_required": "Yes"
+    },
+    "repayment": {
+      "methods": [
+        "From bank card",
+        "From bank account",
+        "Cash payment at MFO branches or partners",
+        "From e-wallet",
+        "Through terminals or bank cash desks"
+      ]
+    },
+    "disbursement": {
+      "methods": [
+        "To bank card",
+        "To bank account",
+        "Cash at MFO branches or partners",
+        "To e-wallet"
+      ]
+    },
+    "additional_features": [
+      "Online application",
+      "Early repayment",
+      "Partial repayment",
+      "Grace period",
+      "Loan extension option"
+    ],
+    "currency": "KZT"
+  }
+]

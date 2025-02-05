@@ -1,27 +1,27 @@
 "use client";
 
-import { useParams } from "next/navigation";
-import Image from "next/image";
-import { blogs } from "../../data/blogs";
-import { useFade } from "@/hooks/useFade";
+// import { useParams } from "next/navigation";
+// import Image from "next/image";
+// import { blogs } from "../../data/blogs";
+// import { useFade } from "@/hooks/useFade";
 
 const BlogPost = () => {
-  useFade({ direction: "up", options: [".fade-up"] });
-  const { slug } = useParams(); // Use `useParams` for app directory dynamic routing
+  // useFade({ direction: "up", options: [".fade-up"] });
+  // const { slug } = useParams(); // Use `useParams` for app directory dynamic routing
 
   // Find the blog data based on the slug
-  const blog = blogs.find((b) => b.link === slug);
+  // const blog = blogs.find((b) => b.link === slug);
 
-  if (!blog) {
-    return (
-      <div className="text-center mt-20 text-gray-600">
-        Blog post not found.
-      </div>
-    );
-  }
+  // if (!blog) {
+  //   return (
+  //     <div className="text-center mt-20 text-gray-600">
+  //       Blog post not found.
+  //     </div>
+  //   );
+  // }
 
   return (
-    <div className="max-w-screen-lg mt-32 px-8 xl:px-16 mx-auto fade-up">
+    <div className="max-w-screen-lg h-[300px] mt-32 px-8 xl:px-16 mx-auto fade-up">
       {/* <header className="mb-12">
         <h1 className="text-5xl font-extrabold text-gray-800 mb-4 leading-tight">
           {blog.title}
