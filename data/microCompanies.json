@@ -1,6 +1,1391 @@
 [
   {
     "Id": "1",
+    "type": "microcredit",
+    "slug": "credit-365",
+    "affiliate": "https://doafftracking.tech/credit365.kz_/r94vq/56854",
+    "organization": "ТОО «МФО «Credit365 Kazakhstan»",
+    "name": "Credit 365",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credit_365_c8b832449a.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "description": "Быстрое решение",
+      "amount": "20 000 – 300 000 ₸",
+      "term": "5 – 30 дн.",
+      "rate": "0,01 – 6,39%",
+      "GESV": "3,7 – 46%",
+      "repayment": "10 – 575 100 ₸",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "8 708 365-00-00",
+        "address": "г. Алматы, ул. Богенбай Батыра, д. 142",
+        "website": "https://credit365.kz/",
+        "license": "02.22.0008.М от 11.06.2024",
+        "BIN": "200940032913"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "2",
+    "type": "microcredit",
+    "slug": "acredit",
+    "affiliate": "https://doafftracking.tech/acredit.kz_/r94vq/56856",
+    "organization": "ТОО «Микрофинансовая организация «AUTO SIYLIQ FINANCE»",
+    "name": "ACredit",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Acredit_60fee11985.svg",
+    "rating": " 3,7",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "20 000 – 300 000 ₸",
+      "term": "5 – 30 дн.",
+      "rate": "от 0,01%",
+      "GESV": "3,7 – 46%",
+      "repayment": "от 10 ₸",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 700 888-55-88",
+        "address": "г. Алматы, ул. Кабдолова, д. 16",
+        "website": "https://acredit.kz/",
+        "license": "02.22.0008.М от 15.02.2024",
+        "BIN": "220240035629"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "3",
+    "type": "microcredit",
+    "slug": "creditplus",
+    "affiliate": "https://doafftracking.tech/creditplus.kz_/r94vq/56853",
+    "organization": "ТОО «МФО Kredit Seven Kazakhstan»",
+    "name": "Creditplus",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Plus_726fb1d6b2.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "20 000 – 300 000 ₸",
+      "term": "5 – 30 дн.",
+      "rate": "от 0,01%",
+      "GESV": "3,7 – 46%",
+      "repayment": "от 10 ₸",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 708 770-17-07",
+        "address": "160021, г. Шымкент, ул. Байдибек Би, д. 135",
+        "website": "https://creditplus.kz/",
+        "license": "02.21.0010.М от 05.03.2021",
+        "BIN": "200340016315"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "4",
+    "type": "microcredit",
+    "slug": "kengo",
+    "affiliate": "https://doafftracking.tech/kengo.kz/r94vq/56860",
+    "organization": "ТОО «МФО «Бизнес займ»",
+    "name": "KenGo.kz",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_1_821936cae7.svg",
+    "rating": "",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "15 000 – 300 000 ₸",
+      "term": "1 – 30 дн.",
+      "rate": "от 0,1%",
+      "GESV": "0,1 – 46%",
+      "repayment": "от 15 ₸",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 705 957 77 70",
+        "address": "050000, г. Алматы, Медеуский район, улица Тулебаева, дом 38/61",
+        "website": "https://kengo.kz/",
+        "license": "02.24.0010.М от 26.08.2024",
+        "BIN": "240640009707"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "5",
+    "type": "microcredit",
+    "slug": "onecredit",
+    "affiliate": "https://doafftracking.tech/onecredit.kz_/r94vq/56855",
+    "organization": "ТОО «Микрофинансовая организация «ONE CREDIT»",
+    "name": "OneCredit",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48h48_e8d5a74153.png",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "10 000 – 300 000 ₸",
+      "term": "5 – 30 дн.",
+      "rate": "от 0,01%",
+      "GESV": "3,7 – 46%",
+      "repayment": "от 5 ₸",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 700 888-58-58",
+        "address": "г. Алматы, ул. Богенбай Батыра, д. 142",
+        "website": "https://onecredit.kz/",
+        "license": "02.23.0011.M. от 08.06.2023",
+        "BIN": "220940025716"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "6",
+    "type": "microcredit",
+    "slug": "zaimer",
+    "organization": "ТОО «Микрофинансовая организация «Вивус»",
+    "name": "Vivus.kz",
+    "affiliate": "https://doafftracking.tech/vivus.kz/r94vq/55626",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Vivus_cc231bd335.svg",
+    "rating": "3.7",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "5 000 – 3 000 000 ₸",
+      "term": "5 – 1 080 дн.",
+      "rate": "0,01 – 0,09%",
+      "GESV": "3,72 – 46%",
+      "repayment": "3 – 2 916 000 ₸",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Крупная сумма",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "8 800 004-50-40",
+        "address": "г. Астана, ул. Сыганак, д. 45",
+        "website": "https://www.vivus.kz/",
+        "license": "01.22.0004.М от 21.11.2022",
+        "BIN": "220840053133"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "7",
+    "type": "microcredit",
+    "slug": "turbomoney",
+    "affiliate": "https://doafftracking.tech/turbomoney.kz/r94vq/17228",
+    "organization": "ТОО «Микрофинансовая организация аФинанс»",
+    "name": "TurboMoney",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_1_f389a9deb6.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "20 000 – 127 500 ₸",
+      "term": "1 – 20 дн.",
+      "rate": "0,28%",
+      "repayment": "56 – 7 140 ₸",
+      "GESV": "до 179%",
+      "advantages": [
+        "Возраст от 21 года",
+        "Получение за несколько минут",
+        "Полностью онлайн"
+      ],
+      "organization_info": {
+        "phone": "+7 700 129-90-90",
+        "address": "г. Алматы, ул. Толе Би, д. 265",
+        "website": "https://turbomoney.kz/",
+        "license": "02.21.0023.М. от 12.03.2021",
+        "BIN": "200240014008"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "8",
+    "type": "microcredit",
+    "slug": "tengebai",
+    "affiliate": "https://doafftracking.tech/tengebai.kz/r94vq/56141",
+    "organization": "ТОО Микрофинансовая организация TodayFinance Kazakhstan",
+    "name": "Tengebai.kz",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/tengebai_48h48_32d2df6e9d.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "10 000 – 300 000 ₸",
+      "term": "5 – 30 дн.",
+      "rate": "0,01 – 0,99%",
+      "repayment": "5 – 89 100 ₸",
+      "GESV": "до 46%",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 347-02-62",
+        "address": "050000, Республика Казахстан, г. Алматы, ул. Макатаева, 127",
+        "website": "https://tengebai.kz/",
+        "license": "02.21.0032.М от 14.02.2022",
+        "BIN": "210840019151"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "9",
+    "type": "microcredit",
+    "slug": "qanat",
+    "affiliate": "https://doafftracking.tech/qanat.kz/r94vq/45198",
+    "organization": "ТОО «Микрофинансовая организация «Qanat finance»",
+    "name": "Qanat.kz",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Qanat_7d908ab37a.svg",
+    "rating": "",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "20 000 – 127 500 ₸",
+      "term": "до 20 дн.",
+      "rate": "0,28%",
+      "repayment": "до 7 140 ₸",
+      "GESV": "до 179%",
+      "advantages": [
+        "Возраст от 21 года",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 702 178-91-42",
+        "address": "г. Алматы, ул. Бродского, д. 37 Б",
+        "website": "https://qanat.kz/ru",
+        "license": "02.21.0087.М. от 12.07.2021",
+        "BIN": "210540018826"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "10",
+    "type": "microcredit",
+    "slug": "dengiclick",
+    "affiliate": "https://doafftracking.tech/dengiclick.kz/r94vq/15109",
+    "organization": "ТОО «Микрофинансовая организация Lending and Financy technologies»",
+    "name": "DM микрокредит",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Dengiklik_bbaf101a4c.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит онлайн",
+      "amount": "10 000 – 300 000 ₸",
+      "term": "30 – 90 дн.",
+      "rate": "от 0,1%",
+      "repayment": "от 300 ₸",
+      "GESV": "до 46%",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 700 700-77-07",
+        "address": "Северо-Казахстанская обл., г. Петропавловск, ул. Нурсултан Назарбаев, д. 134",
+        "website": "https://dengiclick.kz/",
+        "license": "10.21.0004.М от 21.09.2023",
+        "BIN": "150840012933"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "11",
+    "type": "microcredit",
+    "slug": "tengeda",
+    "affiliate": "https://doafftracking.tech/tengeda.kz/r94vq/54139",
+    "organization": "ТОО МФО «Деньги говорят»",
+    "name": "TengeDa",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Tengeda_082de5420d.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит краткосрочный",
+      "amount": "50 000 – 150 000 ₸",
+      "term": "91 – 180 дн.",
+      "rate": "0,11%",
+      "repayment": "5 005 – 29 700 ₸",
+      "GESV": "0,1 – 46%",
+      "advantages": [
+        "Возраст от 21 года",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 727 355-96-96",
+        "address": "050070, г. Алматы, Наурызбайский район, микрорайон Рахат, ул. Култобе, д. 4",
+        "website": "https://tengeda.kz/",
+        "director": "Тельман Баглан",
+        "license": "02.21.0028.М. от 15.03.2021",
+        "BIN": "190540004760"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "12",
+    "type": "microcredit",
+    "slug": "zaimer",
+    "affiliate": "https://doafftracking.tech/zaimer.kz/r94vq/56212",
+    "organization": "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
+    "name": "Solva",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
+    "rating": "",
+    "details": {
+      "product": "Микрокредит для малого бизнеса",
+      "amount": "до 6 000 000 ₸",
+      "term": "до 1 080 дн.",
+      "rate": "0,1 – 0,15%",
+      "repayment": "до 9 720 000 ₸",
+      "GESV": "до 46%",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Крупная сумма"
+      ],
+      "organization_info": {
+        "phone": "+7 701 006-35-35",
+        "address": "г. Алматы, просп. Сейфуллина, д. 502",
+        "website": "https://solva.kz/",
+        "license": "02.21.0004.М от 01.03.2021",
+        "BIN": "160840000397"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "13",
+    "type": "microcredit",
+    "slug": "jet-car",
+    "affiliate": "https://doafftracking.tech/jetcar.kz/r94vq/56771",
+    "organization": "ТОО «Микрофинансовая организация «Mogo Kazakhstan (Мого Казахстан)»",
+    "name": "Jet Car",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Jet_Car_8daab5c019.svg",
+    "rating": "2.3",
+    "details": {
+      "product": "Микрокредит под залог авто",
+      "amount": "300 000 – 15 000 000 ₸",
+      "term": "90 – 2 520 дн.",
+      "rate": "0,09 – 0,11%",
+      "repayment": "24 300 – 41 580 000 ₸",
+      "GESV": "39 – 46%",
+      "advantages": [
+        "Возраст от 21 года",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Крупная сумма",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 775 030-00-77",
+        "address": "г. Алматы, ул. Мухамеджанова, д. 9",
+        "website": "https://www.jetcar.kz/",
+        "license": "02.21.0056.М от 31.03.2021",
+        "BIN": "180940010094"
+      },
+      "updated_at": "06.12.2024 10:58"
+    }
+  },
+  {
+    "Id": "14",
+    "type": "microcredit",
+    "slug": "credit-bar",
+    "affiliate": "https://doafftracking.tech/creditbar.kz/r94vq/56554",
+    "organization": "ТОО «МФО «CreditBar (КредитБар)»",
+    "name": "CreditBar",
+    "icon": "https://bank.kz/wp-content/uploads/2023/11/creditbar-l.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 300 000 ₸",
+      "term": "5 – 365 дн.",
+      "rate": "0.01 – 1.5%",
+      "repayment": null,
+      "GESV": "3.65 – 547.5%",
+      "advantages": [
+        "Возраст от 18 до 75 лет",
+        "Решение за 10 минут",
+        "Выдача за 1 минуту",
+        "На карту или счет",
+        "Только удостоверение личности"
+      ],
+      "organization_info": {
+        "phone": "+7 (771) 933 33 33",
+        "address": "г. Астана, район «Есиль», улица Дінмұхамед Қонаев, здание № 12/1, Встроенное помещение 27",
+        "website": "https://creditbar.kz/",
+        "license": "01.23.0001.M от 20.03.2023",
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "15",
+    "type": "microcredit",
+    "slug": "finlite",
+    "affiliate": "https://doafftracking.tech/finlite.kz/r94vq/56738",
+    "organization": "ТОО «Development Way»",
+    "name": "Finlite",
+    "icon": "https://finlite.kz/wp-content/themes/broker/switch/finlite/static/images/logo.webp",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 500 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01 – 1%",
+      "repayment": null,
+      "GESV": "3.65 – 365%",
+      "advantages": [
+        "Возраст от 18 до 60 лет",
+        "Решение за 15 минут",
+        "Выдача за 15 минут",
+        "На карту",
+        "Требуется только паспорт, карта и телефон"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 313-36-37",
+        "address": "г.Алматы, Бостандыкский район, Бульвар Бухар Жырау, дом 26/1",
+        "website": "https://finlite.kz/",
+        "license": null,
+        "BIN": "240240032737"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "16",
+    "type": "microcredit",
+    "slug": "excash",
+    "affiliate": "https://doafftracking.tech/excash.kz/r94vq/56826",
+    "organization": "ТОО «Development Way»",
+    "name": "ExCash",
+    "icon": "https://static.tildacdn.com/tild6563-3536-4034-a162-616135376336/12_web.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "1 000 – 500 000 ₸",
+      "term": "1 – 180 дн.",
+      "rate": "0.1%",
+      "repayment": null,
+      "GESV": "36.5%",
+      "advantages": [
+        "Возраст от 18 до 60 лет",
+        "Решение за 15 минут",
+        "Выдача за 15 минут",
+        "На карту или банковский счет",
+        "Требуется паспорт, ИИН и телефон"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 313-36-37",
+        "address": "Алматы, Бостандыкский район, бульвар Бухар Жырау, дом 26/1, почтовый индекс 050021",
+        "website": "https://excash.kz/",
+        "license": null,
+        "BIN": "240240032737"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "17",
+    "type": "microcredit",
+    "slug": "expressloans",
+    "affiliate": "https://doafftracking.tech/expressloans.kz/r94vq/56866",
+    "organization": "ТОО «Khan Corp»",
+    "name": "ExpressLoans",
+    "icon": "https://expressloans.tech/wp-content/uploads/2024/09/ic_launcher-removebg-preview.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "1 000 – 500 000 ₸",
+      "term": "1 – 30 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "3.65%",
+      "advantages": [
+        "Возраст от 18 до 60 лет",
+        "Решение за 10 минут",
+        "Выдача за 15 минут",
+        "На карту или банковский счет",
+        "Требуется паспорт и банковская карта"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 313-36-37",
+        "address": "Казахстан, город Алматы, ул. Ауэзова, дом 14А, 5-й этаж, почтовый индекс 050026",
+        "website": "https://expressloans.kz/",
+        "license": null,
+        "BIN": "240740017454"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "18",
+    "type": "microcredit",
+    "slug": "gozaym",
+    "affiliate": "https://doafftracking.tech/gozaym.kz/r94vq/56523",
+    "organization": "ТОО \"Giper soft\"",
+    "name": "GoZaym",
+    "icon": "https://gozaym.kz/static/images/header/header-logo.98d966011ff0.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 500 000 ₸",
+      "term": "3 – 30 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "3.65%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 15 минут",
+        "Выдача от 3 до 15 минут",
+        "На карты МИР, VISA, MasterCard",
+        "Любая кредитная история",
+        "Только достоверные данные в анкете"
+      ],
+      "organization_info": {
+        "phone": "+7 (717) 276-05-61",
+        "address": "Республика Казахстан, г. Алматы, Медеуский р-н, 050000, Микрорайон Самал-1, дом 28",
+        "website": "https://gozaym.kz/",
+        "license": "№ 02.21.0010.M",
+        "BIN": "200340016315"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "19",
+    "type": "microcredit",
+    "slug": "sozaym",
+    "affiliate": "https://doafftracking.tech/soszaim.kz/r94vq/56882",
+    "organization": "ТОО \"Giper soft\"",
+    "name": "SoZaym",
+    "icon": "https://soszaim.kz/static/images/header/header-logo.14a424e5c441.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 50 000 ₸",
+      "term": "3 – 30 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "3.65%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 10 минут",
+        "Выдача за 15 минут",
+        "На карты МИР, VISA, MasterCard",
+        "Требуется паспорт, телефон и карта/счет"
+      ],
+      "organization_info": {
+        "phone": "+7 (717) 276-05-61",
+        "address": "Казахстан, г. Алматы, 050000, Медеуский р-н, Микрорайон Самал-1, дом 28",
+        "website": "https://soszaim.kz/",
+        "license": "№ 02.21.0010.M",
+        "BIN": "200340016315"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "20",
+    "type": "microcredit",
+    "slug": "fincash",
+    "affiliate": "https://doafftracking.tech/fincash.kz/r94vq/56786",
+    "organization": "ТОО «Development Way»",
+    "name": "Fincash",
+    "icon": "https://fincash.kz/wp-content/themes/broker/switch/fincash/static/images/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 500 000 ₸",
+      "term": "5 – 365 дн.",
+      "rate": "0.01 – 0.8%",
+      "repayment": null,
+      "GESV": "3.65 – 292%",
+      "advantages": [
+        "Возраст от 18 до 75 лет",
+        "Решение за 15 минут",
+        "Выдача за 15 минут",
+        "На карту или банковский счет",
+        "Требуется паспорт или удостоверение личности"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 313-36-37",
+        "address": "Казахстан, г. Алматы, Бостандыкский район, бульвар Бухар Жырау, дом 26/1, 050021",
+        "website": "https://fincash.kz/",
+        "license": null,
+        "BIN": "240240032737"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "21",
+    "type": "microcredit",
+    "slug": "mobilezaim",
+    "affiliate": "https://doafftracking.tech/mobilezaim.kz/r94vq/56039",
+    "organization": "ТДО \"GranIT co\"",
+    "name": "Mobilezaim",
+    "icon": "https://mobilezaim.kz/static/images/header/header-logo.1c5a337863a8.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 500 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "3.65%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 10 минут",
+        "Выдача за 15 минут",
+        "На карту",
+        "Требуется паспорт, карта и телефон с интернетом"
+      ],
+      "organization_info": {
+        "phone": "+7 (717) 276-05-61",
+        "address": "Казахстан, город Алматы, Медеуский район, улица Чаплина, дом 71/66, почтовый индекс 050000",
+        "website": "https://mobilezaim.kz/",
+        "license": null,
+        "BIN": "221140025204"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "22",
+    "type": "microcredit",
+    "slug": "lemonza",
+    "affiliate": "https://doafftracking.tech/lemonza.kz/r94vq/56873",
+    "organization": "ТОО «Лемонза»",
+    "name": "Lemonza",
+    "icon": "https://lemonza.kz/wp-content/uploads/2022/04/lemonza-logo.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 150 000 ₸",
+      "term": "14 – 1 800 дн.",
+      "rate": "0.01 – 0.8%",
+      "repayment": null,
+      "GESV": "3.65 – 292%",
+      "advantages": [
+        "Возраст от 18 до 65 лет",
+        "Решение за 5 минут",
+        "Выдача за 20 минут",
+        "На карту",
+        "Требуется паспорт и банковская карта"
+      ],
+      "organization_info": {
+        "phone": "+7 (775) 879-24-83",
+        "address": "г.Астана, район Сарыарка, улица Бейбітшілік, здание 14",
+        "website": "https://lemonza.kz/",
+        "license": null,
+        "BIN": "220440016678"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "23",
+    "type": "microcredit",
+    "slug": "cashoff",
+    "affiliate": "https://doafftracking.tech/cashoff.pro/r94vq/54916",
+    "organization": "ТОО «CashOff»",
+    "name": "CashOff",
+    "icon": "https://cashoff.pro/wp-content/themes/broker/switch/cashoff/static/images/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 500 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01 – 0.1%",
+      "repayment": null,
+      "GESV": "3.65 – 36.5%",
+      "advantages": [
+        "Возраст от 18 до 65 лет",
+        "Решение за 15 минут",
+        "Выдача за 15 минут",
+        "На карту или счет",
+        "Требуется удостоверение личности и интернет"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 312-28-23",
+        "address": "Казахстан, г.Алматы, проспект Нұрсұлтан Назарбаев, дом 113/55, н.п. 40",
+        "website": "https://cashoff.pro/",
+        "license": null,
+        "BIN": "210440026010"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "24",
+    "type": "microcredit",
+    "slug": "takemoney",
+    "affiliate": "https://doafftracking.tech/takemoney.kz/r94vq/55375",
+    "organization": "ТОО \"Перфрманс\"",
+    "name": "TakeMoney",
+    "icon": "https://takemoney.kz/wp-content/themes/broker/switch/takemoney/static/images/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 350 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01 – 1%",
+      "repayment": null,
+      "GESV": "3.65 – 365%",
+      "advantages": [
+        "Возраст от 18 до 60 лет",
+        "Решение за 15 минут",
+        "Выдача за 20 минут",
+        "На карту или банковский счет",
+        "Требуется удостоверение личности и интернет"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 312-28-23",
+        "address": "Казахстан, 050010, г. Алматы, пр. Нурсултан Назарбаев 113/55, н.п. 40",
+        "website": "https://takemoney.kz/",
+        "license": null,
+        "BIN": "210440026010"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "25",
+    "type": "microcredit",
+    "slug": "easycash",
+    "affiliate": "https://doafftracking.tech/easycash.kz/r94vq/55616",
+    "organization": "ТОО Перфоманс КЗ",
+    "name": "EasyCash",
+    "icon": "https://easycash.kz/wp-content/themes/broker/switch/easycash/static/images/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 500 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01 – 2%",
+      "repayment": null,
+      "GESV": "3.65 – 730%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 20 минут",
+        "Выдача за 5 минут",
+        "На карту или банковский счет",
+        "Требуется гражданство Казахстана и банковская карта"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 312-28-23",
+        "address": "050000, г. Алматы, проспект Нурсултан Назарбаев, дом 113/55, н.п. 40",
+        "website": "https://easycash.kz/",
+        "license": null,
+        "BIN": "210440026010"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "26",
+    "type": "microcredit",
+    "slug": "finpug",
+    "affiliate": "https://doafftracking.tech/finpug.kz/r94vq/56794",
+    "organization": "ТОО «Финпаг КЗ»",
+    "name": "Finpug",
+    "icon": "https://finpug.kz/wp-content/uploads/2024/02/logo-finpug.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 300 000 ₸",
+      "term": "5 – 365 дн.",
+      "rate": "0.1 – 0.8%",
+      "repayment": null,
+      "GESV": "36.5 – 292%",
+      "advantages": [
+        "Возраст от 21 до 65 лет",
+        "Решение за 15 минут",
+        "Выдача за 10 минут",
+        "На карту",
+        "Требуется паспорт, телефон и банковская карта"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "Республика Казахстан, г. Алматы, пр.Аль-Фараби, д.19",
+        "website": "https://finpug.kz/",
+        "license": null,
+        "BIN": "1303493484621"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "27",
+    "type": "microcredit",
+    "slug": "finloo",
+    "affiliate": "https://doafftracking.tech/finloo.kz/r94vq/54503",
+    "organization": "ИП Антон Олефир",
+    "name": "Finloo",
+    "icon": "https://finloo.kz/wp-content/themes/finloo/img/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 350 000 ₸",
+      "term": "3 – 30 дн.",
+      "rate": "0.01 – 1%",
+      "repayment": null,
+      "GESV": "3.65 – 365%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 10 минут",
+        "Выдача за 15 минут",
+        "На карту или банковский счет",
+        "Требуется удостоверение личности и телефон"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "Украина, 03056, Киев, Борщаговская, 144",
+        "website": "https://finloo.kz/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "28",
+    "type": "microcredit",
+    "slug": "daikredit",
+    "affiliate": "https://doafftracking.tech/daikredit.kz-CPL/r94vq/55522",
+    "organization": "нет данных",
+    "name": "Daikredit",
+    "icon": "https://www.daikredit.kz/img/lib/images/logo/kazakhstan/daikredit-DOT-kz/main-logo.png?9447",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 200 000 ₸",
+      "term": "3 – 365 дн.",
+      "rate": "0.01 – 2%",
+      "repayment": null,
+      "GESV": "3.65 – 730%",
+      "advantages": [
+        "Возраст от 18 до 75 лет",
+        "Решение за 10-30 минут",
+        "Выдача за 10 минут",
+        "На карту или банковский счет",
+        "Требуется паспорт или ИНН и телефон"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "",
+        "website": "https://www.daikredit.kz/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "29",
+    "type": "microcredit",
+    "slug": "tengeplus",
+    "affiliate": "https://doafftracking.tech/tengeplus.kz/r94vq/55719",
+    "organization": "ТОО «Crezu» (Крезу)",
+    "name": "TengePlus",
+    "icon": "https://tengeplus.kz/svg/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 172 000 ₸",
+      "term": "90 – 365 дн.",
+      "rate": "0.01 – 1%",
+      "repayment": null,
+      "GESV": "3.65 – 365%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 15 минут",
+        "Выдача за 15 минут",
+        "На карту или банковский счет",
+        "Требуется паспорт, телефон и карта/счет"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "Казахстан, 050000, г. Алматы, Алмалинский район, улица Макатаева, дом 127Б",
+        "website": "https://tengeplus.kz/",
+        "license": "",
+        "BIN": "191140013143"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "30",
+    "type": "microcredit",
+    "slug": "crezu",
+    "affiliate": "https://doafftracking.tech/crezu.kz/r94vq/42441",
+    "organization": "ТОО «Crezu»",
+    "name": "Crezu",
+    "icon": "https://crezu.kz/svg/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 200 000 ₸",
+      "term": "1 – 90 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "3.65%",
+      "advantages": [
+        "Возраст от 18 до 65 лет",
+        "Решение за 4 минуты",
+        "Выдача круглосуточно",
+        "На банковскую карту",
+        "Требуется удостоверение личности или паспорт"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "Казахстан, город Алматы, Алмалинский район, улица Макатаева, дом 127Б, 050000",
+        "website": "https://crezu.kz/",
+        "license": "Нет",
+        "BIN": "191140013143"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "31",
+    "type": "microcredit",
+    "slug": "performance-kz",
+    "affiliate": "https://doafftracking.tech/credithero.kz/r94vq/51410",
+    "organization": "ТОО \"ПЕРФОМАНС КЗ\"",
+    "name": "Performance KZ",
+    "icon": "https://credithero.kz/wp-content/themes/broker/switch/credithero/static/images/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 350 000 ₸",
+      "term": "5 – 180 дн.",
+      "rate": "0.01 – 2%",
+      "repayment": null,
+      "GESV": "3.65 – 730%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 10 минут",
+        "Выдача за 10 минут",
+        "На карту или наличными",
+        "Требуется паспорт"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 349-52-32",
+        "address": "Республика Казахстан, город Алматы, Медеуский район, Проспект Достык, здание 38, почтовый индекс 050010",
+        "website": "https://credithero.kz/",
+        "license": "Эта кампания является брокером",
+        "BIN": "210440026010"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "32",
+    "type": "microcredit",
+    "slug": "anton-olefir",
+    "affiliate": "https://doafftracking.tech/finapps.kz/r94vq/56137",
+    "organization": "ИП Антон Олефир",
+    "name": "Anton Olefir",
+    "icon": "https://finapps.kz/wp-content/themes/finloo/img/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 170 000 ₸",
+      "term": "30 – 360 дн.",
+      "rate": "0.01 – 2%",
+      "repayment": null,
+      "GESV": "3.65 – 730%",
+      "advantages": [
+        "Возраст от 20 до 65 лет",
+        "Решение за 20 минут",
+        "Выдача за 10 минут",
+        "На карту или банковский счет",
+        "Требуется телефон с интернетом, карта и документ удостоверяющий личность"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "Украина, г.Киев, ул.Борщаговская д.144",
+        "website": "https://finapps.kz/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "33",
+    "type": "microcredit",
+    "slug": "credy",
+    "affiliate": "https://doafftracking.tech/credy.kz/r94vq/50989",
+    "organization": "Credy (регистрация в Эстонии)",
+    "name": "Credy",
+    "icon": "https://www.credy.kz/_nuxt/img/logo-credy.82f294f.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 200 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01 – 0.1%",
+      "repayment": null,
+      "GESV": "3.65 – 36.5%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 15 минут",
+        "Выдача за 15 минут",
+        "На карту или банковский счет",
+        "Требуется паспорт и телефон с интернетом"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "Tornimäe 2, 15010 Tallinn, Estonia",
+        "website": "https://www.credy.kz/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "34",
+    "type": "microcredit",
+    "slug": "performance-kz",
+    "affiliate": "https://doafftracking.tech/cashradar.kz/r94vq/51409",
+    "organization": "ТОО 'ПЕРФОМАНС КЗ'",
+    "name": "ПЕРФОМАНС КЗ",
+    "icon": "/assets/logos/cashradar.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 350 000 ₸",
+      "term": "5 – 180 дн.",
+      "rate": "2%",
+      "repayment": null,
+      "GESV": "730%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 10 минут",
+        "Выдача за 5 минут",
+        "На карту или наличными",
+        "Требуется паспорт"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 349-52-32",
+        "address": "Республика Казахстан, город Алматы, Медеуский район, Проспект Достык, здание 38, почтовый индекс 050010",
+        "website": "https://cashradar.kz/",
+        "license": "Эта кампания является брокером",
+        "BIN": "210440026010"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "35",
+    "type": "microcredit",
+    "slug": "kredistar",
+    "affiliate": "https://doafftracking.tech/kreditstar.kz/r94vq/55417",
+    "organization": null,
+    "name": "KrediStar",
+    "icon": "https://vyborzayma.kz/wp-content/uploads/2023/04/ks200-170x170.jpg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 170 000 ₸",
+      "term": "90 – 360 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "0.12%",
+      "advantages": [
+        "Возраст от 18 до 75 лет",
+        "Решение за 15 минут",
+        "Круглосуточная работа",
+        "На карту, банковский счет или онлайн",
+        "Требуется только паспорт"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": null,
+        "website": "https://vyborzayma.kz/loans/kreditstar/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "36",
+    "type": "microcredit",
+    "slug": "soscredit",
+    "affiliate": "https://doafftracking.tech/soscredit.kz/r94vq/55838",
+    "organization": null,
+    "name": "SOSCredit",
+    "icon": "https://vyborzayma.kz/wp-content/uploads/2023/02/soskz-170x170.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 170 000 ₸",
+      "term": "90 – 365 дн.",
+      "rate": "0.79%",
+      "repayment": null,
+      "GESV": null,
+      "advantages": [
+        "Возраст от 18 до 75 лет",
+        "Решение за 15 минут",
+        "Круглосуточная работа",
+        "На карту, счет, наличными, онлайн или в офисе"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": null,
+        "website": "https://vyborzayma.kz/loans/soscredit/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "37",
+    "type": "microcredit",
+    "slug": "soso",
+    "affiliate": "https://doafftracking.tech/soso.kz/r94vq/55839",
+    "organization": null,
+    "name": "SOSO",
+    "icon": "https://vyborzayma.kz/wp-content/uploads/2023/02/soso-170x170.jpg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 170 000 ₸",
+      "term": "1 – 90 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": null,
+      "advantages": [
+        "Возраст от 18 до 75 лет",
+        "Решение за 5 минут",
+        "Круглосуточная работа",
+        "На карту или банковский счет"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": null,
+        "website": "https://vyborzayma.kz/loans/soso/",
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "38",
+    "type": "microcredit",
+    "slug": "creditnice-kz",
+    "affiliate": "https://doafftracking.tech/creditnice.kz/e809t/56016",
+    "organization": "ИП Бадашков Владимир Александрович",
+    "name": "Creditnice KZ",
+    "icon": "https://izaim.kz/wp-content/uploads/2024/12/creditnice_kz.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "1 000 – 500 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "3.65%",
+      "advantages": [
+        "Возраст от 18 до 70 лет",
+        "Решение за 15 минут",
+        "Выдача за 10 минут",
+        "На карту, банковский перевод или Kassa24",
+        "Требуется паспорт и банковская карта",
+        "Доступно с плохой кредитной историей",
+        "Без требований к трудоустройству"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": "обл. Алматинская, р-он Жамбылский, с. Узынагаш, 040600, Байдибек би, 6, 6",
+        "website": "https://creditnice.kz/",
+        "license": null,
+        "BIN": "850915301831"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "39",
+    "type": "microcredit",
+    "slug": "cashport-kz",
+    "affiliate": "https://doafftracking.tech/cashport.kz/e809t/56868",
+    "organization": "ТОО «Khan Corp»",
+    "name": "Cashport KZ",
+    "icon": "https://izaim.kz/wp-content/uploads/2024/12/cashport.jpg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 500 000 ₸",
+      "term": "1 – 180 дн.",
+      "rate": "0.01 – 0.1%",
+      "repayment": null,
+      "GESV": "3.65 – 36.5%",
+      "advantages": [
+        "Возраст от 18 до 60 лет",
+        "Решение за 5 минут",
+        "Выдача за 15 минут",
+        "На карту, банковский перевод или через терминал",
+        "Требуется паспорт, ИИН, телефон и банковская карта",
+        "Доступно с плохой кредитной историей",
+        "Без требований к трудоустройству"
+      ],
+      "organization_info": {
+        "phone": "+7 (727) 313-36-37",
+        "address": "Казахстан, город Алматы, ул. Ауэзова, дом 14А, 5-й этаж, 050026",
+        "website": "https://cashport.kz/",
+        "license": null,
+        "BIN": "240740017454"
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "40",
+    "type": "microcredit",
+    "slug": "binixo",
+    "affiliate": "https://doafftracking.tech/binixo.kz/r94vq/54072",
+    "organization": "Infinsacom KFT",
+    "name": "Binixo",
+    "icon": "https://binixo.kz/img/logo.svg",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "5 000 – 200 000 ₸",
+      "term": "1 – 365 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "от 3.65%",
+      "advantages": [
+        "Возраст от 18 до 65 лет",
+        "Решение за 15 минут",
+        "На карту или IBAN",
+        "Без залога",
+        "Без подтверждения дохода",
+        "Персональные предложения",
+        "Онлайн-соглашение",
+        "Возможность продления займа"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": null,
+        "website": null,
+        "license": "Not specified",
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "41",
+    "type": "microcredit",
+    "slug": "finanso",
+    "affiliate": "https://doafftracking.tech/finanso.com.kz/r94vq/53679",
+    "organization": null,
+    "name": "Finanso",
+    "icon": "https://cdn.finanso.com/netcat_files/148/380/Finanso_logo_kz_2.png",
+    "rating": "4,8",
+    "details": {
+      "product": "Микрокредит",
+      "amount": "10 000 – 200 000 ₸",
+      "term": "5 – 60 дн.",
+      "rate": "0.01%",
+      "repayment": null,
+      "GESV": "до 56%",
+      "advantages": [
+        "Возраст от 18 до 60 лет",
+        "Решение в течение 15 минут",
+        "На карту, счет, наличными в офисе или партнерах, электронный кошелек",
+        "Требуется подтверждение дохода",
+        "Без залога",
+        "Онлайн-заявка",
+        "Досрочное и частичное погашение",
+        "Льготный период",
+        "Возможность продления займа"
+      ],
+      "organization_info": {
+        "phone": null,
+        "address": null,
+        "website": null,
+        "license": null,
+        "BIN": null
+      },
+      "updated_at": "05.03.2025 00:00"
+    }
+  },
+  {
+    "Id": "42",
+    "type": "microcredit",
+    "slug": "kviku",
+    "affiliate": "https://doafftracking.tech/kviku.kz/r94vq/38872",
+    "organization": "ТОО «Микрофинансовая организация «MFO№1»",
+    "name": "Kviku",
+    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kviku_bc40752ff4.svg",
+    "rating": "5.0",
+    "details": {
+      "product": "Микрокредит для новых и повторных клиентов",
+      "amount": "1 000 – 170 000 ₸",
+      "term": "5 – 45 дн.",
+      "rate": "от 0,01%",
+      "repayment": "от 1 ₸",
+      "GESV": "от 3,7%",
+      "advantages": [
+        "Возраст от 18 лет",
+        "Получение за несколько минут",
+        "Полностью онлайн",
+        "Без подтверждения дохода"
+      ],
+      "organization_info": {
+        "phone": "+7 7273 45-47-02",
+        "address": "г. Алматы, ул. Рыскулбекова, д. 28/8",
+        "website": "https://kviku.kz/",
+        "license": "02.21.0093.M. от 27.09.2021",
+        "BIN": "210740030694"
+      },
+      "updated_at": "06.12.2024 10:26"
+    }
+  },
+  {
+    "Id": "43",
     "type": "bank",
     "slug": "bereke-bank",
     "name": "Bereke Bank",
@@ -30,7 +1415,7 @@
     }
   },
   {
-    "Id": "2",
+    "Id": "44",
     "type": "bank",
     "slug": "bereke-bank",
     "name": "Bereke Bank",
@@ -55,7 +1440,7 @@
     }
   },
   {
-    "Id": "3",
+    "Id": "45",
     "type": "bank",
     "slug": "fortebank",
     "name": "ForteBank",
@@ -90,7 +1475,7 @@
     }
   },
   {
-    "Id": "4",
+    "Id": "46",
     "type": "bank",
     "slug": "fortebank",
     "name": "ForteBank",
@@ -130,7 +1515,7 @@
     }
   },
   {
-    "Id": "5",
+    "Id": "47",
     "type": "bank",
     "slug": "home-credit-bank",
     "name": "Home Credit Bank",
@@ -160,7 +1545,7 @@
     }
   },
   {
-    "Id": "6",
+    "Id": "48",
     "type": "bank",
     "slug": "home-credit-bank",
     "name": "Home Credit Bank",
@@ -190,7 +1575,7 @@
     }
   },
   {
-    "Id": "7",
+    "Id": "49",
     "type": "bank",
     "slug": "solva",
     "name": "Solva",
@@ -213,7 +1598,7 @@
     }
   },
   {
-    "Id": "8",
+    "Id": "50",
     "type": "bank",
     "slug": "kmf",
     "name": "KMF",
@@ -233,2917 +1618,6 @@
       },
       "documents": ["Паспорт"],
       "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "9",
-    "type": "bank",
-    "slug": "altyn-bank",
-    "name": "Altyn Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
-    "product": "Рефинансирование",
-    "details": {
-      "rate": "7% - 30%",
-      "term": "6 - 60 мес.",
-      "amount": "150,000 - 8,000,000 ₸",
-      "description": "Кредит можно оформить с комиссией (комиссия за организацию займа — от 4% до 6% от суммы займа) или без комиссии.",
-      "payment_methods": ["Банковский счет", "Банковская карта"],
-      "repayment_methods": ["Онлайн платеж картой"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Постоянная"],
-        "purpose": ["Рефинансирование"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Справка о подтверждении дохода", "Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "10",
-    "type": "bank",
-    "slug": "altyn-bank",
-    "name": "Altyn Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
-    "product": "Под залог недвижимого имущества (с подтверждением дохода)",
-    "details": {
-      "rate": "21% - 22%",
-      "term": "36 - 120 мес.",
-      "amount": "3,000,000 - 50,000,000 ₸",
-      "description": "Комиссия за рассмотрение вопросов по изменению ставки вознаграждения — 10,000 тенге.",
-      "payment_methods": ["Банковский счет", "Банковская карта"],
-      "repayment_methods": ["Онлайн платеж картой"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "early_repayment": {
-        "description": "Комиссия за частичное/полное досрочное погашение займа: в течение первых 12 месяцев — 25,000 тенге; по истечении 12 месяцев — 0 тенге."
-      },
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Постоянная"],
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": [
-        "Справка о подтверждении дохода",
-        "Паспорт",
-        "Документы на недвижимость"
-      ],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "11",
-    "type": "bank",
-    "slug": "altyn-bank",
-    "name": "Altyn Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
-    "product": "Под залог недвижимого имущества (без подтверждения дохода)",
-    "details": {
-      "rate": "22% - 23%",
-      "term": "36 - 120 мес.",
-      "amount": "3,000,000 - 50,000,000 ₸",
-      "description": "Комиссия за рассмотрение вопросов по изменению условий займа: изменение метода погашения, изменение даты платежа, изменение срока кредита — 25,000 тенге.",
-      "payment_methods": ["Банковский счет"],
-      "repayment_methods": ["Онлайн платеж картой"],
-      "early_repayment": {
-        "description": "Комиссия за частичное/полное досрочное погашение займа: в течение первых 12 месяцев — 25,000 тенге; по истечении 12 месяцев — 0 тенге."
-      },
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Постоянная"],
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "12",
-    "type": "bank",
-    "slug": "altyn-bank",
-    "name": "Altyn Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Bank_059464320b.svg",
-    "product": "На любые цели",
-    "details": {
-      "rate": "7% - 30%",
-      "term": "6 - 60 мес.",
-      "amount": "150,000 - 8,000,000 ₸",
-      "description": "ГЭСВ — от 23,8% до 38%; кредит можно оформить с комиссией (комиссия за организацию займа — от 4% до 6% от суммы займа) или без комиссии.",
-      "payment_methods": ["Банковский счет"],
-      "repayment_methods": ["Онлайн платеж картой"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Постоянная"],
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Справка о подтверждении дохода", "Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "13",
-    "type": "bank",
-    "slug": "vtb",
-    "name": "VTB",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/VTB_Kz_ba6df64167.svg",
-    "product": "Кредит наличными",
-    "details": {
-      "rate": "20% - 38%",
-      "term": "12 - 84 мес.",
-      "amount": "200,000 - 6,000,000 ₸",
-      "description": "",
-      "payment_methods": ["Банковский счет", "Банковская карта"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 22 лет",
-        "registration": ["Временная"],
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "14",
-    "type": "bank",
-    "slug": "bank-rbk",
-    "name": "Bank RBK",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bank_RBK_9f27c32e37.svg",
-    "product": "Нужный кредит — под залог",
-    "details": {
-      "rate": "22,5% - 29%",
-      "term": "12 - 120 мес.",
-      "amount": "750,000 - 75,000,000 ₸",
-      "description": "С подтверждением дохода: 22,5–24,5% годовых (ГЭСВ — от 25,7% до 35%); с косвенным подтверждением дохода: 24,5% годовых (ГЭСВ — от 28,3% до 35%).",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "early_repayment": {
-        "description": "2% от суммы полного/частичного досрочного погашения займа при рефинансировании."
-      },
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Временная"],
-        "purpose": ["Любой"],
-        "categories": ["Повторный", "Новый клиент"]
-      },
-      "documents": [
-        "Справка о подтверждении дохода",
-        "Паспорт",
-        "Документы на недвижимость",
-        "ИИН"
-      ],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "15",
-    "type": "bank",
-    "slug": "bank-rbk",
-    "name": "Bank RBK",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bank_RBK_9f27c32e37.svg",
-    "product": "Нужный кредит — наличными",
-    "details": {
-      "rate": "8% - 35%",
-      "term": "6 - 84 мес.",
-      "amount": "200,000 - 8,000,000 ₸",
-      "description": "Условия кредитования с комиссией: 8–25% годовых (ГЭСВ — от 23% до 46%). Условия кредитования без комиссий: 35% годовых (ГЭСВ — от 37,2% до 41,2%).",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 23 лет",
-        "registration": ["Временная"],
-        "purpose": ["Любой"],
-        "categories": ["Повторный", "Новый клиент"]
-      },
-      "documents": ["Справка о подтверждении дохода", "Паспорт", "ИИН"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "16",
-    "type": "bank",
-    "slug": "eurasian-bank",
-    "name": "Eurasian Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Eurasian_Bank_b97c31cf9e.svg",
-    "product": "Кредит наличными",
-    "details": {
-      "rate": "20% - 36%",
-      "term": "1 - 72 мес.",
-      "amount": "20,000 - 7,000,000 ₸",
-      "description": "",
-      "payment_methods": ["Банковский счет", "Банковская карта"],
-      "repayment_methods": [
-        "Кассы МФО",
-        "Онлайн платеж картой",
-        "Почта",
-        "Платежные терминалы"
-      ],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "early_repayment": {
-        "description": "Без штрафов и комиссий; без ограничений по сумме погашения"
-      },
-      "conditions": {
-        "age": "от 18 лет",
-        "registration": ["Постоянная"],
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт", "ИИН"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "17",
-    "type": "bank",
-    "slug": "nurbank",
-    "name": "Nurbank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
-    "product": "Рефинансирование",
-    "details": {
-      "rate": "21,8% - 37%",
-      "term": "12 - 60 мес.",
-      "amount": "150,000 - 7,000,000 ₸",
-      "description": "21,8–29% годовых (ГЭСВ — от 24,2% до 33,1% годовых) с комиссией от 5,000 тенге; 33–37% годовых (ГЭСВ — от 38,3% до 43,9% годовых).",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Временная"],
-        "purpose": ["Рефинансирование"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт", "ИИН"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "18",
-    "type": "bank",
-    "slug": "nurbank",
-    "name": "Nurbank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
-    "product": "Кредит на любые цели",
-    "details": {
-      "rate": "21,8% - 37%",
-      "term": "12 - 60 мес.",
-      "amount": "150,000 - 7,000,000 ₸",
-      "description": "33–37% годовых (ГЭСВ — от 38,4% до 43,9%) при оформлении без комиссий; 21,8–32,5% годовых (ГЭСВ — от 24,2% до 37,7%) при оформлении с комиссией — 6% от суммы кредита + 5,000 тенге.",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "repayment_methods": ["Кассы МФО", "В отделениях любого банка"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Временная"],
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт", "ИИН"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "19",
-    "type": "bank",
-    "slug": "nurbank",
-    "name": "Nurbank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Nurbank_f9f8a400e2.svg",
-    "product": "Залоговый кредит",
-    "details": {
-      "rate": "21,6% - 30,4%",
-      "term": "до 120 мес.",
-      "amount": "—",
-      "description": "21,6–27% годовых (ГЭСВ от 23,9% до 30,55% годовых) — с комиссиями; 30,4% годовых (ГЭСВ 34,98% годовых) — без комиссий.",
-      "payment_methods": ["Банковский счет", "Банковская карта"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": ["Временная"],
-        "purpose": ["Любой", "Рефинансирование"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт", "ИИН", "Документы на недвижимость"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "20",
-    "type": "bank",
-    "slug": "jusan-bank",
-    "name": "Jusan Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
-    "rating": "5.0",
-    "product": "Онлайн кредит (рефинансирование)",
-    "details": {
-      "rate": "37%",
-      "term": "3 - 240 мес.",
-      "amount": "30,000 - 8,000,000 ₸",
-      "description": "досрочное погашение без штрафов и комиссий",
-      "payment_methods": [
-        "Банковский счет",
-        "Банковская карта",
-        "Наличными в офисе"
-      ],
-      "repayment_methods": [
-        "Банкоматы",
-        "Кассы МФО",
-        "Онлайн платеж картой",
-        "Платежные терминалы",
-        "Системы денежных переводов",
-        "Электронные платежные системы"
-      ],
-      "payment_types": ["Аннуитетные платежи"],
-      "conditions": {
-        "age": "от 18 лет",
-        "registration": "Постоянная",
-        "purpose": ["Рефинансирование"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт", "ИИН"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "21",
-    "type": "bank",
-    "slug": "jusan-bank",
-    "name": "Jusan Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
-    "rating": "5.0",
-    "product": "OGO-кредит",
-    "details": {
-      "rate": "37%",
-      "term": "3 - 60 мес.",
-      "amount": "30,000 - 8,000,000 ₸",
-      "description": "досрочное погашение без штрафов и комиссий",
-      "payment_methods": [
-        "Банковский счет",
-        "Банковская карта",
-        "Наличными с доставкой",
-        "Наличными в офисе"
-      ],
-      "repayment_methods": [
-        "Банкоматы",
-        "Кассы МФО",
-        "Системы денежных переводов",
-        "Электронные платежные системы",
-        "Онлайн платеж картой",
-        "Платежные терминалы"
-      ],
-      "payment_types": ["Аннуитетные платежи"],
-      "conditions": {
-        "age": "от 18 лет",
-        "registration": "Постоянная",
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["ИИН", "Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "22",
-    "type": "bank",
-    "slug": "jusan-bank",
-    "name": "Jusan Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Junsan_Bank_c88c60f374.svg",
-    "rating": "5.0",
-    "product": "Онлайн кредит",
-    "details": {
-      "rate": "37%",
-      "term": "3 - 120 мес.",
-      "amount": "30,000 - 3,600,000 ₸",
-      "description": "досрочное погашение без штрафов и комиссий",
-      "payment_methods": [
-        "Банковский счет",
-        "Банковская карта",
-        "Наличными в офисе"
-      ],
-      "repayment_methods": [
-        "Онлайн платеж картой",
-        "Банкоматы",
-        "Кассы МФО",
-        "Электронные платежные системы",
-        "Системы денежных переводов",
-        "Платежные терминалы"
-      ],
-      "payment_types": ["Аннуитетные платежи"],
-      "conditions": {
-        "age": "от 18 лет",
-        "registration": "Постоянная",
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "23",
-    "type": "bank",
-    "slug": "shinhan-bank",
-    "name": "Shinhan Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/shinhanbank_e9bb359f4b.svg",
-    "rating": "5.0",
-    "product": "Кредит на потребительские цели под залог",
-    "details": {
-      "rate": "18% - 25%",
-      "term": "13 - 240 мес.",
-      "amount": "3,000,000 - 100,000,000 ₸",
-      "description": "1% от суммы погашения — комиссия за досрочное погашение кредита в первые 12 месяцев",
-      "payment_methods": ["Банковский счет", "Банковская карта"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": "Временная",
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": [
-        "Справка о подтверждении дохода",
-        "Паспорт",
-        "Документы на недвижимость",
-        "ИИН"
-      ],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "24",
-    "type": "bank",
-    "slug": "halyk-bank",
-    "name": "Halyk Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Halyk_0fe03d25a7.svg",
-    "rating": "5.0",
-    "product": "Рефинансирование",
-    "details": {
-      "rate": "12% - 38%",
-      "term": "до 60 мес.",
-      "amount": "до 7,000,000 ₸",
-      "description": "со страховой премией за страхование жизни со скидкой — 4% от суммы займа; с комиссией за организацию займа — от 4% от суммы займа",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": "Временная",
-        "purpose": ["Рефинансирование"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "25",
-    "type": "bank",
-    "slug": "halyk-bank",
-    "name": "Halyk Bank",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Halyk_0fe03d25a7.svg",
-    "rating": "5.0",
-    "product": "На неотложные нужды",
-    "details": {
-      "rate": "12% - 38%",
-      "term": "до 60 мес.",
-      "amount": "до 7,000,000 ₸",
-      "description": "Комиссия за досрочное (полное/частичное) погашение займа в отделениях банка: 0,1% от остатка задолженности (мин. 3,000 тенге) — до шести месяцев с даты получения займа, выданного на срок до одного года; до одного года с даты получения займа, выданного на срок свыше одного года; без комиссии — свыше шести месяцев с даты получения займа, выданного на срок до одного года; свыше одного года с даты получения займа, выданного на срок свыше одного года; без комиссии за полное погашение в течение 14 дней с даты оформления. Без комиссии в мобильном приложении «Halyk Homebank».",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "repayment_methods": ["В отделениях любого банка", "Кассы МФО"],
-      "payment_types": ["Аннуитетные платежи", "Дифференцированные платежи"],
-      "conditions": {
-        "age": "от 21 года",
-        "registration": "Временная",
-        "purpose": ["Любой"],
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "26",
-    "type": "bank",
-    "slug": "salem",
-    "name": "Salem.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Salem_7a080a5e7d.svg",
-    "rating": "4.5",
-    "product": "Микрокредит онлайн",
-    "details": {
-      "rate": "0.04% - 0.15%",
-      "term": "180 - 1,080 дн.",
-      "amount": "от 500,000 ₸",
-      "description": "Переплата от 36,000 ₸",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "conditions": {
-        "age": "от 25 лет",
-        "registration": "Постоянная",
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт", "Свидетельство о временной регистрации"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "27",
-    "type": "bank",
-    "slug": "smartolet",
-    "name": "Смартолет Финанс",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Smartolet_0b65640551.svg",
-    "product": "Смартолет деньги",
-    "details": {
-      "rate": "0,12%",
-      "term": "90 - 240 дн.",
-      "amount": "100,000 - 1,000,000 ₸",
-      "description": "",
-      "payment_methods": [],
-      "repayment_methods": [],
-      "payment_types": [],
-      "conditions": {
-        "age": "от 21 до 60 лет",
-        "GESV": "44,4% - 56%"
-      },
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization": {
-        "phone": "+7 775 030 9251",
-        "address": "050051, г.Алматы, Проспект Достык, дом № 210",
-        "trademark": "ТОО «Микрофинансовая организация 'Смартолёт Финанс'»",
-        "website": "https://smartolet.kz/",
-        "director": "Сейтбеков Азамат Муратбегович",
-        "license": "02.22.0007.M. от 15.06.2023",
-        "BIN": "220440002322"
-      },
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "28",
-    "type": "bank",
-    "slug": "bastai",
-    "name": "Bastai",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bastai_a9fc599d06.svg",
-    "rating": "5.0",
-    "product": "Микрокредит онлайн",
-    "details": {
-      "rate": "от 0.15%",
-      "term": "90 - 1,800 дн.",
-      "amount": "200,000 - 69,000,000 ₸",
-      "description": "Переплата 27,000 – 186,300,000 ₸",
-      "payment_methods": ["Банковская карта", "Банковский счет"],
-      "conditions": {
-        "age": "от 18 лет",
-        "registration": "Постоянная",
-        "categories": ["Новый клиент", "Повторный"]
-      },
-      "documents": ["Паспорт"],
-      "updated_at": "06.12.2024 09:34"
-    }
-  },
-  {
-    "Id": "29",
-    "type": "microcredit",
-    "slug": "credit-365",
-    "affiliate": "https://doafftracking.tech/credit365.kz_/r94vq/56854",
-    "organization": "ТОО «МФО «Credit365 Kazakhstan»",
-    "name": "Credit 365",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credit_365_c8b832449a.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "description": "Быстрое решение",
-      "amount": "20 000 – 300 000 ₸",
-      "term": "5 – 30 дн.",
-      "rate": "0,01 – 6,39%",
-      "GESV": "3,7 – 46%",
-      "repayment": "10 – 575 100 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 708 365-00-00",
-        "address": "г. Алматы, ул. Богенбай Батыра, д. 142",
-        "website": "https://credit365.kz/",
-        "license": "02.22.0008.М от 11.06.2024",
-        "BIN": "200940032913"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "30",
-    "type": "microcredit",
-    "slug": "acredit",
-    "affiliate": "https://doafftracking.tech/acredit.kz_/r94vq/56856",
-    "organization": "ТОО «Микрофинансовая организация «AUTO SIYLIQ FINANCE»",
-    "name": "ACredit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Acredit_60fee11985.svg",
-    "rating": " 3,7",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 300 000 ₸",
-      "term": "5 – 30 дн.",
-      "rate": "от 0,01%",
-      "GESV": "3,7 – 46%",
-      "repayment": "от 10 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 700 888-55-88",
-        "address": "г. Алматы, ул. Кабдолова, д. 16",
-        "website": "https://acredit.kz/",
-        "license": "02.22.0008.М от 15.02.2024",
-        "BIN": "220240035629"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "31",
-    "type": "microcredit",
-    "slug": "kengo",
-    "affiliate": "https://doafftracking.tech/kengo.kz/r94vq/56860",
-    "organization": "ТОО «МФО «Бизнес займ»",
-    "name": "KenGo.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_1_821936cae7.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "15 000 – 300 000 ₸",
-      "term": "1 – 30 дн.",
-      "rate": "от 0,1%",
-      "GESV": "0,1 – 46%",
-      "repayment": "от 15 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 705 957 77 70",
-        "address": "050000, г. Алматы, Медеуский район, улица Тулебаева, дом 38/61",
-        "website": "https://kengo.kz/",
-        "license": "02.24.0010.М от 26.08.2024",
-        "BIN": "240640009707"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "32",
-    "type": "microcredit",
-    "slug": "moneyman",
-    "organization": "ТОО «Микрофинансовая организация «ФинтехФинанс»",
-    "name": "Moneyman",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Moneyman_6716339072.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "description": "Выбор MoneyPanda",
-      "amount": "15 000 – 300 000 ₸",
-      "term": "до 30 дн.",
-      "rate": "от 0,1%",
-      "GESV": "0,1 – 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 701 006-35-00",
-        "address": "г. Алматы, просп. Сейфуллина, д. 502",
-        "website": "https://moneyman.kz/",
-        "license": "02.21.0052.М. от 29.03.2021",
-        "BIN": "200840014753"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "33",
-    "type": "microcredit",
-    "slug": "creditplus",
-    "affiliate": "https://doafftracking.tech/creditplus.kz_/r94vq/56853",
-    "organization": "ТОО «МФО Kredit Seven Kazakhstan»",
-    "name": "Creditplus",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Plus_726fb1d6b2.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 300 000 ₸",
-      "term": "5 – 30 дн.",
-      "rate": "от 0,01%",
-      "GESV": "3,7 – 46%",
-      "repayment": "от 10 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 708 770-17-07",
-        "address": "160021, г. Шымкент, ул. Байдибек Би, д. 135",
-        "website": "https://creditplus.kz/",
-        "license": "02.21.0010.М от 05.03.2021",
-        "BIN": "200340016315"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "34",
-    "type": "microcredit",
-    "slug": "moneyplus",
-    "organization": "ТОО «Микрофинансовая организация «Moneyplus»",
-    "name": "Moneyplus",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_2_42d5478062.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 170 000 ₸",
-      "term": "5 – 20 дн.",
-      "rate": "2%",
-      "GESV": "до 46%",
-      "repayment": "2 000 – 68 000 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 (727) 250-98-32",
-        "address": "г. Алматы, Алмалинский район, ул. Гоголя, д. 86",
-        "website": "https://moneyplus.kz/",
-        "license": "02.23.0017.M от 11.08.2023",
-        "BIN": "230440019359"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "35",
-    "type": "microcredit",
-    "slug": "onecredit",
-    "affiliate": "https://doafftracking.tech/onecredit.kz_/r94vq/56855",
-    "organization": "ТОО «Микрофинансовая организация «ONE CREDIT»",
-    "name": "OneCredit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48h48_e8d5a74153.png",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 300 000 ₸",
-      "term": "5 – 30 дн.",
-      "rate": "от 0,01%",
-      "GESV": "3,7 – 46%",
-      "repayment": "от 5 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 700 888-58-58",
-        "address": "г. Алматы, ул. Богенбай Батыра, д. 142",
-        "website": "https://onecredit.kz/",
-        "license": "02.23.0011.M. от 08.06.2023",
-        "BIN": "220940025716"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "36",
-    "type": "microcredit",
-    "slug": "zaimer",
-    "organization": "ТОО «Микрофинансовая организация «Вивус»",
-    "name": "Vivus.kz",
-    "affiliate": "https://doafftracking.tech/vivus.kz/r94vq/55626",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Vivus_cc231bd335.svg",
-    "rating": "3.7",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "5 000 – 3 000 000 ₸",
-      "term": "5 – 1 080 дн.",
-      "rate": "0,01 – 0,09%",
-      "GESV": "3,72 – 46%",
-      "repayment": "3 – 2 916 000 ₸",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 800 004-50-40",
-        "address": "г. Астана, ул. Сыганак, д. 45",
-        "website": "https://www.vivus.kz/",
-        "license": "01.22.0004.М от 21.11.2022",
-        "BIN": "220840053133"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "37",
-    "type": "microcredit",
-    "slug": "creditnova",
-    "organization": "ТОО «МФО «CreditNova»",
-    "name": "selfiecredit.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_b15082bbb9.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 165 000 ₸",
-      "term": "10 – 30 дн.",
-      "rate": "0,01 – 0,3%",
-      "repayment": "20 – 14 850 ₸",
-      "GESV": "до 179%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7-700-317-79-49",
-        "address": "г. Алматы, 050057 ул. Толе би, 101",
-        "website": "https://selfiecredit.kz/",
-        "director": "Волкова Галина Витальевна",
-        "license": "02.23.0014.М от 22.05.2023",
-        "BIN": "151140014481"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "38",
-    "type": "microcredit",
-    "slug": "turbomoney",
-    "affiliate": "https://doafftracking.tech/turbomoney.kz/r94vq/17228",
-    "organization": "ТОО «Микрофинансовая организация аФинанс»",
-    "name": "TurboMoney",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_1_f389a9deb6.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 127 500 ₸",
-      "term": "1 – 20 дн.",
-      "rate": "0,28%",
-      "repayment": "56 – 7 140 ₸",
-      "GESV": "до 179%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн"
-      ],
-      "organization_info": {
-        "phone": "+7 700 129-90-90",
-        "address": "г. Алматы, ул. Толе Би, д. 265",
-        "website": "https://turbomoney.kz/",
-        "license": "02.21.0023.М. от 12.03.2021",
-        "BIN": "200240014008"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "39",
-    "type": "microcredit",
-    "slug": "solva",
-    "organization": "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
-    "name": "Solva",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит карта Лайт",
-      "amount": "100 000 – 300 000 ₸",
-      "term": "30 – 1 825 дн.",
-      "rate": "0,11 – 0,15%",
-      "repayment": "3 300 – 821 250 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн"
-      ],
-      "organization_info": {
-        "phone": "+7 701 006-35-35",
-        "address": "г. Алматы, просп. Сейфуллина, д. 502",
-        "website": "https://solva.kz/",
-        "license": "02.21.0004.М от 01.03.2021",
-        "BIN": "160840000397"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "40",
-    "type": "microcredit",
-    "slug": "gmoney",
-    "organization": "ТОО «Микрофинансовая организация «ЮНИКРЕДО»",
-    "name": "GMoney",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Gmoney_3d9ab362f8.svg",
-    "rating": "1.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 300 000 ₸",
-      "term": "10 – 45 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 100 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 20 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 778 321-97-50",
-        "address": "г. Алматы, ул. Жандосова, д. 2",
-        "website": "https://gmoney.kz/",
-        "license": "02.21.0069.М. от 09.04.2021",
-        "BIN": "191140009869"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "41",
-    "type": "microcredit",
-    "slug": "ecommoney",
-    "organization": "ТОО «Микрофинансовая организация «Keremet aqsha»",
-    "name": "Ecommoney",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_2_8e4505845a.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "100 000 – 2 000 000 ₸",
-      "term": "30 – 1 080 дн.",
-      "rate": "0,1%",
-      "repayment": "3 000 – 2 160 000 ₸",
-      "GESV": "45,3 – 45,8%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 707 748-88-85",
-        "address": "050059, г. Алматы, ул. Жамакаева, д. 151А",
-        "website": "https://ecommoney.kz/",
-        "director": "Тургумбаева Аида Тимуровна",
-        "license": "02.23.0020.М от 17.11.2023",
-        "BIN": "231040013932"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "42",
-    "type": "microcredit",
-    "slug": "tengebai",
-    "affiliate": "https://doafftracking.tech/tengebai.kz/r94vq/56141",
-    "organization": "ТОО Микрофинансовая организация TodayFinance Kazakhstan",
-    "name": "Tengebai.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/tengebai_48h48_32d2df6e9d.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 300 000 ₸",
-      "term": "5 – 30 дн.",
-      "rate": "0,01 – 0,99%",
-      "repayment": "5 – 89 100 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 (727) 347-02-62",
-        "address": "050000, Республика Казахстан, г. Алматы, ул. Макатаева, 127",
-        "website": "https://tengebai.kz/",
-        "license": "02.21.0032.М от 14.02.2022",
-        "BIN": "210840019151"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "43",
-    "type": "microcredit",
-    "slug": "qanat",
-    "affiliate": "https://doafftracking.tech/qanat.kz/r94vq/45198",
-    "organization": "ТОО «Микрофинансовая организация «Qanat finance»",
-    "name": "Qanat.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Qanat_7d908ab37a.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 127 500 ₸",
-      "term": "до 20 дн.",
-      "rate": "0,28%",
-      "repayment": "до 7 140 ₸",
-      "GESV": "до 179%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 702 178-91-42",
-        "address": "г. Алматы, ул. Бродского, д. 37 Б",
-        "website": "https://qanat.kz/ru",
-        "license": "02.21.0087.М. от 12.07.2021",
-        "BIN": "210540018826"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "44",
-    "type": "microcredit",
-    "slug": "ccloan",
-    "organization": "ТОО «МФО «СиСиЛоун.кз»",
-    "name": "Ccloan.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/CC_Loan_ea4273f6a5.svg",
-    "rating": "4.4",
-    "details": {
-      "product": "Экспресс микрокредит",
-      "amount": "20 000 – 165 000 ₸",
-      "term": "5 – 30 дн.",
-      "rate": "0,28%",
-      "repayment": "280 – 13 860 ₸",
-      "GESV": "до 179%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 800 080-55-85",
-        "address": "г. Алматы, ул. Муратбаева, д. 180, офис 405",
-        "website": "https://new.ccloan.kz/",
-        "license": "02.21.0021.М от 12.03.2021",
-        "BIN": "151040016751"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "45",
-    "type": "microcredit",
-    "slug": "dengiclick",
-    "affiliate": "https://doafftracking.tech/dengiclick.kz/r94vq/15109",
-    "organization": "ТОО «Микрофинансовая организация Lending and Financy technologies»",
-    "name": "DM микрокредит",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Dengiklik_bbaf101a4c.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 300 000 ₸",
-      "term": "30 – 90 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 300 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 700 700-77-07",
-        "address": "Северо-Казахстанская обл., г. Петропавловск, ул. Нурсултан Назарбаев, д. 134",
-        "website": "https://dengiclick.kz/",
-        "license": "10.21.0004.М от 21.09.2023",
-        "BIN": "150840012933"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "46",
-    "type": "microcredit",
-    "slug": "tengeda",
-    "affiliate": "https://doafftracking.tech/tengeda.kz/r94vq/54139",
-    "organization": "ТОО МФО «Деньги говорят»",
-    "name": "TengeDa",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Tengeda_082de5420d.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит краткосрочный",
-      "amount": "50 000 – 150 000 ₸",
-      "term": "91 – 180 дн.",
-      "rate": "0,11%",
-      "repayment": "5 005 – 29 700 ₸",
-      "GESV": "0,1 – 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 355-96-96",
-        "address": "050070, г. Алматы, Наурызбайский район, микрорайон Рахат, ул. Култобе, д. 4",
-        "website": "https://tengeda.kz/",
-        "director": "Тельман Баглан",
-        "license": "02.21.0028.М. от 15.03.2021",
-        "BIN": "190540004760"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "47",
-    "type": "microcredit",
-    "slug": "quickmoney",
-    "organization": "ТОО «Микрофинансовая организация «Quick Money»",
-    "name": "QuickMoney",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Quickmoney_d4432c2b45_1_1f2dae4c40.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит для новых клиентов",
-      "amount": "25 000 – 153 000 ₸",
-      "term": "5 – 45 дн.",
-      "rate": "0,3 – 0,28%",
-      "repayment": "375 – 19 278 ₸",
-      "GESV": "0,3 – 179%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+ 7 707 507-77-01",
-        "address": "Алматинская обл., с. Бесагаш, ул. Казыбек Би, д. 25",
-        "website": "https://quickmoney.kz/",
-        "license": "05.21.0003.М. от 24.02.2021",
-        "BIN": "161040009235"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "48",
-    "type": "microcredit",
-    "slug": "kredit24",
-    "organization": "ТОО «Микрофинансовая организация «KMF (КМФ)»",
-    "name": "KMF",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/KMF_408fba5150.svg",
-    "rating": "3.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "50 000 – 3 000 000 ₸",
-      "term": "90 – 1 080 дн.",
-      "rate": "от 0,07%",
-      "repayment": "от 3 150 ₸",
-      "GESV": "от 30,6%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "8 800 080-58-00",
-        "address": "г. Алматы, просп. Назарбаева, д. 50",
-        "website": "https://kmf.kz/products/kmf-potrebitelskiy/",
-        "license": "02.21.0003.М. от 26.02.2021",
-        "BIN": "061240001583"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "49",
-    "type": "microcredit",
-    "slug": "chestnoe-slovo",
-    "organization": "ТОО «МФО «Akshabar»",
-    "name": "Честное слово",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/chestnoe_slovo_96_455a24eb5f_1_3406d01c91.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит для постоянных клиентов",
-      "amount": "до 166 000 ₸",
-      "term": "5 – 20 дн.",
-      "rate": "0,13%",
-      "repayment": "до 4 316 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 339-34-04",
-        "address": "050059, г. Алматы, просп. Аль-Фараби, д. 7",
-        "website": "https://4slovo.kz/",
-        "license": "02.21.0020.М. от 12.03.2021",
-        "BIN": "191240007846"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "50",
-    "type": "microcredit",
-    "slug": "freedom-credit",
-    "organization": "ТОО «Микрофинансовая организация ФРИДОМ ФИНАНС Кредит»",
-    "name": "Freedom Credit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/48x48_4486891759.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "до 3 000 000 ₸",
-      "term": "до 1 825 дн.",
-      "rate": "от 0,1%",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 700 000-20-02",
-        "address": "050012, г. Алматы, пр. Сейфуллина, д. 502",
-        "website": "https://ffin.credit/",
-        "director": "Миникеев Роман Дамирович",
-        "license": "02.21.0062.М от 31.03.2021",
-        "BIN": "190340008954"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "51",
-    "type": "microcredit",
-    "slug": "zaimer",
-    "affiliate": "https://doafftracking.tech/zaimer.kz/r94vq/56212",
-    "organization": "АО «Микрофинансовая организация «ОнлайнКазФинанс»",
-    "name": "Solva",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Solva_f255317a32.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит для малого бизнеса",
-      "amount": "до 6 000 000 ₸",
-      "term": "до 1 080 дн.",
-      "rate": "0,1 – 0,15%",
-      "repayment": "до 9 720 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 701 006-35-35",
-        "address": "г. Алматы, просп. Сейфуллина, д. 502",
-        "website": "https://solva.kz/",
-        "license": "02.21.0004.М от 01.03.2021",
-        "BIN": "160840000397"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "52",
-    "type": "microcredit",
-    "slug": "zaimer",
-    "organization": "ТОО «Микрофинансовая организация «Робокэш.кз»",
-    "name": "Займер",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Zaimer_4a2e27d7dc.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит для новых клиентов",
-      "amount": "10 000 – 300 000 ₸",
-      "term": "до 365 дн.",
-      "rate": "от 0,1%",
-      "GESV": "0,1 – 0,37%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775 030-02-47",
-        "address": "г. Алматы, ул. Монгольская, д. 44",
-        "website": "https://robo.zaimer.kz/",
-        "license": "02.21.0032.М от 16.03.2021",
-        "BIN": "200940013491"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "53",
-    "type": "microcredit",
-    "slug": "zaimer",
-    "organization": "ТОО «Микрофинансовая организация «Робокэш.кз»",
-    "name": "Займер",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Zaimer_4a2e27d7dc.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит для повторных клиентов",
-      "amount": "10 000 – 300 000 ₸",
-      "term": "до 365 дн.",
-      "rate": "от 0,1%",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775 030-02-47",
-        "address": "г. Алматы, ул. Монгольская, д. 44",
-        "website": "https://robo.zaimer.kz/",
-        "license": "02.21.0032.М от 16.03.2021",
-        "BIN": "200940013491"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "54",
-    "type": "microcredit",
-    "slug": "koke",
-    "organization": "ТОО «Микрофинансовая организация «SF Offline»",
-    "name": "Koke.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Koke_7b4acf97ce.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит",
-      "amount": "10 000 – 180 000 ₸",
-      "term": "10 – 30 дн.",
-      "rate": "от 0,1%",
-      "GESV": "до 46%",
-      "advantages": ["Возраст от 19 лет", "Без подтверждения дохода"],
-      "organization_info": {
-        "phone": "+7 778 870 01 01",
-        "address": "050012, Республика Казахстан, г. Алматы, Алмалинский район, проспект Сейфуллина, дом 502",
-        "website": "https://sfoffline.kz/",
-        "director": "Ахмеджанов Дияр Булаткулович",
-        "license": "02.21.0088.M. от 19.07.2021",
-        "BIN": "210340023815"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "55",
-    "type": "microcredit",
-    "slug": "salem-kredit",
-    "organization": "ТОО «Микрофинансовая организация «Салем Кредит»",
-    "name": "Salem.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Salem_7a080a5e7d.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "от 500 000 ₸",
-      "term": "180 – 1 080 дн.",
-      "rate": "0,04 – 0,15%",
-      "repayment": "от 36 000 ₸",
-      "GESV": "19,9 – 56%",
-      "advantages": [
-        "Возраст от 25 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 708 075-08-88",
-        "address": "г. Алматы, просп. Сейфуллина, д. 502",
-        "website": "https://www.salem.kz/",
-        "license": "02.21.0060.М. от 31.03.2021",
-        "BIN": "200540006761"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "56",
-    "type": "microcredit",
-    "slug": "timezaim",
-    "organization": "ТОО «Микрофинансовая организация «Express Аванс»",
-    "name": "TimeZaim.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Time_Zaim_bf89093eca.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 100 000 ₸",
-      "term": "до 45 дн.",
-      "rate": "0,01 – 0,99%",
-      "repayment": "до 44 550 ₸",
-      "GESV": "от 3,716%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 747 095-66-45",
-        "address": "г. Алматы, ул. Толе Би, д. 298/2",
-        "website": "https://timezaim.kz/",
-        "license": "02.21.0091.М. от 03.09.2021",
-        "BIN": "180140012253"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "57",
-    "type": "microcredit",
-    "slug": "credit-time",
-    "organization": "ТОО «Микрофинансовая организация «Кредит Time»",
-    "name": "Credit Time",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Time_4eb10c7344.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто",
-      "amount": "до 60 000 000 ₸",
-      "term": "61 – 1 080 дн.",
-      "rate": "0,05 – 0,11%",
-      "repayment": "до 71 280 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 707 200-40-40",
-        "address": "г. Актобе, просп. Абилкайыр Хана, д. 53",
-        "website": "https://credittime.kz/",
-        "license": "04.21.0001.М от 28.01.2021",
-        "BIN": "200640010377"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "58",
-    "type": "microcredit",
-    "slug": "credit-time",
-    "organization": "ТОО «Микрофинансовая организация «Кредит Time»",
-    "name": "Credit Time",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credit_Time_4eb10c7344.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "до 50 000 000 ₸",
-      "term": "61 – 1 800 дн.",
-      "rate": "0,05 – 0,11%",
-      "repayment": "до 99 000 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 707 200-40-40",
-        "address": "г. Актобе, просп. Абилкайыр Хана, д. 53",
-        "website": "https://credittime.kz/",
-        "license": "04.21.0001.М от 28.01.2021",
-        "BIN": "200640010377"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "59",
-    "type": "microcredit",
-    "slug": "tascredit",
-    "organization": "ТОО «Микрофинансовая организация «TAS FINANCE GROUP»",
-    "name": "Tascredit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Tas_Credit_8040b29e4b.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто",
-      "amount": "150 000 – 73 840 000 ₸",
-      "term": "360 – 2 520 дн.",
-      "rate": "от 0,11%",
-      "repayment": "от 59 400 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 333-33-33",
-        "address": "г. Алматы, ул. Жарокова, д. 124",
-        "website": "https://tascredit.kz/",
-        "license": "05.21.0006.М. от 26.02.2021",
-        "BIN": "100240019642"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "60",
-    "type": "microcredit",
-    "slug": "tascredit",
-    "organization": "ТОО «Микрофинансовая организация «TAS FINANCE GROUP»",
-    "name": "Tascredit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Tas_Credit_8040b29e4b.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "500 000 – 73 840 000 ₸",
-      "term": "90 – 1 800 дн.",
-      "rate": "от 0,11%",
-      "repayment": "от 49 500 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 333-33-33",
-        "address": "г. Алматы, ул. Жарокова, д. 124",
-        "website": "https://tascredit.kz/",
-        "license": "05.21.0006.М. от 26.02.2021",
-        "BIN": "100240019642"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "61",
-    "type": "microcredit",
-    "slug": "sator",
-    "organization": "ТОО «МФО «Sator»",
-    "name": "SATOR",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Sator_51e60672ad.svg",
-    "rating": "",
-    "details": {
-      "product": "Экспресс микрокредит",
-      "amount": "30 000 – 300 000 ₸",
-      "term": "90 – 540 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 2 700 ₸",
-      "GESV": "от 37%",
-      "advantages": ["Возраст до 70 лет"],
-      "organization_info": {
-        "phone": "+7 715 236-39-00",
-        "address": "г. Петропавловск, ул. Конституции Казахстана, д. 17",
-        "website": "https://www.sator.kz/",
-        "license": "15.21.0002.М от 15.02.2021",
-        "BIN": "040340006978"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "62",
-    "type": "microcredit",
-    "slug": "sator",
-    "organization": "ТОО «МФО «Sator»",
-    "name": "SATOR",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Sator_51e60672ad.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит на неотложные нужды",
-      "amount": "30 000 – 73 840 000 ₸",
-      "term": "90 – 1 095 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 2 700 ₸",
-      "GESV": "от 37%",
-      "advantages": ["Крупная сумма"],
-      "organization_info": {
-        "phone": "+7 715 236-39-00",
-        "address": "г. Петропавловск, ул. Конституции Казахстана, д. 17",
-        "website": "https://www.sator.kz/",
-        "license": "15.21.0002.М от 15.02.2021",
-        "BIN": "040340006978"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "63",
-    "type": "microcredit",
-    "slug": "swiss-capital",
-    "organization": "ТОО «Микрофинансовая организация «Swiss Сapital (Свисс Капитал)»",
-    "name": "Swiss Сapital",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Swiss_Capital_87b645ded7.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто",
-      "amount": "200 000 – 20 000 000 ₸",
-      "term": "90 – 1 800 дн.",
-      "rate": "0,11%",
-      "repayment": "19 800 – 39 600 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 707 700-30-00",
-        "address": "г. Алматы, ул. Нурмакова, д. 93а",
-        "website": "https://swisscapital.kz/",
-        "license": "02.21.0048.М. от 25.03.2021",
-        "BIN": "161140000592"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "64",
-    "type": "microcredit",
-    "slug": "inko-credit",
-    "organization": "ТОО «Микрофинансовая организация «Express Finance Group»",
-    "name": "INKO Credit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/INKO_Credit_0797780e8b.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "500 000 – 50 000 000 ₸",
-      "term": "60 – 1 800 дн.",
-      "rate": "от 0,07%",
-      "repayment": "от 21 000 ₸",
-      "GESV": "от 25,1%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 717 257-75-55",
-        "address": "г. Астана, просп. Абая, д. 63",
-        "website": "https://inkocredit.kz/",
-        "license": "01.21.0003.М от 16.02.2021",
-        "BIN": "120140021096"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "65",
-    "type": "microcredit",
-    "slug": "inko-credit",
-    "organization": "ТОО «Микрофинансовая организация «Express Finance Group»",
-    "name": "INKO Credit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/INKO_Credit_0797780e8b.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит под залог авто «Драйв»",
-      "amount": "300 000 – 25 000 000 ₸",
-      "term": "60 – 1 080 дн.",
-      "rate": "от 0,09%",
-      "repayment": "от 16 200 ₸",
-      "GESV": "от 40%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 717 257-75-55",
-        "address": "г. Астана, просп. Абая, д. 63",
-        "website": "https://inkocredit.kz/",
-        "license": "01.21.0003.М от 16.02.2021",
-        "BIN": "120140021096"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "66",
-    "type": "microcredit",
-    "slug": "kazahstanskaya-mfo",
-    "organization": "ТОО «Микрофинансовая организация «Казахстанская Микрофинансовая Компания»",
-    "name": "Казахстанская МФО",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kazahstanskaya_Mikrofinansovaya_Kompaniya_510aee0b20.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит под залог авто",
-      "amount": "500 000 – 58 000 000 ₸",
-      "term": "30 – 1 800 дн.",
-      "rate": "0,1 – 0,12%",
-      "repayment": "15 000 – 125 280 000 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 292 70 99",
-        "address": "г. Алматы, ул. Досмухамедова, д. 89",
-        "website": "https://kmfc.kz/",
-        "license": "02.21.0012.М. от 10.03.2021",
-        "BIN": "160440003416"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "67",
-    "type": "microcredit",
-    "slug": "kazahstanskaya-mfo",
-    "organization": "ТОО «Микрофинансовая организация «Казахстанская Микрофинансовая Компания»",
-    "name": "Казахстанская МФО",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kazahstanskaya_Mikrofinansovaya_Kompaniya_510aee0b20.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "500 000 – 58 000 000 ₸",
-      "term": "30 – 1 800 дн.",
-      "rate": "0,1 – 0,12%",
-      "repayment": "15 000 – 125 280 000 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 292 70 99",
-        "address": "г. Алматы, ул. Досмухамедова, д. 89",
-        "website": "https://kmfc.kz/",
-        "license": "02.21.0012.М. от 10.03.2021",
-        "BIN": "160440003416"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "68",
-    "type": "microcredit",
-    "slug": "absolut-finance",
-    "organization": "ТОО «Микрофинансовая организация «Absolut Finance»",
-    "name": "Absolut Finance",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Absolut_Finance_fd781058ba.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "1 000 000 – 15 000 000 ₸",
-      "term": "30 – 1 800 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 30 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 705 550-90-48",
-        "address": "г. Алматы, ул. Карасай Батыра, д. 191/1",
-        "website": "https://absolut-finance.kz/",
-        "license": "02.21.0040.М. от 18.03.2021",
-        "BIN": "190540015240"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "69",
-    "type": "microcredit",
-    "slug": "dom-kreditov",
-    "organization": "ТОО «Микрофинансовая организация «Дом кредитов»",
-    "name": "Дом кредитов",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Dom_Kreditov_d21566fed6.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит",
-      "amount": "5 000 – 5 000 000 ₸",
-      "term": "1 – 1 800 дн.",
-      "rate": "0,01 – 0,49%",
-      "repayment": "1 – 44 100 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775-695-41-73",
-        "address": "г. Караганда, ул. Жамбыла, д. 47",
-        "website": "https://mfodk.kz/",
-        "license": "09.21.0002.М от 18.02.2021",
-        "BIN": "180540035203"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "70",
-    "type": "microcredit",
-    "slug": "capital-invest",
-    "organization": "ТОО «Микрофинансовая организация «Капиталинвест»",
-    "name": "Capital Invest",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Capital_Invest_334980ed23.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "500 000 – 68 000 000 ₸",
-      "term": "1 – 1 800 дн.",
-      "rate": "0,01 – 0,12%",
-      "repayment": "50 – 146 880 000 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 707 511-39-00",
-        "address": "г. Алматы, ул. Байзакова, д. 125",
-        "website": "https://capitalinvest.kz/",
-        "license": "02.21.0014.М. от 11.03.2021",
-        "BIN": "170940011249"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "71",
-    "type": "microcredit",
-    "slug": "kausar-nesie",
-    "organization": "ТОО «Микрофинансовая организация «Каусар Несие»",
-    "name": "Каусар Несие",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kausar_Nesie_f0ec8f13d4.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит экспресс",
-      "amount": "до 12 000 000 ₸",
-      "term": "до 1 800 дн.",
-      "rate": "0,1%",
-      "repayment": "до 21 600 000 ₸",
-      "GESV": "от 0,1%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 727 267-36-67",
-        "address": "г. Алматы, ул. Кабанбай Батыра, д. 136",
-        "website": "https://mko-kausar-nesie.satu.kz/",
-        "license": "02.21.0075.M. от 22.04.2021",
-        "BIN": "111140008806"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "72",
-    "type": "microcredit",
-    "slug": "kausar-nesie",
-    "organization": "ТОО «Микрофинансовая организация «Каусар Несие»",
-    "name": "Каусар Несие",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kausar_Nesie_f0ec8f13d4.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто с правом вождения",
-      "amount": "до 12 000 000 ₸",
-      "term": "до 1 080 дн.",
-      "rate": "0,1%",
-      "repayment": "до 12 960 000 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 727 267-36-67",
-        "address": "г. Алматы, ул. Кабанбай Батыра, д. 136",
-        "website": "https://mko-kausar-nesie.satu.kz/",
-        "license": "02.21.0075.M. от 22.04.2021",
-        "BIN": "111140008806"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "73",
-    "type": "microcredit",
-    "slug": "mikrokreditny-dom",
-    "organization": "ТОО «Микрофинансовая организация «МикроКредитный Дом»",
-    "name": "МикроКредитный Дом",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Mikro_Kreditnyj_Dom_fc56f4fe61.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "5 000 – 500 000 ₸",
-      "term": "61 – 720 дн.",
-      "rate": "0,1 – 0,3%",
-      "repayment": "305 – 1 080 000 ₸",
-      "GESV": "до 46%",
-      "requirements": "прописка заемщика в г. Алматы, Алматинской области; положительная кредитная история",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн"
-      ],
-      "organization_info": {
-        "phone": "+7 727 266-66-55",
-        "address": "г. Алматы, ул. Байзакова, д. 311",
-        "website": "https://mkd.kz/ru",
-        "license": "02.21.0068.М. от 08.04.2021",
-        "BIN": "090740008740"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "74",
-    "type": "microcredit",
-    "slug": "centr-aziat",
-    "organization": "ТОО «Центрально-Азиатская микрофинансовая организация»",
-    "name": "Центрально-Азиатская МФО",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Cz_AMO_dce6fbc0aa.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "100 000 – 1 000 000 ₸",
-      "term": "90 – 720 дн.",
-      "rate": "0,07%",
-      "repayment": "6 300 – 504 000 ₸",
-      "GESV": "от 29,68%",
-      "requirements": "взимается комиссия 2% от суммы кредита",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+7 771 266-06-43",
-        "address": "г. Алматы, просп. Аль-Фараби, д. 17",
-        "website": "https://www.creditmfo.kz/",
-        "license": "02.21.0005.М. от 01.03.2021",
-        "BIN": "151240021140"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "75",
-    "type": "microcredit",
-    "slug": "centr-aziat",
-    "organization": "ТОО «Центрально-Азиатская микрофинансовая организация»",
-    "name": "Центрально-Азиатская МФО",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Cz_AMO_dce6fbc0aa.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто",
-      "amount": "1 000 000 – 19 240 000 ₸",
-      "term": "90 – 360 дн.",
-      "rate": "0,1%",
-      "repayment": "90 000 – 6 926 400 ₸",
-      "GESV": "36,17%",
-      "requirements": "сумма кредита не более 60% от рыночной стоимости авто",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 771 266-06-43",
-        "address": "г. Алматы, просп. Аль-Фараби, д. 17",
-        "website": "https://www.creditmfo.kz/",
-        "license": "02.21.0005.М. от 01.03.2021",
-        "BIN": "151240021140"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "76",
-    "type": "microcredit",
-    "slug": "money-online",
-    "organization": "ТОО «Микрофинансовая организация «Money-online»",
-    "name": "Money Online",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Money_Online_561fd3adc4.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "50 000 – 145 000 ₸",
-      "term": "1 – 30 дн.",
-      "rate": "0,08%",
-      "repayment": "40 – 3 480 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн"
-      ],
-      "organization_info": {
-        "phone": "+7 771 085-83-39",
-        "address": "г. Уральск, ул. Аманжолова, д. 81",
-        "website": "https://money-online.kz/",
-        "license": "07.21.0010.М от 25.03.2021",
-        "BIN": "151140017397"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "77",
-    "type": "microcredit",
-    "slug": "astana-invest",
-    "organization": "ТОО «Микрофинансовая организация «Астана Инвест»",
-    "name": "Астана Инвест",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Astana_Invest_37539ada7f_1_adfafd5b39.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог недвижимости и авто",
-      "amount": "200 000 – 20 200 000 ₸",
-      "term": "90 – 1 080 дн.",
-      "rate": "0,13%",
-      "repayment": "23 400 – 28 360 800 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 702 777-58-06",
-        "address": "г. Астана, просп. Мангилик Ел, д. 20/2",
-        "website": "http://astana-invest.kz/",
-        "license": "01.21.0016.М от 19.03.2021",
-        "BIN": "060240001174"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "78",
-    "type": "microcredit",
-    "slug": "astana-invest",
-    "organization": "ТОО «Микрофинансовая организация «Астана Инвест»",
-    "name": "Астана Инвест",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Astana_Invest_37539ada7f_1_adfafd5b39.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог автомобиля с правом вождения",
-      "amount": "200 000 – 20 200 000 ₸",
-      "term": "90 – 1 080 дн.",
-      "rate": "0,13%",
-      "repayment": "23 400 – 28 360 800 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 702 777-58-06",
-        "address": "г. Астана, просп. Мангилик Ел, д. 20/2",
-        "website": "http://astana-invest.kz/",
-        "license": "01.21.0016.М от 19.03.2021",
-        "BIN": "060240001174"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "79",
-    "type": "microcredit",
-    "slug": "tesqua-finance",
-    "organization": "ТОО «Микрофинансовая организация «TESQUA FINANCE»",
-    "name": "Tesqua Finance",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Tesqua_a9f15a7323.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "до 65 000 000 ₸",
-      "term": "до 1 800 дн.",
-      "rate": "0,1%",
-      "repayment": "до 117 000 000 ₸",
-      "GESV": "от 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 706 400-98-77",
-        "address": "г. Астана, ул. Мухамедханова, д. 5",
-        "website": "https://tesquafinance.kz/",
-        "license": "01.21.0006.М от 26.02.2021",
-        "BIN": "191040022016"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "80",
-    "type": "microcredit",
-    "slug": "qaryzzaim",
-    "organization": "ТОО «Микрофинансовая организация «Мега Кредит»",
-    "name": "Qaryzzaim",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Qaryzzaim_95215c9b42.svg",
-    "rating": "4.5",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "5 000 – 184 600 ₸",
-      "term": "1 – 45 дн.",
-      "rate": "0,1 – 0,3%",
-      "repayment": "5 – 24 921 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775 007-06-79",
-        "address": "г. Уральск, мкр. Строитель, д. 30",
-        "website": "https://qaryzzaim.kz/ru",
-        "license": "07.21.0007.М от 19.03.2021",
-        "BIN": "180640014889"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "81",
-    "type": "microcredit",
-    "slug": "credia",
-    "organization": "ТОО «Микрофинансовая организация «Credia»",
-    "name": "Credia",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Credia_2443e55634.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 170 000 ₸",
-      "term": "до 20 дн.",
-      "rate": "0,1 – 0,99%",
-      "repayment": "до 33 660 ₸",
-      "GESV": "от 0,1%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+ 7 707 900-90-80",
-        "address": "г. Алматы, просп. Достык, д. 128",
-        "website": "https://credia.kz/",
-        "license": "02.21.0096.M. от 15.12.2021",
-        "BIN": "210940040183"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "82",
-    "type": "microcredit",
-    "slug": "1kredit",
-    "organization": "ТОО «Микрофинансовая организация «1КРЕДИТ»",
-    "name": "1КРЕДИТ",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/1_KREDIT_fd54aedfa9_3660530c5b.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "500 000 – 73 840 000 ₸",
-      "term": "90 – 2 520 дн.",
-      "rate": "0,08 – 0,09%",
-      "repayment": "36 000 – 167 469 120 ₸",
-      "GESV": "35 – 40,5%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "+ 7 727 339-28-63",
-        "address": "г. Алматы, ул. Зенкова, д. 22",
-        "website": "https://1kredit.kz/",
-        "license": "02.21.0039.M. от 18.03.2021",
-        "BIN": "110340020522"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "83",
-    "type": "microcredit",
-    "slug": "investkreditmarket",
-    "organization": "ТОО «Микрофинансовая организация «ИнвестКредитМаркет»",
-    "name": "ИнвестКредитМаркет",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Invest_Kredit_Market_dcb9e4c5bd.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог автомобиля",
-      "amount": "500 000 – 20 000 000 ₸",
-      "term": "30 – 720 дн.",
-      "rate": "0,1%",
-      "repayment": "15 000 – 14 400 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 25 лет",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 323-63-01",
-        "address": "г. Алматы, ул. Шевченко, д. 165 Б/72г",
-        "website": "https://investcredit.kz/",
-        "license": "02.21.0053.М от 29.03.2021",
-        "BIN": "110140002011"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "84",
-    "type": "microcredit",
-    "slug": "investkreditmarket",
-    "organization": "ТОО «Микрофинансовая организация «ИнвестКредитМаркет»",
-    "name": "ИнвестКредитМаркет",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Invest_Kredit_Market_dcb9e4c5bd.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог недвижимости",
-      "amount": "от 500 000 ₸",
-      "term": "30 – 2 520 дн.",
-      "rate": "0,1%",
-      "repayment": "от 15 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 25 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 323-63-01",
-        "address": "г. Алматы, ул. Шевченко, д. 165 Б/72г",
-        "website": "https://investcredit.kz/",
-        "license": "02.21.0053.М от 29.03.2021",
-        "BIN": "110140002011"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "85",
-    "type": "microcredit",
-    "slug": "zhenil-aksha",
-    "organization": "ТОО «Микрофинансовая организация «Жеңіл Ақша»",
-    "name": "Жеңіл Ақша",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Zhe_il_A_sha_2bc4bbcb7b.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "30 000 – 120 000 ₸",
-      "term": "1 – 20 дн.",
-      "rate": "0,99%",
-      "repayment": "297 – 23 760 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 771 781-21-70",
-        "address": "г. Алматы, ул. Толе Би, д. 262",
-        "website": "https://zhenilaksha.kz/",
-        "license": "02.21.0057.М от 31.03.2021",
-        "BIN": "170740001650"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "86",
-    "type": "microcredit",
-    "slug": "centrofinans",
-    "organization": "ТОО «Микрофинансовая организация «Центрофинанс Казахстан»",
-    "name": "Центрофинанс",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Czentrofinans_4ead66fc69.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 145 000 ₸",
-      "term": "1 – 45 дн.",
-      "rate": "0,01 – 1%",
-      "repayment": "1 – 65 250 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "address": "г. Усть-Каменогорск, ш. Объездное, д. 11/7",
-        "website": "https://centrofinans.kz/",
-        "license": "16.21.0005.М от 05.05.2021",
-        "BIN": "20014002003"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "87",
-    "type": "microcredit",
-    "slug": "tez-bol",
-    "organization": "ТОО «Микрофинансовая организация «Cash-U»",
-    "name": "Tez Bol",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Tez_Bol_b1a646d056.svg",
-    "rating": "2.3",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 172 500 ₸",
-      "term": "15 – 20 дн.",
-      "rate": "от 0,2%",
-      "repayment": "от 300 ₸",
-      "GESV": "от 3,72%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 707 222-00-20",
-        "address": "г. Алматы, ул. Кунаева, д. 32, офис № 213",
-        "website": "https://mfocash-u.kz/",
-        "license": "02.21.0089.M от 02.08.2021",
-        "BIN": "200540020300"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "88",
-    "type": "microcredit",
-    "slug": "jet-car",
-    "affiliate": "https://doafftracking.tech/jetcar.kz/r94vq/56771",
-    "organization": "ТОО «Микрофинансовая организация «Mogo Kazakhstan (Мого Казахстан)»",
-    "name": "Jet Car",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Jet_Car_8daab5c019.svg",
-    "rating": "2.3",
-    "details": {
-      "product": "Микрокредит под залог авто",
-      "amount": "300 000 – 15 000 000 ₸",
-      "term": "90 – 2 520 дн.",
-      "rate": "0,09 – 0,11%",
-      "repayment": "24 300 – 41 580 000 ₸",
-      "GESV": "39 – 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775 030-00-77",
-        "address": "г. Алматы, ул. Мухамеджанова, д. 9",
-        "website": "https://www.jetcar.kz/",
-        "license": "02.21.0056.М от 31.03.2021",
-        "BIN": "180940010094"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "89",
-    "type": "microcredit",
-    "slug": "kronos-credit",
-    "organization": "ТОО «МФО Kronos Credit»",
-    "name": "Kronos Credit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kronos_Credit_286cb207ac.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит",
-      "amount": "300 000 – 12 000 000 ₸",
-      "term": "30 – 1 440 дн.",
-      "rate": "0,08 – 0,15%",
-      "repayment": "7 200 – 25 920 000 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 244-67-02",
-        "address": "г. Алматы, ул. Конаева, д. 21 Б, офис 42а",
-        "website": "https://mfokc.kz/ru/",
-        "license": "02.21.0067.М. от 06.04.2021",
-        "BIN": "141140015011"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "90",
-    "type": "microcredit",
-    "slug": "altyn-kredit",
-    "organization": "ТОО «Микрофинансовая организация «Алтын Кредит»",
-    "name": "Алтын Кредит",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Kredit_767d616c7b.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто и недвижимости",
-      "amount": "до 29 536 000 ₸",
-      "term": "61 – 3 600 дн.",
-      "rate": "0,1 – 0,12%",
-      "repayment": "до 127 595 520 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 771 333-33-39",
-        "address": "г. Астана, ул. Шокана Валиханова, д. 9/1",
-        "website": "https://altynkredit.kz/",
-        "license": "01.21.0008.М от 02.03.2021",
-        "BIN": "150640013805"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "91",
-    "type": "microcredit",
-    "slug": "r-finance",
-    "organization": "ТОО МФО «R-Finance»",
-    "name": "R-Finance",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/R_Finance_69ba38680e.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит под залог авто с правом вождения",
-      "amount": "200 000 – 73 840 000 ₸",
-      "term": "1 – 1 825 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 200 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 700 836-98-15",
-        "address": "г. Алматы, ул. Гагарина, д. 132",
-        "website": "https://r-finance.kz/",
-        "license": "01.21.0020.М от 26.03.2021",
-        "BIN": "171040011328"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "92",
-    "type": "microcredit",
-    "slug": "orbis-finance",
-    "organization": "ТОО «Микрофинансовая организация «Orbis Finance»",
-    "name": "Orbis Finance",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Orbis_Finance_99adac2855.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит на покупку авто с пробегом",
-      "amount": "1 000 000 – 62 000 000 ₸",
-      "term": "180 – 2 520 дн.",
-      "rate": "0,08%",
-      "repayment": "144 000 – 124 992 000 ₸",
-      "GESV": "30%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 355-00-02",
-        "address": "г. Алматы, ул. Сатпаева, д. 29/6",
-        "website": "https://orbis-finance.kz/",
-        "license": "02.21.0061.М от 31.03.2021",
-        "BIN": "210140001926"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "93",
-    "type": "microcredit",
-    "slug": "toyota-finance",
-    "organization": "ТОО «Микрофинансовая организация «Тойота Файнаншл Сервисез Казахстан»",
-    "name": "Toyota Финанс",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Toyota_Finance_a85753e49e_3dce6f4d4f.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит EASY на покупку нового автомобиля Toyota",
-      "amount": "—",
-      "term": "720 – 1 080 дн.",
-      "rate": "от 0,06%",
-      "GESV": "23,4%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 701 052-43-46",
-        "address": "г. Алматы, просп. Достык, д. 232",
-        "website": "https://www.toyotakz.com",
-        "license": "02.21.0042.М. от 19.03.2021",
-        "BIN": "130440002721"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "94",
-    "type": "microcredit",
-    "slug": "mycar-finance",
-    "organization": "ТОО «МФО «MyCar Finance»",
-    "name": "MyCar Finance",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Mycar_Finance_c18e5a1c49.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит на покупку нового автомобиля",
-      "amount": "до 73 840 000 ₸",
-      "term": "90 – 3 600 дн.",
-      "rate": "0,05 – 0,1%",
-      "repayment": "до 265 824 000 ₸",
-      "GESV": "21,3%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма"
-      ],
-      "organization_info": {
-        "phone": "2525",
-        "address": "г. Алматы, Кульджинский тракт, д. 100/1",
-        "website": "https://finance.mycar.kz/",
-        "license": "02.21.0049.М. от 26.03.2021",
-        "BIN": "181240027056"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "95",
-    "type": "microcredit",
-    "slug": "shinhan-finance",
-    "organization": "ТОО «Микрофинансовая организация «Шинхан Финанс»",
-    "name": "Shinhan Finance",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/SHINHANFINANCE_2038eb7994.svg",
-    "rating": "",
-    "details": {
-      "product": "Микрокредит на покупку автомобиля",
-      "amount": "1 000 000 – 69 000 000 ₸",
-      "term": "365 – 2 520 дн.",
-      "rate": "от 0,1%",
-      "repayment": "от 365 000 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 700 082-82-25",
-        "address": "г. Алматы, ул. Ауэзова, д. 48",
-        "website": "https://shinhanfinance.kz/",
-        "license": "02.21.0047.М. от 25.03.2021",
-        "BIN": "141140019532"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "96",
-    "type": "microcredit",
-    "slug": "chestnoe-slovo",
-    "organization": "ТОО «МФО «Akshabar»",
-    "name": "Честное слово",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/chestnoe_slovo_96_455a24eb5f_1_3406d01c91.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит для новых клиентов",
-      "amount": "30 000 – 80 000 ₸",
-      "term": "до 10 дн.",
-      "rate": "от 0,3%",
-      "GESV": "179%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 727 339-34-04",
-        "address": "050059, г. Алматы, просп. Аль-Фараби, д. 7",
-        "website": "https://4slovo.kz/",
-        "license": "02.21.0020.М. от 12.03.2021",
-        "BIN": "191240007846"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "97",
-    "type": "microcredit",
-    "slug": "akshamat",
-    "organization": "ТОО «Микрофинансовая организация «FB Кредит»",
-    "name": "Ақшамат",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Akshamat_36f0481b16.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 340 000 ₸",
-      "term": "61 – 90 дн.",
-      "rate": "0,99%",
-      "repayment": "6 039 – 302 940 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 707 681-72-36",
-        "address": "г. Алматы, ул. Жамбыла, д. 114/85 Б",
-        "website": "https://akshamat.kz/",
-        "license": "02.21.0022.М. от 12.03.2021",
-        "BIN": "170840035361"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "98",
-    "type": "microcredit",
-    "slug": "tomi-kz",
-    "organization": "ТОО Микрофинансовая организация «POS Credit»",
-    "name": "Tomi.kz",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/tomikz_48_b2abb9494d.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит без переплат",
-      "amount": "20 000 – 180 000 ₸",
-      "term": "10 – 30 дн.",
-      "rate": "0,1%",
-      "repayment": "200 – 5 400 ₸",
-      "GESV": "1,22%",
-      "advantages": [
-        "Возраст от 19 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 700 031 17 77",
-        "address": "проспект Сейфуллина, дом 502",
-        "website": "https://www.tomi.kz/",
-        "license": "02.21.0094.М от 09.11.2021",
-        "BIN": "210340021948"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "99",
-    "type": "microcredit",
-    "slug": "smartolet",
-    "organization": "ТОО «Микрофинансовая организация Смартолёт Финанс»",
-    "name": "Смартолет",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Smartolet_0b65640551.svg",
-    "rating": "",
-    "details": {
-      "product": "Смартолет деньги",
-      "amount": "100 000 – 1 000 000 ₸",
-      "term": "90 – 240 дн.",
-      "rate": "0,12%",
-      "repayment": "10 800 – 288 000 ₸",
-      "GESV": "44,4 – 56%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775 030 9251",
-        "address": "050051, г. Алматы, Проспект Достык, дом № 210",
-        "website": "https://smartolet.kz/",
-        "license": "02.22.0007.M. от 15.06.2023",
-        "BIN": "220440002322"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "100",
-    "type": "microcredit",
-    "slug": "bastai",
-    "organization": "ТОО «Микрофинансовая организация ATH Finance»",
-    "name": "Bastai",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Bastai_a9fc599d06.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "200 000 – 69 000 000 ₸",
-      "term": "90 – 1 800 дн.",
-      "rate": "0,15%",
-      "repayment": "27 000 – 186 300 000 ₸",
-      "GESV": "до 56%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Крупная сумма",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 775 007-78-78",
-        "address": "050000, г. Алматы, Алмалинский район, Проспект Сейфуллина, дом № 410/78",
-        "website": "https://bastai.kz/",
-        "license": "02.23.0012.M. от 11.04.2023",
-        "BIN": "220840012846"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "101",
-    "type": "microcredit",
-    "slug": "neocredit",
-    "organization": "ТОО МФО «LEGAL MONEY»",
-    "name": "Neo Credit",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Neo_Credit_1_4053033ec2.svg",
-    "rating": "3.7",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "20 000 – 165 000 ₸",
-      "term": "10 – 20 дн.",
-      "rate": "0,01 – 0,99%",
-      "promotion": "0% ставка на 7 дней на первый и повторный кредит",
-      "repayment": "20 – 32 670 ₸",
-      "GESV": "179%",
-      "advantages": [
-        "Возраст от 21 года",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 771 944-41-00",
-        "address": "050057, г. Алматы, ул. Толе би, д. 101",
-        "website": "https://neocredit.kz/",
-        "license": "05.22.0002.М. от 15.11.2022",
-        "BIN": "220440007472",
-        "director": "Шарафутдинов Равшан Равильевич"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "102",
-    "type": "microcredit",
-    "slug": "altyn-coin",
-    "organization": "ТОО «Микрофинансовая организация «ProCredit»",
-    "name": "AltynCoin",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Altyn_Coin_aa81347e82.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит онлайн",
-      "amount": "10 000 – 172 000 ₸",
-      "term": "8 – 1 800 дн.",
-      "rate": "0,1 – 0,3%",
-      "repayment": "80 – 928 800 ₸",
-      "GESV": "до 46%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "8 707 070-64-37",
-        "address": "050051, г. Алматы, Медеуский район, ул. Фонвизина, д. 10",
-        "website": "https://altyncoin.kz/",
-        "license": "02.23.0002.М от 02.02.2023",
-        "BIN": "220940037204",
-        "director": "Сафронов Вадим Александрович"
-      },
-      "updated_at": "06.12.2024 10:58"
-    }
-  },
-  {
-    "Id": "103",
-    "type": "microcredit",
-    "slug": "kviku",
-    "affiliate": "https://doafftracking.tech/kviku.kz/r94vq/38872",
-    "organization": "ТОО «Микрофинансовая организация «MFO№1»",
-    "name": "Kviku",
-    "icon": "https://s3.eu-north-1.amazonaws.com/str.production/Kviku_bc40752ff4.svg",
-    "rating": "5.0",
-    "details": {
-      "product": "Микрокредит для новых и повторных клиентов",
-      "amount": "1 000 – 170 000 ₸",
-      "term": "5 – 45 дн.",
-      "rate": "от 0,01%",
-      "repayment": "от 1 ₸",
-      "GESV": "от 3,7%",
-      "advantages": [
-        "Возраст от 18 лет",
-        "Получение за несколько минут",
-        "Полностью онлайн",
-        "Без подтверждения дохода"
-      ],
-      "organization_info": {
-        "phone": "+7 7273 45-47-02",
-        "address": "г. Алматы, ул. Рыскулбекова, д. 28/8",
-        "website": "https://kviku.kz/",
-        "license": "02.21.0093.M. от 27.09.2021",
-        "BIN": "210740030694"
-      },
-      "updated_at": "06.12.2024 10:26"
     }
   }
 ]

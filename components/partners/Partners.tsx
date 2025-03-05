@@ -26,7 +26,7 @@ const Partners: React.FC<PartnersProps> = ({ uniqueLogos }) => {
               className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 bg-white rounded-lg shadow-md flex items-center justify-center mx-4 cursor-pointer"
             >
               <Image
-                src={logo.src}
+                src={logo.src || "/default-icon.png"}
                 alt={`${logo.id} Logo`}
                 width={128}
                 height={128}

@@ -58,17 +58,26 @@ const Offers = () => {
             className="flex flex-col items-center justify-between"
           >
             <div className="w-20 h-20 sm:w-24 sm:h-24 mb-4">
-              <Image
-                src={item.img}
-                alt={item.label}
-                width={150}
-                height={150}
-                className="mx-auto"
-                loading="lazy"
-                sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              />
+              {item.img ? (
+                <Image
+                  src={item.img}
+                  alt={item.label}
+                  width={150}
+                  height={150}
+                  className="mx-auto"
+                  loading="lazy"
+                  sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                />
+              ) : (
+                "No image"
+              )}
             </div>
-            <Link href={item.link} passHref className="w-full sm:mw-auto" aria-label={item.label}>
+            <Link
+              href={item.link}
+              passHref
+              className="w-full sm:mw-auto"
+              aria-label={item.label}
+            >
               <ButtonPrimary className="w-full sm:mw-auto ">
                 {item.label}
               </ButtonPrimary>

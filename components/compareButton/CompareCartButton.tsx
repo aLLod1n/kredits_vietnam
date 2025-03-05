@@ -178,7 +178,7 @@ export default function CompareCartButton() {
                    "
                         >
                           <Image
-                            src={bank.icon}
+                            src={bank.icon || "/default-icon.png"}
                             alt={`${bank.name} logo`}
                             width={48}
                             height={48}

@@ -27,6 +27,8 @@ export const normalizeEntries = (rawData: any[]): Entry[] => {
           id,
           type: "microcredit",
           slug: item.slug,
+          affiliate: item.affiliate || "",
+          organization: item.organization || "",
           name: item.name || "Unnamed Microcredit",
           icon: item.icon || "",
           rating: item.rating || "",

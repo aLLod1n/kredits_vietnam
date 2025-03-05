@@ -46,7 +46,7 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
     } else {
       dispatch(addBank(bank));
     }
-  };
+  };  
 
   return (
     <div className="p-6 bg-blue-500 shadow-md rounded-lg flex flex-col justify-between text-left text-white hover:shadow-lg transition-all">
@@ -127,7 +127,13 @@ const BankCard: FC<BankCardProps> = ({ bank, setBank, togglePopup }) => {
             ></path>
           </svg>
         </div>
-        <ButtonSecondary>Подать заявку</ButtonSecondary>
+        <a
+          href={bank?.affiliate || "#"}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <ButtonSecondary>Подать заявку</ButtonSecondary>
+        </a>
       </div>
       <div className="mt-4 border-t border-white pt-4">
         <label

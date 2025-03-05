@@ -30,7 +30,7 @@ export default async function HomePage() {
     new Map(
       microCompanies.map((bank) => [
         bank.name,
-        { id: bank.name, src: bank.icon },
+        { id: bank.name, src: bank.icon || "" },
       ])
     ).values()
   );
